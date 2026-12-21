@@ -1,0 +1,689 @@
+{
+  "seo": {
+    "title": "Best Indian Food Menu Warners Bay | The Grand Pavilion",
+    "metaDescription": "Find the best place to eat in Warners Bay, where the most reputed The Grand Pavilion provides veg and Non-veg Indian food which you can find in our delicious menu, and now easily can order Indian food online delivery in Warners Bay.",
+    "robots": "index, follow",
+    "canonical": "/warners-bay-menu/",
+    "keywords": null,
+    "googleSiteVerification": "cx97dnyLV8m9dR4wG8Tx5iZodxguJQz-MGyxjhyo9pc",
+    "openGraph": {
+      "og:title": "Menu - Warners Bay: The Grand Pavilion",
+      "og:description": "Find the best place to eat in Warners Bay, where the most reputed The Grand Pavilion provides veg and Non-veg Indian food which you can find in our delicious menu, and now easily can order Indian food online delivery in Warners Bay.",
+      "og:image": "/wp-content/uploads/2022/03/A.jpg"
+    },
+    "twitter": {},
+    "article": {},
+    "jsonLd": [
+      {
+        "@context": "http://schema.org",
+        "@type": "Restaurant",
+        "image": "https://thegrandpavilion.com.au/wp-content/uploads/2021/05/gallery-image-5-1.jpg",
+        "telephone": "0249480092",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Warners Bay",
+          "addressRegion": "NSW",
+          "postalCode": "2282",
+          "streetAddress": "452 The Esplanade"
+        },
+        "name": "The Grand Pavilion Indian Restaurant",
+        "url": "https://thegrandpavilion.com.au/",
+        "email": "contact@tgpeb.com.au",
+        "openingHours": [
+          "SU-SA 10:00-22:00 ",
+          "SU-SA 10:00-22:00 ",
+          "SU-SA 10:00-22:00 ",
+          "SU-SA 10:00-22:00 ",
+          "SU-SA 10:00-22:00 ",
+          "SU-SA 10:00-22:00 ",
+          "SU-SA 10:00-22:00 "
+        ],
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "5",
+          "reviewCount": "256"
+        },
+        "priceRange": "20",
+        "servesCuisine": [
+          "Indian Restaurant"
+        ],
+        "acceptsReservations": "true",
+        "menu": "https://thegrandpavilion.com.au/menu",
+        "paymentAccepted": "Visa, Master Card, Discover, ApplePay, AndroidPay"
+      }
+    ]
+  },
+  "h1": "Menu – Warners Bay: The Grand Pavilion",
+  "sections": [
+    {
+      "id": "id1",
+      "title": "Chef’s Recommendation - Entree",
+      "items": [
+        {
+          "name": "Cauliflower Bazule",
+          "price": null,
+          "description": "$16.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Chicken 65",
+          "price": null,
+          "description": "$17.90",
+          "image": "/wp-content/uploads/2022/12/chicken-65.png"
+        },
+        {
+          "name": "Murg Malai Tikka",
+          "price": null,
+          "description": "$19.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Potato Cakes",
+          "price": null,
+          "description": "$13.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        }
+      ]
+    },
+    {
+      "id": "id1",
+      "title": "Chef’s Recommendation - Mains",
+      "items": [
+        {
+          "name": "Lamb Shank Masala GF",
+          "price": null,
+          "description": "$27.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Lamb Shank Korma GF",
+          "price": null,
+          "description": "$27.90",
+          "image": "/wp-content/uploads/2022/12/Lamb-Shank-Korma.png"
+        },
+        {
+          "name": "Handi Goat Masala",
+          "price": null,
+          "description": "$27.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Nilgiri Korma Lamb (Med)",
+          "price": null,
+          "description": "$27.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Nilgiri Korma Chicken (Med)",
+          "price": null,
+          "description": "$27.90",
+          "image": "/wp-content/uploads/2022/12/nilgiri-chicken.png"
+        },
+        {
+          "name": "Mughlai Chicken (Mild)",
+          "price": null,
+          "description": "$27.90",
+          "image": "/wp-content/uploads/2022/12/mughlai-chicken.png"
+        }
+      ]
+    },
+    {
+      "id": "id1",
+      "title": "Entree",
+      "items": [
+        {
+          "name": "Onion Bhaji (3 Pcs) GF",
+          "price": null,
+          "description": "$9.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Vegetable Samosa (2pcs)",
+          "price": null,
+          "description": "$9.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Curry Puffs (8pcs)",
+          "price": null,
+          "description": "$9.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Vegetable Spring Rolls (8pcs)",
+          "price": null,
+          "description": "$9.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Tandoori Paneer Tikka (6pcs) GF",
+          "price": null,
+          "description": "$20.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Crispy Stuffed Mushroom ( 4pcs) GF",
+          "price": null,
+          "description": "$18.90",
+          "image": "/wp-content/uploads/2022/12/stuffed-mushroom.png"
+        },
+        {
+          "name": "Vegetable Platter (For 2 ) GF",
+          "price": null,
+          "description": "$27.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Tandoori Chicken Tikka (4 Pcs) GF",
+          "price": null,
+          "description": "$18.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Sheek Kebab (4pcs) GF",
+          "price": null,
+          "description": "$18.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Lamb Chops (3pcs) GF",
+          "price": null,
+          "description": "$22.00",
+          "image": "/wp-content/uploads/2022/12/lamb-chops.png"
+        },
+        {
+          "name": "Tandoori Fish Tikka (4pcs)",
+          "price": null,
+          "description": "$20.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Tandoori Prawns (3pcs) GF",
+          "price": null,
+          "description": "$23.00",
+          "image": "/wp-content/uploads/2022/12/tandoori-prawn.png"
+        },
+        {
+          "name": "Mix Tandoori Platter (For 2) GF",
+          "price": null,
+          "description": "$32.00",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Tandoori Chicken GF Half",
+          "price": null,
+          "description": "$15.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Tandoori Chicken GF Full",
+          "price": null,
+          "description": "$24.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        }
+      ]
+    },
+    {
+      "id": "id1",
+      "title": "Seafood",
+      "items": [
+        {
+          "name": "Goanese Fish Curry (Mild-med) GF",
+          "price": null,
+          "description": "$27.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Chilli Prawn (HOT)",
+          "price": null,
+          "description": "$27.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Prawn Malabar (Mild-med) GF",
+          "price": null,
+          "description": "$27.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Andhra Fish Curry (Hot) GF",
+          "price": null,
+          "description": "$27.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Seafood Moily (Mild-med) GF",
+          "price": null,
+          "description": "$27.90",
+          "image": "/wp-content/uploads/2022/12/moily-sea-food.png"
+        },
+        {
+          "name": "Chilli Fish (Hot)",
+          "price": null,
+          "description": "$27.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Mango Prawns (Mild)",
+          "price": null,
+          "description": "$27.90",
+          "image": "/wp-content/uploads/2022/12/mango-prawn.png"
+        }
+      ]
+    },
+    {
+      "id": "id1",
+      "title": "Chicken",
+      "items": [
+        {
+          "name": "Pepper Chicken (Med) GF",
+          "price": null,
+          "description": "$24.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Mango Chicken (Mild) GF",
+          "price": null,
+          "description": "$24.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Chettinad Chicken (Hot) GF",
+          "price": null,
+          "description": "$24.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Butter Chicken (Mild) GF",
+          "price": null,
+          "description": "$24.90",
+          "image": "/wp-content/uploads/2022/12/butter-chicken.png"
+        },
+        {
+          "name": "Chicken Tikka Masala (Mild-med) GF",
+          "price": null,
+          "description": "$24.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Spicy Pavilion Chicken ( Hot )",
+          "price": null,
+          "description": "$24.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        }
+      ]
+    },
+    {
+      "id": "id1",
+      "title": "Classic Curries",
+      "items": [
+        {
+          "name": "Almond Pumpkin Lamb (Mild - Med) GF",
+          "price": null,
+          "description": "$26.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Jalfrezi Lamb (Med) GF",
+          "price": null,
+          "description": "$26.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Jalfrezi Chicken (Med) GF",
+          "price": null,
+          "description": "$26.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Vindaloo Chicken (Hot) GF",
+          "price": null,
+          "description": "$26.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Vindaloo Lamb (Hot) GF",
+          "price": null,
+          "description": "$26.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Vindaloo Beef (Hot) GF",
+          "price": null,
+          "description": "$26.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Lamb Rogan Josh (Mild – Med) GF",
+          "price": null,
+          "description": "$26.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Korma Lamb (Mild) GF",
+          "price": null,
+          "description": "$26.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Korma Beef (Mild) GF",
+          "price": null,
+          "description": "$26.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Korma Chicken (Mild) GF",
+          "price": null,
+          "description": "$26.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Madras Lamb (Med-hot) GF",
+          "price": null,
+          "description": "$26.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Madras Beef (Med-hot) GF",
+          "price": null,
+          "description": "$26.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Madras Chicken (Med-hot) GF",
+          "price": null,
+          "description": "$26.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Saagwala Lamb (Mild - Med) GF",
+          "price": null,
+          "description": "$26.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Saagwala Beef (Mild - Med) GF",
+          "price": null,
+          "description": "$26.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Saagwala Chicken (Mild - Med) GF",
+          "price": null,
+          "description": "$26.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Bombay Beef (Mild - Med) GF",
+          "price": null,
+          "description": "$26.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Railway Goat Curry (Med) GF",
+          "price": null,
+          "description": "$26.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        }
+      ]
+    },
+    {
+      "id": "id1",
+      "title": "Vegetarian",
+      "items": [
+        {
+          "name": "Baigan Patiala (Mild - Med) GF",
+          "price": null,
+          "description": "$22.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Baigan Cholay (Mild - Med) GF",
+          "price": null,
+          "description": "$22.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Aloo Gobi (Mild - Med) GF",
+          "price": null,
+          "description": "$22.90",
+          "image": "/wp-content/uploads/2022/12/tt.png"
+        },
+        {
+          "name": "Paneer Butter Masala (Mild)",
+          "price": null,
+          "description": "$22.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Kadai Paneer (Med - Hot) GF",
+          "price": null,
+          "description": "$22.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Vegetable Korma (Mild) GF",
+          "price": null,
+          "description": "$22.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Vegetable Jalfrezi (Med) GF",
+          "price": null,
+          "description": "$22.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Palak Paneer (Mild - Med) GF",
+          "price": null,
+          "description": "$22.90",
+          "image": "/wp-content/uploads/2022/12/palak-paneer.png"
+        },
+        {
+          "name": "Malai Kofta (Mild - Med) GF",
+          "price": null,
+          "description": "$22.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Dal Makhni (Mild)GF",
+          "price": null,
+          "description": "$19.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Dahl Tadka (Mild - Med) GF",
+          "price": null,
+          "description": "$18.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Yellow Dhal And Spinach (Mild - Med) GF",
+          "price": null,
+          "description": "$18.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Bombay Potatoes (Mild - Med) GF",
+          "price": null,
+          "description": "$19.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        }
+      ]
+    },
+    {
+      "id": "id1",
+      "title": "Rice",
+      "items": [
+        {
+          "name": "Basmati Saffron Rice (L)",
+          "price": null,
+          "description": "$5.00",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Basmati Saffron Rice (S)",
+          "price": null,
+          "description": "$4.00",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Lemon Rice",
+          "price": null,
+          "description": "$8.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Jeera Rice With Peas",
+          "price": null,
+          "description": "$10.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Vegetable Biryani GF",
+          "price": null,
+          "description": "$18.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Biryani Chicken GF",
+          "price": null,
+          "description": "$24.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Biryani Lamb GF",
+          "price": null,
+          "description": "$24.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Biryani Prawn GF",
+          "price": null,
+          "description": "$26.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        }
+      ]
+    },
+    {
+      "id": "id1",
+      "title": "Tandoori breads",
+      "items": [
+        {
+          "name": "Roti",
+          "price": null,
+          "description": "$3.50",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Naan",
+          "price": null,
+          "description": "$4.20",
+          "image": "/wp-content/uploads/2022/12/naan.png"
+        },
+        {
+          "name": "Butter Naan",
+          "price": null,
+          "description": "$4.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Garlic Naan",
+          "price": null,
+          "description": "$4.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Aloo Paratha",
+          "price": null,
+          "description": "$6.50",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Cheese Naan",
+          "price": null,
+          "description": "$5.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Cheese And Garlic Naan",
+          "price": null,
+          "description": "$6.50",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Cheese And Spinach Naan",
+          "price": null,
+          "description": "$6.50",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Pishawari Naan",
+          "price": null,
+          "description": "$6.50",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        }
+      ]
+    },
+    {
+      "id": "id1",
+      "title": "Sides",
+      "items": [
+        {
+          "name": "Pappadums",
+          "price": null,
+          "description": "$3.00",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Cucumber Yogurt",
+          "price": null,
+          "description": "$3.00",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Lime Pickle",
+          "price": null,
+          "description": "$3.00",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Sweet Mango Chutney",
+          "price": null,
+          "description": "$3.00",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Mix Pickle",
+          "price": null,
+          "description": "$3.00",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Tomato Onion Cucumber And Coriander Salsa",
+          "price": null,
+          "description": "$3.00",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Lacha Pyaz (Spiced Masala Onions)",
+          "price": null,
+          "description": "$5.90",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Mint Sauce",
+          "price": null,
+          "description": "$3.00",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        },
+        {
+          "name": "Side dish platter ( choice of any three)",
+          "price": null,
+          "description": "$8.00",
+          "image": "/wp-content/uploads/2022/12/grandlogo.png"
+        }
+      ]
+    }
+  ]
+}

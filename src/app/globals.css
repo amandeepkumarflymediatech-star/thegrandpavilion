@@ -1,0 +1,134 @@
+@import "tailwindcss";
+
+:root {
+  --brand-gold: #af872f;
+  --brand-gold-light: #c79a39;
+  --brand-amber: #f4a01b;
+  --brand-dark: #191919;
+  --brand-darker: #101010;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', system-ui, -apple-system, sans-serif;
+  color: #262626;
+  background-color: #ffffff;
+  overflow-x: hidden;
+}
+
+.font-display {
+  font-family: 'Great Vibes', Georgia, cursive;
+}
+
+.font-serif-accent {
+  font-family: 'Roboto Slab', Georgia, serif;
+}
+
+/* Clean styling for migrated WordPress / Elementor rich HTML */
+.wp-prose {
+  color: #333333;
+  line-height: 1.8;
+  font-size: 1rem;
+}
+
+.wp-prose h1,
+.wp-prose h2,
+.wp-prose h3,
+.wp-prose h4 {
+  color: #191919;
+  font-weight: 700;
+  margin-top: 1.75rem;
+  margin-bottom: 0.75rem;
+  line-height: 1.3;
+}
+
+.wp-prose h2 {
+  font-size: 1.6rem;
+  border-bottom: 2px solid #f3ead6;
+  padding-bottom: 0.4rem;
+}
+
+.wp-prose h3 {
+  font-size: 1.25rem;
+  color: #8f6b1e;
+}
+
+.wp-prose p {
+  margin-bottom: 1.1rem;
+}
+
+.wp-prose ul,
+.wp-prose ol {
+  margin: 0.75rem 0 1.25rem 1.5rem;
+}
+
+.wp-prose ul {
+  list-style-type: disc;
+}
+
+.wp-prose ol {
+  list-style-type: decimal;
+}
+
+.wp-prose li {
+  margin-bottom: 0.45rem;
+}
+
+.wp-prose a {
+  color: #af872f;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.wp-prose a:hover {
+  color: #7c5c17;
+}
+
+.wp-prose img {
+  border-radius: 0.75rem;
+  max-width: 100%;
+  height: auto;
+  margin: 1.25rem auto;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+}
+
+.wp-prose blockquote {
+  border-left: 4px solid #af872f;
+  background: #fbf8f1;
+  padding: 1rem 1.25rem;
+  margin: 1.5rem 0;
+  font-style: italic;
+  color: #444;
+  border-radius: 0 0.5rem 0.5rem 0;
+}
+
+.wp-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+}
+
+.wp-prose th,
+.wp-prose td {
+  border: 1px solid #e6dfd0;
+  padding: 0.65rem 0.85rem;
+  text-align: left;
+}
+
+/* Match live .location h4 Great Vibes subheadings on Warners Bay & dish landing pages */
+.location-prose h4 {
+  font-family: 'Great Vibes', Georgia, cursive;
+  font-size: 2.3rem;
+  color: #464646;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  padding: 0.4rem 0;
+}
+
+.wp-prose th {
+  background: #fbf8f1;
+  font-weight: 600;
+}

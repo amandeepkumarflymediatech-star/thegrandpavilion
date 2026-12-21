@@ -1,0 +1,10 @@
+node_modules
+.next
+out
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
+_wp_export
+.local-data
+.env
+.env*.local

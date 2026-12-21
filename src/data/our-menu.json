@@ -1,0 +1,982 @@
+{
+  "seo": {
+    "title": "Our Menu - The Grand Pavilion",
+    "metaDescription": "Visit ths page to check out our menu.",
+    "robots": "index, follow",
+    "canonical": "/our-menu/",
+    "keywords": null,
+    "googleSiteVerification": "cx97dnyLV8m9dR4wG8Tx5iZodxguJQz-MGyxjhyo9pc",
+    "openGraph": {
+      "og:title": "Our Menu - The Grand Pavilion",
+      "og:description": "Visit ths page to check out our menu.",
+      "og:image": ""
+    },
+    "twitter": {},
+    "article": {},
+    "jsonLd": [
+      {
+        "@context": "http://schema.org",
+        "@type": "Restaurant",
+        "image": "https://thegrandpavilion.com.au/wp-content/uploads/2021/05/gallery-image-5-1.jpg",
+        "telephone": "0249480092",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Warners Bay",
+          "addressRegion": "NSW",
+          "postalCode": "2282",
+          "streetAddress": "452 The Esplanade"
+        },
+        "name": "The Grand Pavilion Indian Restaurant",
+        "url": "https://thegrandpavilion.com.au/",
+        "email": "contact@tgpeb.com.au",
+        "openingHours": [
+          "SU-SA 10:00-22:00 ",
+          "SU-SA 10:00-22:00 ",
+          "SU-SA 10:00-22:00 ",
+          "SU-SA 10:00-22:00 ",
+          "SU-SA 10:00-22:00 ",
+          "SU-SA 10:00-22:00 ",
+          "SU-SA 10:00-22:00 "
+        ],
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "5",
+          "reviewCount": "256"
+        },
+        "priceRange": "20",
+        "servesCuisine": [
+          "Indian Restaurant"
+        ],
+        "acceptsReservations": "true",
+        "menu": "https://thegrandpavilion.com.au/menu",
+        "paymentAccepted": "Visa, Master Card, Discover, ApplePay, AndroidPay"
+      }
+    ]
+  },
+  "breadcrumbs": [
+    {
+      "text": "Home",
+      "href": "https://thegrandpavilion.com.au"
+    }
+  ],
+  "categories": [
+    {
+      "id": "chefs-special-banquet",
+      "eyebrow": "Chef's Special",
+      "title": "Chef's Special Banquet",
+      "meta": "Per Person / For Table (Min 2 PPL) / Dine In Only",
+      "isBanquet": true,
+      "banquetRows": [
+        {
+          "course": "Entrée",
+          "dish": "TGP Mix Platter",
+          "note": null
+        },
+        {
+          "course": "Main Course",
+          "dish": "Choose Any 2 Main Dishes",
+          "note": "Choose any 2 main dishes from the menu per table. For tables of more than 4 guests, we will serve 4 different main dishes, selected in the order they are requested. Complimentary top-ups of the selected main dishes are available for dine-in only. Top-ups cannot be taken away, and takeaway containers will not be provided."
+        },
+        {
+          "course": "Served With",
+          "dish": "Saffron Basmati Rice",
+          "note": null
+        },
+        {
+          "course": "Served With",
+          "dish": "Plain Naan & Garlic Naan",
+          "note": null
+        },
+        {
+          "course": "Side Dish",
+          "dish": "Poppadams & Side Dish Platter",
+          "note": "Served for the table"
+        },
+        {
+          "course": "Dessert",
+          "dish": "Mango Kulfi, Pistachio Kulfi & Gulab Jamun",
+          "note": null
+        }
+      ],
+      "items": []
+    },
+    {
+      "id": "todays-special",
+      "eyebrow": "From The Chef",
+      "title": "Today's Special",
+      "meta": "3 Items",
+      "isBanquet": false,
+      "banquetRows": [],
+      "items": [
+        {
+          "name": "Hariyali Chicken Tikka (4 pcs)",
+          "price": null,
+          "tags": [],
+          "description": "The Chef's Special showcases !!! Chicken thigh fillets, meticulously marinated overnight in an harmonious blend of fresh spinach, our proprietary mint sauce, and creamy yogurt.",
+          "isGf": false,
+          "spice": null
+        },
+        {
+          "name": "Veg Manchurien",
+          "price": null,
+          "tags": [],
+          "description": "Deep Fried vegetable dumplings tossed in chefs special Manchurian sauce",
+          "isGf": false,
+          "spice": null
+        },
+        {
+          "name": "Aloo Tikki Chat",
+          "price": null,
+          "tags": [],
+          "description": "Potato patties dipped in special mint chutney and finished with yoghurt and chickpeas",
+          "isGf": false,
+          "spice": null
+        }
+      ]
+    },
+    {
+      "id": "entree",
+      "eyebrow": "Starters",
+      "title": "Entrée",
+      "meta": "14 Items",
+      "isBanquet": false,
+      "banquetRows": [],
+      "items": [
+        {
+          "name": "ONION BHAJI (3 PCS)",
+          "price": null,
+          "tags": [
+            "*GF"
+          ],
+          "description": "Sliced onion dipped in a chickpea batter and crisp fried.",
+          "isGf": true,
+          "spice": null
+        },
+        {
+          "name": "VEGETABLE SAMOSA (2PCS)",
+          "price": null,
+          "tags": [],
+          "description": "Mashed potatoes, peas and spices filled in a pyramid pastry and crisp fried.",
+          "isGf": false,
+          "spice": null
+        },
+        {
+          "name": "CURRY PUFFS (8PCS)",
+          "price": null,
+          "tags": [],
+          "description": "A savoury mixture of curry wrapped in delicate pastry and deep fried.",
+          "isGf": false,
+          "spice": null
+        },
+        {
+          "name": "VEGETABLE SPRING ROLLS (8PCS)",
+          "price": null,
+          "tags": [],
+          "description": "Mixed Asian vegetables wrapped in pastry and deep fried.",
+          "isGf": false,
+          "spice": null
+        },
+        {
+          "name": "TANDOORI PANEER TIKKA (6PCS)",
+          "price": null,
+          "tags": [
+            "*GF"
+          ],
+          "description": "Cottage cheese lightly spiced and cooked in tandoor.",
+          "isGf": true,
+          "spice": null
+        },
+        {
+          "name": "CRISPY STUFFED MUSHROOM (4PCS)",
+          "price": null,
+          "tags": [
+            "*GF"
+          ],
+          "description": "Mushroom stuffed with lightly spiced cottage cheese and potatoes and deep fried.",
+          "isGf": true,
+          "spice": null
+        },
+        {
+          "name": "VEGETABLE PLATTER (FOR 2)",
+          "price": null,
+          "tags": [
+            "*GF"
+          ],
+          "description": "Platter of crisp fried onion bajji, curry puffs, crispy mushroom and paneer tikka.",
+          "isGf": true,
+          "spice": null
+        },
+        {
+          "name": "TANDOORI CHICKEN TIKKA (4 PCS)",
+          "price": null,
+          "tags": [
+            "*GF"
+          ],
+          "description": "Tender chicken fillet marinated in yoghurt, tandoori spices and cooked in tandoor.",
+          "isGf": true,
+          "spice": null
+        },
+        {
+          "name": "SHEEK KEBAB (4PCS)",
+          "price": null,
+          "tags": [
+            "*GF"
+          ],
+          "description": "Charcoal minced lamb, flavoured with assorted peppers and light spices.",
+          "isGf": true,
+          "spice": null
+        },
+        {
+          "name": "LAMB CHOPS (3PCS)",
+          "price": null,
+          "tags": [
+            "*GF"
+          ],
+          "description": "Succulent baby lamb cutlets marinated in yoghurt, ginger and garlic with selected spices and broiled in tandoor.",
+          "isGf": true,
+          "spice": null
+        },
+        {
+          "name": "TANDOORI FISH TIKKA (4PCS)",
+          "price": null,
+          "tags": [],
+          "description": "Morsels of ling fish marinated in garlic, yoghurt, ground and fresh spices, black salt, mustard and grilled in tandoor.",
+          "isGf": false,
+          "spice": null
+        },
+        {
+          "name": "TANDOORI PRAWNS (3PCS)",
+          "price": null,
+          "tags": [
+            "*GF"
+          ],
+          "description": "Shelled jumbo tiger prawns marinated in tandoori sauce and grilled in a clay oven served with mint sauce.",
+          "isGf": true,
+          "spice": null
+        },
+        {
+          "name": "MIX TANDOORI PLATTER (FOR 2)",
+          "price": null,
+          "tags": [
+            "*GF"
+          ],
+          "description": "Selected pieces of tandoori chicken tikka, sheek kebab and lamb cutlets served with mint sauce.",
+          "isGf": true,
+          "spice": null
+        },
+        {
+          "name": "TANDOORI CHICKEN",
+          "price": null,
+          "tags": [
+            "*GF"
+          ],
+          "description": "Chicken marinated in traditional yoghurt and spices and broiled in tandoor. Available as Half or Full.",
+          "isGf": true,
+          "spice": null
+        }
+      ]
+    },
+    {
+      "id": "chef-entree",
+      "eyebrow": "Chef's Choice",
+      "title": "Chef's Recommendation — Entrée",
+      "meta": "4 Items",
+      "isBanquet": false,
+      "banquetRows": [],
+      "items": [
+        {
+          "name": "CAULIFLOWER BAZULE",
+          "price": null,
+          "tags": [],
+          "description": "Cauliflower florets tossed in southern spices and deep fried. South Indian favourite.",
+          "isGf": false,
+          "spice": null
+        },
+        {
+          "name": "POTATO CAKES",
+          "price": null,
+          "tags": [],
+          "description": "Potato patties infused with light spices and deep fried, served with mint and tamarind sauce.",
+          "isGf": false,
+          "spice": null
+        },
+        {
+          "name": "CHICKEN 65",
+          "price": null,
+          "tags": [],
+          "description": "Chicken strips infused with five spices, herbs, curry leaves and deep fried. South Indian favourite.",
+          "isGf": false,
+          "spice": null
+        },
+        {
+          "name": "MURG MALAI TIKKA",
+          "price": null,
+          "tags": [],
+          "description": "Succulent chicken fillets marinated in light spices, cream, cheese and yoghurt. Cooked in tandoor.",
+          "isGf": false,
+          "spice": null
+        }
+      ]
+    },
+    {
+      "id": "chef-mains",
+      "eyebrow": "Signature Dishes",
+      "title": "Chef's Recommendation — Mains",
+      "meta": "4 Items",
+      "isBanquet": false,
+      "banquetRows": [],
+      "items": [
+        {
+          "name": "LAMB SHANK Masala / Korma",
+          "price": null,
+          "tags": [
+            "*GF"
+          ],
+          "description": "North Indian delight; shanks of lamb simmered overnight in ground spices, fennel seeds, baby potatoes. Pan finished in tomato and onion gravy.",
+          "isGf": true,
+          "spice": null
+        },
+        {
+          "name": "HANDI GOAT MASALA (HOT)",
+          "price": null,
+          "tags": [],
+          "description": "Goat legs on the bone slow cooked in rich tomato, capsicum and onion gravy. Punjabi favourite!!!",
+          "isGf": false,
+          "spice": "hot"
+        },
+        {
+          "name": "NILGIRI KORMA (MED) Lamb / Chicken",
+          "price": null,
+          "tags": [],
+          "description": "Boneless chicken or lamb cooked using southern spices and mint, finished with a touch of coconut cream.",
+          "isGf": false,
+          "spice": "med"
+        },
+        {
+          "name": "MUGLHAI CHICKEN (MILD)",
+          "price": null,
+          "tags": [],
+          "description": "Special recipe from the mughlai dynasty. Cooked with ground almond and light spices with rich gravy.",
+          "isGf": false,
+          "spice": "mild"
+        }
+      ]
+    },
+    {
+      "id": "seafood",
+      "eyebrow": "From The Ocean",
+      "title": "Seafood",
+      "meta": "6 Items",
+      "isBanquet": false,
+      "banquetRows": [],
+      "items": [
+        {
+          "name": "GOANese FISH CURRY (MILD-MED)",
+          "price": null,
+          "tags": [
+            "*GF"
+          ],
+          "description": "Fresh fillet cooked in a sauce of coriander, cumin, turmeric powder, ground coconut and kokum. A specialty of northwest Indian!!",
+          "isGf": true,
+          "spice": "mild-med"
+        },
+        {
+          "name": "CHILLI PRAWN / FISH (HOT)",
+          "price": null,
+          "tags": [],
+          "description": "Your choice of prawn or fish cooked in chefs homemade chilli sauce, capsicum and onion.",
+          "isGf": false,
+          "spice": "hot"
+        },
+        {
+          "name": "PRAWN MALABAR (MILD-MED)",
+          "price": null,
+          "tags": [
+            "*GF"
+          ],
+          "description": "Delicious succulent shelled prawns, simmered in coconut milk and delicate spices.",
+          "isGf": true,
+          "spice": "mild-med"
+        },
+        {
+          "name": "ANDHRA FISH CURRY (HOT)",
+          "price": null,
+          "tags": [
+            "*GF"
+          ],
+          "description": "Fresh ling fillets cooked in tomato, onion tamarind base sauce and finished with a touch of coconut cream. South Indian Favourite.",
+          "isGf": true,
+          "spice": "hot"
+        },
+        {
+          "name": "SEAFOOD MOILY (MILD-MED)",
+          "price": null,
+          "tags": [
+            "*GF"
+          ],
+          "description": "Mix of prawn, fish and scallop cooked with ground coconut, onions, tomato, fresh curry leaves and mustard seeds.",
+          "isGf": true,
+          "spice": "mild-med"
+        },
+        {
+          "name": "MANGO PRAWN (MILD)",
+          "price": null,
+          "tags": [],
+          "description": "Shelled prawns cooked in mango puree with a touch of spice. Yum!!!",
+          "isGf": false,
+          "spice": "mild"
+        }
+      ]
+    },
+    {
+      "id": "chicken",
+      "eyebrow": "Signature Curries",
+      "title": "Chicken",
+      "meta": "6 Items",
+      "isBanquet": false,
+      "banquetRows": [],
+      "items": [
+        {
+          "name": "PEPPER CHICKEN (MED)",
+          "price": null,
+          "tags": [
+            "GF"
+          ],
+          "description": "Popular among tribal region of India. Thick fillet cooked in special tomato gravy, crushed pepper and coconut milk.",
+          "isGf": true,
+          "spice": "med"
+        },
+        {
+          "name": "MANGO CHICKEN (MILD)",
+          "price": null,
+          "tags": [
+            "*GF"
+          ],
+          "description": "Chicken fillets infused with ground spices, fresh herbs, cashews and finished in mango puree and fresh cream. Chef's another signature dish.",
+          "isGf": true,
+          "spice": "mild"
+        },
+        {
+          "name": "CHETTINAD CHICKEN",
+          "price": null,
+          "tags": [
+            "*GF"
+          ],
+          "description": "Famous dish from the business community of Chennai, chicken morsels cooked in hot, pungent and fresh ground masala.",
+          "isGf": true,
+          "spice": null
+        },
+        {
+          "name": "BUTTER CHICKEN (MILD)",
+          "price": null,
+          "tags": [
+            "*GF"
+          ],
+          "description": "Boneless chicken pieces cooked in tandoor then finished in rich creamy tomato based sauce.",
+          "isGf": true,
+          "spice": "mild"
+        },
+        {
+          "name": "CHICKEN TIKKA MASALA (MILD-MED)",
+          "price": null,
+          "tags": [
+            "*GF"
+          ],
+          "description": "Tandoori chicken fillets cooked with sliced tomatoes, capsicum, onion, fresh coriander and masala sauce.",
+          "isGf": true,
+          "spice": "mild-med"
+        },
+        {
+          "name": "SPICY PAVILION CHICKEN (HOT)",
+          "price": null,
+          "tags": [],
+          "description": "Home style chicken curry cooked with chef's own recipe with touch of fenugreek leaves, garam masala and fresh coriander.",
+          "isGf": false,
+          "spice": "hot"
+        }
+      ]
+    },
+    {
+      "id": "classic-curries",
+      "eyebrow": "Traditional Favourites",
+      "title": "Classic Curries",
+      "meta": "9 Items",
+      "isBanquet": false,
+      "banquetRows": [],
+      "items": [
+        {
+          "name": "ALMOND PUMPKIN LAMB (MILD)",
+          "price": null,
+          "tags": [
+            "*GF"
+          ],
+          "description": "Tender lamb cooked in pumpkin and almond based gravy.",
+          "isGf": true,
+          "spice": "mild"
+        },
+        {
+          "name": "JALFREZI Lamb / Chicken (MED)",
+          "price": null,
+          "tags": [
+            "*GF"
+          ],
+          "description": "Your choice of meat cooked in tangy tomato onion gravy and mix vegetables.",
+          "isGf": true,
+          "spice": "med"
+        },
+        {
+          "name": "VINDALOO Lamb / Beef / Chicken (HOT)",
+          "price": null,
+          "tags": [
+            "*GF"
+          ],
+          "description": "A specialty dish from Goa, boneless meat marinated in unique blend of aromatic spices and vinegar to give it a distinctive flavour.",
+          "isGf": true,
+          "spice": "hot"
+        },
+        {
+          "name": "LAMB ROGAN JOSH (MILD - MED)",
+          "price": null,
+          "tags": [
+            "*GF"
+          ],
+          "description": "A popular preparation of lamb curry from North India with rich gravy, fresh tomatoes and finished with coriander.",
+          "isGf": true,
+          "spice": "mild-med"
+        },
+        {
+          "name": "KORMA Lamb / Beef / Chicken (MILD)",
+          "price": null,
+          "tags": [
+            "*GF"
+          ],
+          "description": "A mild preparation of ground roasted cashew nut, hint of spices and fresh cream.",
+          "isGf": true,
+          "spice": "mild"
+        },
+        {
+          "name": "MADRAS Lamb / Beef / Chicken (MED-HOT)",
+          "price": null,
+          "tags": [
+            "*GF"
+          ],
+          "description": "Special dish from Madras cooked with roasted mustard seeds, coconut milk and fresh curry leaves.",
+          "isGf": true,
+          "spice": "med-hot"
+        },
+        {
+          "name": "SAAGWALA Lamb / Beef / Chicken (MILD - MED)",
+          "price": null,
+          "tags": [
+            "*GF"
+          ],
+          "description": "Punjabi's favourite dish made with puree of spinach, spices and garam masala.",
+          "isGf": true,
+          "spice": "mild-med"
+        },
+        {
+          "name": "BOMBAY BEEF (MILD - MED)",
+          "price": null,
+          "tags": [
+            "*GF"
+          ],
+          "description": "A house special mild beef curry cooked with potatoes and a hint of fenugreek leaves and coconut cream.",
+          "isGf": true,
+          "spice": "mild-med"
+        },
+        {
+          "name": "RAILWAY GOAT CURRY (MED)",
+          "price": null,
+          "tags": [
+            "*GF"
+          ],
+          "description": "Tender goat on the bone cooked with North Indian recipe.",
+          "isGf": true,
+          "spice": "med"
+        }
+      ]
+    },
+    {
+      "id": "kids-meal",
+      "eyebrow": "For Little Guests",
+      "title": "Kids Meal",
+      "meta": "3 Items",
+      "isBanquet": false,
+      "banquetRows": [],
+      "items": [
+        {
+          "name": "MUGLAI CHICKEN TIKKA, CHEESE NAAN & SOFT DRINK",
+          "price": null,
+          "tags": [],
+          "description": "Kids under 12",
+          "isGf": false,
+          "spice": null
+        },
+        {
+          "name": "CHICKEN NUGGETS, CHIPS & SOFT DRINK",
+          "price": null,
+          "tags": [],
+          "description": "Kids under 12",
+          "isGf": false,
+          "spice": null
+        },
+        {
+          "name": "EGG FRIED RICE & SOFT DRINK",
+          "price": null,
+          "tags": [],
+          "description": "Kids under 12",
+          "isGf": false,
+          "spice": null
+        }
+      ]
+    },
+    {
+      "id": "vegetarian",
+      "eyebrow": "Vegetarian Favourites",
+      "title": "Vegetarian",
+      "meta": "13 Items",
+      "isBanquet": false,
+      "banquetRows": [],
+      "items": [
+        {
+          "name": "BAIGAN PATIALA (MILD - MED)",
+          "price": null,
+          "tags": [
+            "*GF"
+          ],
+          "description": "Potatoes and eggplant, perfect combination cooked with selected herbs and spices in onion & butter sauce.",
+          "isGf": true,
+          "spice": "mild-med"
+        },
+        {
+          "name": "BAIGAN CHOLAY (MILD - MED)",
+          "price": null,
+          "tags": [],
+          "description": "Boiled chickpeas and eggplant cooked in gravy of tomatoes, brown onion, garam masala. North Indian delight!!!!",
+          "isGf": false,
+          "spice": "mild-med"
+        },
+        {
+          "name": "ALOO GOBI (MILD - MED)",
+          "price": null,
+          "tags": [
+            "*GF"
+          ],
+          "description": "Fresh cauliflower florets and potatoes tempered with onion, cumin, tomato, green chili, peas and spices.",
+          "isGf": true,
+          "spice": "mild-med"
+        },
+        {
+          "name": "PANEER BUTTER MASALA (MILD)",
+          "price": null,
+          "tags": [],
+          "description": "North Indian delight cooked in rich flavours of cream, ground cashews and hint of spices.",
+          "isGf": false,
+          "spice": "mild"
+        },
+        {
+          "name": "KADAI PANEER (MED)",
+          "price": null,
+          "tags": [
+            "*GF"
+          ],
+          "description": "North Indian delight cooked in rich flavors of roasted capsicum, tomatoes and onion in a semi dry masala sauce.",
+          "isGf": true,
+          "spice": "med"
+        },
+        {
+          "name": "VEGETABLE KORMA (MILD)",
+          "price": null,
+          "tags": [
+            "*GF"
+          ],
+          "description": "Fresh seasonal vegetables cooked in gravy of cashew nuts and creamy mild sauce.",
+          "isGf": true,
+          "spice": "mild"
+        },
+        {
+          "name": "VEGETABLE JALFREZI (MED)",
+          "price": null,
+          "tags": [
+            "*GF"
+          ],
+          "description": "Fresh seasonal vegetables cooked in tangy tomato onion gravy.",
+          "isGf": true,
+          "spice": "med"
+        },
+        {
+          "name": "PALAK PANEER (MILD - MED)",
+          "price": null,
+          "tags": [
+            "*GF"
+          ],
+          "description": "A puree of fresh leafy spinach cooked with cottage cheese and finished with spices.",
+          "isGf": true,
+          "spice": "mild-med"
+        },
+        {
+          "name": "MALAI KOFTA (MILD - MED)",
+          "price": null,
+          "tags": [
+            "*GF"
+          ],
+          "description": "Vegetable dumplings made from potatoes and cottage cheese finished in rich korma sauce.",
+          "isGf": true,
+          "spice": "mild-med"
+        },
+        {
+          "name": "DAHI MAKHNI (MILD)",
+          "price": null,
+          "tags": [
+            "*GF"
+          ],
+          "description": "Black lentils cooked overnight with fresh tomatoes and dry fenugreek leaves.",
+          "isGf": true,
+          "spice": "mild"
+        },
+        {
+          "name": "DAHL TADKA (MILD - MED)",
+          "price": null,
+          "tags": [
+            "*GF"
+          ],
+          "description": "The North Indians delight - lentils simmered in a slow fire overnight and tempered with onion, ginger, garlic and tomatoes.",
+          "isGf": true,
+          "spice": "mild-med"
+        },
+        {
+          "name": "YELLOW DHAL AND SPINACH (MILD - MED)",
+          "price": null,
+          "tags": [
+            "*GF"
+          ],
+          "description": "Most popular of all lentil dishes, slow cooked with onion, ginger, garlic and fresh English spinach and tomatoes.",
+          "isGf": true,
+          "spice": "mild-med"
+        },
+        {
+          "name": "BOMBAY POTATOES (MILD - MED)",
+          "price": null,
+          "tags": [
+            "*GF"
+          ],
+          "description": "Potatoes tempered with cumin, mustard seeds, garlic and ginger, Bombay masala and coriander.",
+          "isGf": true,
+          "spice": "mild-med"
+        }
+      ]
+    },
+    {
+      "id": "rice",
+      "eyebrow": "Aromatic Rice",
+      "title": "Rice",
+      "meta": "6 Items",
+      "isBanquet": false,
+      "banquetRows": [],
+      "items": [
+        {
+          "name": "BASMATI SAFFRON RICE",
+          "price": null,
+          "tags": [],
+          "description": "Rice dish",
+          "isGf": false,
+          "spice": null
+        },
+        {
+          "name": "LEMON RICE",
+          "price": null,
+          "tags": [],
+          "description": "Rice dish",
+          "isGf": false,
+          "spice": null
+        },
+        {
+          "name": "JEERA RICE WITH PEAS",
+          "price": null,
+          "tags": [],
+          "description": "Rice dish",
+          "isGf": false,
+          "spice": null
+        },
+        {
+          "name": "VEGETABLE BIRYANI",
+          "price": null,
+          "tags": [
+            "*GF"
+          ],
+          "description": "Rice cooked with fresh vegetables in a variety of aromatic spices.",
+          "isGf": true,
+          "spice": null
+        },
+        {
+          "name": "BIRIYANI CHICKEN OR LAMB",
+          "price": null,
+          "tags": [
+            "*GF"
+          ],
+          "description": "Basmati rice sealed with your choice of boneless meat in a variety of aromatic spices.",
+          "isGf": true,
+          "spice": null
+        },
+        {
+          "name": "BIRYANI PRAWN",
+          "price": null,
+          "tags": [
+            "*GF"
+          ],
+          "description": "King prawn tossed in special biryani masala and sealed with aromatic basmati rice.",
+          "isGf": true,
+          "spice": null
+        }
+      ]
+    },
+    {
+      "id": "tandoori-breads",
+      "eyebrow": "Fresh From The Tandoor",
+      "title": "Tandoori Breads",
+      "meta": "9 Items",
+      "isBanquet": false,
+      "banquetRows": [],
+      "items": [
+        {
+          "name": "ROTI",
+          "price": null,
+          "tags": [],
+          "description": "Flattened bread made with whole meal flour.",
+          "isGf": false,
+          "spice": null
+        },
+        {
+          "name": "NAAN",
+          "price": null,
+          "tags": [],
+          "description": "Fluffy Plain flour bread baked in tandoor.",
+          "isGf": false,
+          "spice": null
+        },
+        {
+          "name": "BUTTER NAAN",
+          "price": null,
+          "tags": [],
+          "description": "Special flaky and layered plain flour bread.",
+          "isGf": false,
+          "spice": null
+        },
+        {
+          "name": "GARLIC NAAN",
+          "price": null,
+          "tags": [],
+          "description": "Plain flour bread with touch of garlic and freshly chopped coriander.",
+          "isGf": false,
+          "spice": null
+        },
+        {
+          "name": "ALOO PARATHA",
+          "price": null,
+          "tags": [],
+          "description": "Bread stuffed with potato and spices.",
+          "isGf": false,
+          "spice": null
+        },
+        {
+          "name": "CHEESE NAAN",
+          "price": null,
+          "tags": [],
+          "description": "Naan stuffed with tasty cheese.",
+          "isGf": false,
+          "spice": null
+        },
+        {
+          "name": "CHEESE AND GARLIC NAAN",
+          "price": null,
+          "tags": [],
+          "description": "Naan stuffed with tasty cheese and topped with garlic.",
+          "isGf": false,
+          "spice": null
+        },
+        {
+          "name": "CHEESE AND SPINACH NAAN",
+          "price": null,
+          "tags": [],
+          "description": "Stuffed with tasty cheese and fresh spinach.",
+          "isGf": false,
+          "spice": null
+        },
+        {
+          "name": "PISHAWARI NAAN",
+          "price": null,
+          "tags": [],
+          "description": "Naan stuffed with dry fruits and nuts.",
+          "isGf": false,
+          "spice": null
+        }
+      ]
+    },
+    {
+      "id": "side-dishes",
+      "eyebrow": "Perfect Accompaniments",
+      "title": "Side Dishes",
+      "meta": "7 Items",
+      "isBanquet": false,
+      "banquetRows": [],
+      "items": [
+        {
+          "name": "PAPPADUMS",
+          "price": null,
+          "tags": [],
+          "description": "Side dish",
+          "isGf": false,
+          "spice": null
+        },
+        {
+          "name": "CUCUMBER YOGURT",
+          "price": null,
+          "tags": [],
+          "description": "Side dish",
+          "isGf": false,
+          "spice": null
+        },
+        {
+          "name": "SWEET MANGO CHUTNEY",
+          "price": null,
+          "tags": [],
+          "description": "Side dish",
+          "isGf": false,
+          "spice": null
+        },
+        {
+          "name": "MIX PICKLE",
+          "price": null,
+          "tags": [],
+          "description": "Side dish",
+          "isGf": false,
+          "spice": null
+        },
+        {
+          "name": "TOMATO ONION CUCUMBER RAITA",
+          "price": null,
+          "tags": [],
+          "description": "Side dish",
+          "isGf": false,
+          "spice": null
+        },
+        {
+          "name": "CORIANDER SALSA",
+          "price": null,
+          "tags": [],
+          "description": "Side dish",
+          "isGf": false,
+          "spice": null
+        },
+        {
+          "name": "LACHA PYAZ (Spiced Masala Onions)",
+          "price": null,
+          "tags": [],
+          "description": "Side dish",
+          "isGf": false,
+          "spice": null
+        }
+      ]
+    }
+  ]
+}

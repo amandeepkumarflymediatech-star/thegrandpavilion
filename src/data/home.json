@@ -1,0 +1,362 @@
+{
+  "seo": {
+    "title": "Indian Restaurant In Warners Bay, Sydney | Dine In Or Order Indian Food Online",
+    "metaDescription": "Find the places for the best Indian restaurant in Sydney where the top rated and popular The Grand Pavilion restaurant in Warners bay is well known for its delicious Indian cuisine and dine in or order Indian food online delivery.",
+    "robots": "index, follow",
+    "canonical": "/",
+    "keywords": null,
+    "googleSiteVerification": "cx97dnyLV8m9dR4wG8Tx5iZodxguJQz-MGyxjhyo9pc",
+    "openGraph": {
+      "og:title": "The Grand Pavilion: Indian Restaurant",
+      "og:description": "Dine in or Order Online best Indian traditional Food at The Grand pavillion Indian Restaurant.",
+      "og:image": "/wp-content/uploads/2021/05/gallery-image-5-1.jpg"
+    },
+    "twitter": {},
+    "article": {},
+    "jsonLd": [
+      {
+        "@context": "http://schema.org",
+        "@type": "Restaurant",
+        "image": "https://thegrandpavilion.com.au/wp-content/uploads/2021/05/gallery-image-5-1.jpg",
+        "telephone": "0249480092",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Warners Bay",
+          "addressRegion": "NSW",
+          "postalCode": "2282",
+          "streetAddress": "452 The Esplanade"
+        },
+        "name": "The Grand Pavilion Indian Restaurant",
+        "url": "https://thegrandpavilion.com.au/",
+        "email": "contact@tgpeb.com.au",
+        "openingHours": [
+          "SU-SA 10:00-22:00 ",
+          "SU-SA 10:00-22:00 ",
+          "SU-SA 10:00-22:00 ",
+          "SU-SA 10:00-22:00 ",
+          "SU-SA 10:00-22:00 ",
+          "SU-SA 10:00-22:00 ",
+          "SU-SA 10:00-22:00 "
+        ],
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "5",
+          "reviewCount": "256"
+        },
+        "priceRange": "20",
+        "servesCuisine": [
+          "Indian Restaurant"
+        ],
+        "acceptsReservations": "true",
+        "menu": "https://thegrandpavilion.com.au/menu",
+        "paymentAccepted": "Visa, Master Card, Discover, ApplePay, AndroidPay"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Which signature dishes do you recommend for first-time diners?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Every dish at our restaurant is cooked with care and expertise, making all of them flavorful and well-loved. Our signature dishes are ranked as follows: Butter Chicken (#1), Cheese and Garlic Naan (#2), Chicken Tikka Masala (#3), followed by Vegetable Samosa, Vindaloo Beef, and Saagwala Chicken. First-time diners often enjoy starting with these favorites."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you offer vegetarian and vegan options? Can I get gluten-free food?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Absolutely! Our menu includes a wide range of vegetarian and vegan dishes. Many vegetarian recipes can be modified to be vegan using tofu instead of paneer or milk. Additionally, many dishes, including signature items like Butter Chicken, are gluten-free."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I adjust the spice level to my taste?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, you can request any dish to be adjusted for spice level according to your preference, as well as other modifications to suit your taste."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is it important to book in advance?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We highly recommend booking in advance, especially on busy times like Friday nights and weekends. Reservations can be made through our website or via booking platforms."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What benefits will I get by dining at your restaurant?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Dining in offers several advantages: a social and relaxed environment, freshly prepared dishes, the pleasure of being served, and a perfect venue to celebrate special occasions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "I booked a table but need to leave for urgent work. Can I cancel?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, you can cancel your booking according to our restaurant’s cancellation policy."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why is your restaurant so popular in our town?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Our popularity comes from our dedication to catering to diverse dietary preferences. People love our extensive Indian menu, which includes non-vegetarian, vegetarian, and vegan dishes, ensuring there’s something for every palate."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I enjoy Indian street food at your restaurant?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes! We bring authentic Indian street food to Australia. Popular items include Vegetable Samosa, Vegetable Spring Rolls, and Onion Bhaji, giving you the feeling of being in India."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you offer Tandoori dishes on your menu?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, we serve Tandoori Chicken, Mixed Tandoori Platter, Tandoori Prawns, and Tandoori Fish Tikka, all prepared in authentic Indian style."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does your restaurant offer takeout or delivery?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, we provide both takeout and online delivery services, so you can enjoy our food at home."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What about the quality and quantity of food served?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We use fresh ingredients and authentic Indian spices to cook every dish. Expect juicy, tender chicken, flavorful vegetarian dishes, and generous portions—the best taste of Indian cuisine in Australia."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What are your opening and closing hours?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Monday-Wednesday: 5:00 PM – 10:00 PM; Thursday: 11:30 AM – 2:00 PM & 5:00 PM – 10:00 PM; Friday & Saturday: 11:30 AM – 2:00 PM & 5:00 PM – 10:30 PM; Sunday: 11:30 AM – 2:00 PM & 5:00 PM – 10:00 PM."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which Indian dishes would you recommend for someone new to Indian cuisine?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For first-time diners, especially vegetarians, we recommend Malai Kofta, Dal Makhni, Vegetable Korma, Dahi Tadka, Yellow Daal, and Palak (spinach) dishes. These are flavorful, easy to enjoy, and a perfect introduction to Indian cuisine."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "heroSlides": [
+    {
+      "backgroundImage": "/wp-content/uploads/2026/07/Gemini_Generated_Image_olyqjxolyqjxolyq-scaled.png",
+      "title": "Experience the True Taste of India at The Grand Pavilion",
+      "subtitle": "",
+      "description": "Step into a world of authentic Indian flavours, warm hospitality, and unforgettable dining experiences at The Grand Pavilion. Our chefs blend traditional recipes with fresh, premium ingredients to create dishes that celebrate India's rich culinary heritage. Whether you're joining us for a family gathering, a romantic dinner, or a casual meal with friends, every visit promises exceptional taste and welcoming service."
+    },
+    {
+      "backgroundImage": "/wp-content/uploads/2026/06/85871-2.png",
+      "title": "Experience the True Taste of India at The Grand Pavilion",
+      "subtitle": "",
+      "description": "Step into a world of authentic Indian flavours, warm hospitality, and unforgettable dining experiences at The Grand Pavilion. Our chefs blend traditional recipes with fresh, premium ingredients to create dishes that celebrate India's rich culinary heritage. Whether you're joining us for a family gathering, a romantic dinner, or a casual meal with friends, every visit promises exceptional taste and welcoming service."
+    }
+  ],
+  "about": {
+    "heading": "Best Indian Restaurant in Ettalong Beach, Warners Bay & Terrigal Sydney: The Grand Pavilion",
+    "intro": "Best Indian Restaurant in Warners Bay, Sydney, The central coast ( Ettalong Beach, Warners Bay & Terrigal) got charmed with the success of the Grand Pavilion Indian Restaurant. The items in the menu are consciously placed based on the individual taste preferences. The revived interiors will keep you gripped with the memories of the food enjoyed in the company of the loved ones.",
+    "cards": [
+      {
+        "image": "/wp-content/uploads/2022/03/The-all-inclusive-menu.jpg",
+        "subheading": "",
+        "heading": "The all-inclusive menu",
+        "description": "Now your taste buds have a variety of dishes to get satisfied with. The menu is carefully designed to include both vegetarian and non-vegetarian Indian dishes."
+      },
+      {
+        "image": "/wp-content/uploads/2022/03/Healthy-and-fresh-food-1.jpg",
+        "subheading": "",
+        "heading": "Healthy and fresh food",
+        "description": "The freshly harvested ingredients are handpicked to ensure that no compromise is being done with health."
+      },
+      {
+        "image": "/wp-content/uploads/2022/03/Chefs-are-taste-magicians-1.jpg",
+        "subheading": "",
+        "heading": "Chefs are taste-magicians",
+        "description": "The unbeatable recipes of the creative chefs are the reason why people love us so much."
+      }
+    ]
+  },
+  "specials": {
+    "heading": "Check Our Daily Specials",
+    "backgroundImage": "/wp-content/uploads/2021/05/bgfoodicon.png",
+    "items": [
+      {
+        "title": "Malai Kofta",
+        "description": "The tender and juicy dumplings made with the boiled potatoes and cottage cheese taste just wow when glazed in the flavoursome korma sauce.",
+        "price": null
+      },
+      {
+        "title": "Spicy Pavilion Chicken",
+        "description": "The unique but surely the tastiest recipe to cook the chicken with refreshing flavours of fenugreek leaves, garam masala and fresh coriander.",
+        "price": null
+      },
+      {
+        "title": "Almond Pumpkin Lamb",
+        "description": "The succulent lamb obtains the scrumptious impressions of the almond and pumpkin base gravy.",
+        "price": null
+      }
+    ]
+  },
+  "gallery": {
+    "heading": "Our Gallery",
+    "subtitle": "Our chefs work so hard to bring out the ultimate look of the food dishes. You can surely have a glance at the efforts.",
+    "images": [
+      {
+        "src": "/wp-content/uploads/2022/12/aalo-gobi.jpg",
+        "alt": "Grand pavilion Gallery"
+      },
+      {
+        "src": "/wp-content/uploads/2022/12/butter-chicken.jpg",
+        "alt": "Grand pavilion Gallery"
+      },
+      {
+        "src": "/wp-content/uploads/2022/12/chicken-65.jpg",
+        "alt": "Grand pavilion Gallery"
+      },
+      {
+        "src": "/wp-content/uploads/2022/12/header.jpg",
+        "alt": "Grand pavilion Gallery"
+      },
+      {
+        "src": "/wp-content/uploads/2022/12/lamb-chops.jpg",
+        "alt": "Grand pavilion Gallery"
+      },
+      {
+        "src": "/wp-content/uploads/2022/12/lamb-shan-korma.jpg",
+        "alt": "Grand pavilion Gallery"
+      },
+      {
+        "src": "/wp-content/uploads/2022/12/mango-prawn.jpg",
+        "alt": "Grand pavilion Gallery"
+      },
+      {
+        "src": "/wp-content/uploads/2022/12/moily-sea-food.jpg",
+        "alt": "Grand pavilion Gallery"
+      },
+      {
+        "src": "/wp-content/uploads/2022/12/mughai-chicken.jpg",
+        "alt": "Grand pavilion Gallery"
+      },
+      {
+        "src": "/wp-content/uploads/2022/12/naans.jpg",
+        "alt": "Grand pavilion Gallery"
+      },
+      {
+        "src": "/wp-content/uploads/2022/12/nilgiri-chicken.jpg",
+        "alt": "Grand pavilion Gallery"
+      },
+      {
+        "src": "/wp-content/uploads/2022/12/non-veg-mixed.jpg",
+        "alt": "Grand pavilion Gallery"
+      },
+      {
+        "src": "/wp-content/uploads/2022/12/palak-paneer.jpg",
+        "alt": "Grand pavilion Gallery"
+      },
+      {
+        "src": "/wp-content/uploads/2022/12/rice.jpg",
+        "alt": "Grand pavilion Gallery"
+      },
+      {
+        "src": "/wp-content/uploads/2022/12/stuffed-mushroom.jpg",
+        "alt": "Grand pavilion Gallery"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Which signature dishes do you recommend for first-time diners?",
+      "answer": "Every dish at our restaurant is cooked with care and expertise, making all of them flavorful and well-loved. Our signature dishes are ranked as follows: Butter Chicken (#1), Cheese and Garlic Naan (#2), Chicken Tikka Masala (#3), followed by Vegetable Samosa, Vindaloo Beef, and Saagwala Chicken. First-time diners often enjoy starting with these favorites."
+    },
+    {
+      "question": "Do you offer vegetarian and vegan options? Can I get gluten-free food?",
+      "answer": "Absolutely! Our menu includes a wide range of vegetarian and vegan dishes. Many vegetarian recipes can be modified to be vegan using tofu instead of paneer or milk. Additionally, many dishes, including signature items like Butter Chicken, are gluten-free."
+    },
+    {
+      "question": "Can I adjust the spice level to my taste?",
+      "answer": "Yes, you can request any dish to be adjusted for spice level according to your preference, as well as other modifications to suit your taste."
+    },
+    {
+      "question": "Is it important to book in advance?",
+      "answer": "We highly recommend booking in advance, especially on busy times like Friday nights and weekends. Reservations can be made through our website or via booking platforms."
+    },
+    {
+      "question": "What benefits will I get by dining at your restaurant?",
+      "answer": "Dining in offers several advantages: a social and relaxed environment, freshly prepared dishes, the pleasure of being served, and a perfect venue to celebrate special occasions."
+    },
+    {
+      "question": "I booked a table but need to leave for urgent work. Can I cancel?",
+      "answer": "Yes, you can cancel your booking according to our restaurant’s cancellation policy."
+    },
+    {
+      "question": "Why is your restaurant so popular in our town?",
+      "answer": "Our popularity comes from our dedication to catering to diverse dietary preferences. People love our extensive Indian menu, which includes non-vegetarian, vegetarian, and vegan dishes, ensuring there’s something for every palate."
+    },
+    {
+      "question": "Can I enjoy Indian street food at your restaurant?",
+      "answer": "Yes! We bring authentic Indian street food to Australia. Popular items include Vegetable Samosa, Vegetable Spring Rolls, and Onion Bhaji, giving you the feeling of being in India."
+    },
+    {
+      "question": "Do you offer Tandoori dishes on your menu?",
+      "answer": "Yes, we serve Tandoori Chicken, Mixed Tandoori Platter, Tandoori Prawns, and Tandoori Fish Tikka, all prepared in authentic Indian style."
+    },
+    {
+      "question": "Does your restaurant offer takeout or delivery?",
+      "answer": "Yes, we provide both takeout and online delivery services, so you can enjoy our food at home."
+    },
+    {
+      "question": "What about the quality and quantity of food served?",
+      "answer": "We use fresh ingredients and authentic Indian spices to cook every dish. Expect juicy, tender chicken, flavorful vegetarian dishes, and generous portions—the best taste of Indian cuisine in Australia."
+    },
+    {
+      "question": "What are your opening and closing hours?",
+      "answer": "Monday-Wednesday: 5:00 PM – 10:00 PM; Thursday: 11:30 AM – 2:00 PM & 5:00 PM – 10:00 PM; Friday & Saturday: 11:30 AM – 2:00 PM & 5:00 PM – 10:30 PM; Sunday: 11:30 AM – 2:00 PM & 5:00 PM – 10:00 PM."
+    },
+    {
+      "question": "Which Indian dishes would you recommend for someone new to Indian cuisine?",
+      "answer": "For first-time diners, especially vegetarians, we recommend Malai Kofta, Dal Makhni, Vegetable Korma, Dahi Tadka, Yellow Daal, and Palak (spinach) dishes. These are flavorful, easy to enjoy, and a perfect introduction to Indian cuisine."
+    }
+  ],
+  "testimonials": {
+    "heading": "Our Guestbook",
+    "items": [
+      {
+        "quote": "\"The vegetable spring rolls are genuinely awesome. I have no words to explain how awesome they taste.\" Driss Murphy",
+        "author": "Driss Murphy"
+      },
+      {
+        "quote": "\"Hats off to the chefs who come out with completely different and mouth-watering recipes of the chicken.\" Hugo Johansson",
+        "author": "Hugo Johansson"
+      },
+      {
+        "quote": "\"We are so impressed with the food that my family uses to visit the restaurant every weekend. And my kids are fans of Pavilion spicy chicken, so each time they order the same.\" Marco Garcia",
+        "author": "Marco Garcia"
+      }
+    ]
+  }
+}

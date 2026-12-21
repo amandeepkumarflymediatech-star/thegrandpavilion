@@ -1,0 +1,162 @@
+{
+  "seo": {
+    "title": null,
+    "metaDescription": null,
+    "robots": "index, follow",
+    "canonical": "/catering/",
+    "keywords": null,
+    "googleSiteVerification": "cx97dnyLV8m9dR4wG8Tx5iZodxguJQz-MGyxjhyo9pc",
+    "openGraph": {
+      "og:title": "",
+      "og:description": "",
+      "og:image": ""
+    },
+    "twitter": {},
+    "article": {},
+    "jsonLd": [
+      {
+        "@context": "http://schema.org",
+        "@type": "Restaurant",
+        "image": "https://thegrandpavilion.com.au/wp-content/uploads/2021/05/gallery-image-5-1.jpg",
+        "telephone": "0249480092",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Warners Bay",
+          "addressRegion": "NSW",
+          "postalCode": "2282",
+          "streetAddress": "452 The Esplanade"
+        },
+        "name": "The Grand Pavilion Indian Restaurant",
+        "url": "https://thegrandpavilion.com.au/",
+        "email": "contact@tgpeb.com.au",
+        "openingHours": [
+          "SU-SA 10:00-22:00 ",
+          "SU-SA 10:00-22:00 ",
+          "SU-SA 10:00-22:00 ",
+          "SU-SA 10:00-22:00 ",
+          "SU-SA 10:00-22:00 ",
+          "SU-SA 10:00-22:00 ",
+          "SU-SA 10:00-22:00 "
+        ],
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "5",
+          "reviewCount": "256"
+        },
+        "priceRange": "20",
+        "servesCuisine": [
+          "Indian Restaurant"
+        ],
+        "acceptsReservations": "true",
+        "menu": "https://thegrandpavilion.com.au/menu",
+        "paymentAccepted": "Visa, Master Card, Discover, ApplePay, AndroidPay"
+      }
+    ]
+  },
+  "eyebrow": "The Grand Pavilion",
+  "title": "Pavilion",
+  "subtitle": "Introducing Our",
+  "packages": [
+    {
+      "name": "Classic",
+      "price": "$24.99",
+      "per": "Per Person",
+      "rows": [
+        {
+          "label": "2 Starters",
+          "detail": "1 veg + 1 non-veg"
+        },
+        {
+          "label": "2 Mains",
+          "detail": "1 veg + 1 non-veg"
+        },
+        {
+          "label": "1 Biryani",
+          "detail": ""
+        },
+        {
+          "label": "1 Dessert",
+          "detail": ""
+        }
+      ],
+      "featured": false,
+      "badge": null
+    },
+    {
+      "name": "Celebration",
+      "price": "$26.99",
+      "per": "Per Person",
+      "rows": [
+        {
+          "label": "3 Starters",
+          "detail": "2 veg + 1 non-veg"
+        },
+        {
+          "label": "3 Mains",
+          "detail": "2 veg + 1 non-veg"
+        },
+        {
+          "label": "1 Biryani",
+          "detail": ""
+        },
+        {
+          "label": "1 Dessert",
+          "detail": ""
+        }
+      ],
+      "featured": false,
+      "badge": null
+    },
+    {
+      "name": "Grand",
+      "price": "$29.99",
+      "per": "Per Person",
+      "rows": [
+        {
+          "label": "4 Starters",
+          "detail": "2 veg + 2 non-veg"
+        },
+        {
+          "label": "4 Mains",
+          "detail": "2 veg + 2 non-veg"
+        },
+        {
+          "label": "1 Biryani",
+          "detail": ""
+        },
+        {
+          "label": "1 Dessert",
+          "detail": ""
+        }
+      ],
+      "featured": false,
+      "badge": null
+    },
+    {
+      "name": "Royal",
+      "price": "$34.99",
+      "per": "Per Person",
+      "rows": [
+        {
+          "label": "5 Starters",
+          "detail": "2 veg + 3 non-veg"
+        },
+        {
+          "label": "5 Mains",
+          "detail": "2 veg + 3 non-veg"
+        },
+        {
+          "label": "2 Biryanis",
+          "detail": ""
+        },
+        {
+          "label": "2 Desserts",
+          "detail": ""
+        }
+      ],
+      "featured": false,
+      "badge": null
+    }
+  ],
+  "sectionHtml": "<div class=\"gp-catering-inner\">\n        <header class=\"gp-catering-header\">\n            <div class=\"gp-brand-kicker\">The Grand</div>\n            <h1 class=\"gp-brand-title\">Pavilion</h1>\n            <p class=\"gp-intro-script\">Introducing Our</p>\n            <h2 class=\"gp-menu-heading\">Catering Menu &amp; Packages</h2>\n            <p class=\"gp-menu-sub\">For family gatherings, birthdays &amp; celebrations · Minimum 30 guests</p>\n            <div class=\"gp-diamond-divider\">✦</div>\n        </header>\n\n        <h3 class=\"gp-section-title\">Catering Packages</h3>\n        <div class=\"gp-packages-grid\">\n            <article class=\"gp-package-card\">\n                <h4 class=\"gp-package-name\">Classic</h4>\n                <p class=\"gp-package-price\">$24.99</p>\n                <p class=\"gp-package-per\">Per Person</p>\n                <ul class=\"gp-package-rows\">\n                    <li><strong>2 Starters</strong>1 veg + 1 non-veg</li>\n                    <li><strong>2 Mains</strong>1 veg + 1 non-veg</li>\n                    <li><strong>1 Biryani</strong></li>\n                    <li><strong>1 Dessert</strong></li>\n                </ul>\n                <a href=\"#gp-catering-contact\" class=\"gp-package-btn\" data-package=\"Classic ($24.99 / person)\">Contact Us</a>\n            </article>\n\n            <article class=\"gp-package-card\">\n                <h4 class=\"gp-package-name\">Celebration</h4>\n                <p class=\"gp-package-price\">$26.99</p>\n                <p class=\"gp-package-per\">Per Person</p>\n                <ul class=\"gp-package-rows\">\n                    <li><strong>3 Starters</strong>2 veg + 1 non-veg</li>\n                    <li><strong>3 Mains</strong>2 veg + 1 non-veg</li>\n                    <li><strong>1 Biryani</strong></li>\n                    <li><strong>1 Dessert</strong></li>\n                </ul>\n                <a href=\"#gp-catering-contact\" class=\"gp-package-btn\" data-package=\"Celebration ($26.99 / person)\">Contact Us</a>\n            </article>\n\n            <article class=\"gp-package-card\">\n                <h4 class=\"gp-package-name\">Grand</h4>\n                <p class=\"gp-package-price\">$29.99</p>\n                <p class=\"gp-package-per\">Per Person</p>\n                <ul class=\"gp-package-rows\">\n                    <li><strong>4 Starters</strong>2 veg + 2 non-veg</li>\n                    <li><strong>4 Mains</strong>2 veg + 2 non-veg</li>\n                    <li><strong>1 Biryani</strong></li>\n                    <li><strong>1 Dessert</strong></li>\n                </ul>\n                <a href=\"#gp-catering-contact\" class=\"gp-package-btn\" data-package=\"Grand ($29.99 / person)\">Contact Us</a>\n            </article>\n\n            <article class=\"gp-package-card is-featured\">\n                <h4 class=\"gp-package-name\">Royal</h4>\n                <p class=\"gp-package-price\">$34.99</p>\n                <p class=\"gp-package-per\">Per Person</p>\n                <ul class=\"gp-package-rows\">\n                    <li><strong>5 Starters</strong>2 veg + 3 non-veg</li>\n                    <li><strong>5 Mains</strong>2 veg + 3 non-veg</li>\n                    <li><strong>2 Biryanis</strong></li>\n                    <li><strong>2 Desserts</strong></li>\n                </ul>\n                <a href=\"#gp-catering-contact\" class=\"gp-package-btn\" data-package=\"Royal ($34.99 / person)\">Contact Us</a>\n            </article>\n        </div>\n\n        <p class=\"gp-includes-note\">\n            <strong>Every package includes:</strong> Bread basket · White rice · Mirchi ka salan · Raita<br>\n            Grand &amp; Royal also include Pappadums\n        </p>\n\n        <div class=\"gp-diamond-divider\">✦</div>\n\n        <div class=\"gp-starters-wrap\">\n            <h3 class=\"gp-section-title\">Choose Your Starters</h3>\n            <div class=\"gp-starters-grid\">\n                <div>\n                    <h4 class=\"gp-diet-heading\">\n                        <span class=\"gp-diet-badge gp-diet-badge--veg\" aria-hidden=\"true\"></span>\n                        Veg\n                    </h4>\n                    <ul class=\"gp-item-list\">\n                        <li>Veg Samosa</li>\n                        <li>Cut Mirchi</li>\n                        <li>Onion Pakora</li>\n                        <li>Hara Bhara Kabab</li>\n                        <li>Veg Spring Roll</li>\n                        <li>Paneer 65 / Manchurian</li>\n                        <li>Mushroom 65 / Manchurian</li>\n                        <li>Aloo Tikki Chat / Samosa Chat</li>\n                        <li>Veg Manchurian / Chilli</li>\n                        <li>Baby Corn Fry / Manchurian</li>\n                        <li>Paneer Fingers</li>\n                        <li>Paneer Tikka / Malai Paneer</li>\n                    </ul>\n                </div>\n\n                <div>\n                    <h4 class=\"gp-diet-heading\">\n                        <span class=\"gp-diet-badge gp-diet-badge--nonveg\" aria-hidden=\"true\"></span>\n                        Non-Veg\n                    </h4>\n                    <ul class=\"gp-item-list\">\n                        <li>Tandoori Chicken</li>\n                        <li>Pavilion Chicken Tikka</li>\n                        <li>Chicken Malai Kabab</li>\n                        <li>Pachimirchi Chicken Kabab</li>\n                        <li>Pavilion Chicken Pakoda</li>\n                        <li>Chicken Chilli / Manchurian</li>\n                        <li>Pavilion Chicken 65</li>\n                        <li>Chicken Lollipops</li>\n                        <li>Mutton Seekh Kabab</li>\n                        <li>Apollo Fish</li>\n                        <li>Vanjarm Fish Fry</li>\n                        <li>Boneless Fish Fry</li>\n                    </ul>\n                </div>\n            </div>\n        </div>\n\n        <div class=\"gp-badges-row\">\n            <span class=\"gp-badge-pill\">+ Halal</span>\n            <span class=\"gp-badge-pill\">+ 100% Vegetable Oil</span>\n            <span class=\"gp-badge-pill\">+ All Dietary Needs Catered</span>\n            <span class=\"gp-badge-pill\">+ Add a Drinks Package</span>\n        </div>\n\n        <div id=\"gp-catering-contact\" class=\"gp-contact-form-wrap\">\n            <h3 class=\"gp-section-title\">Catering Enquiry</h3>\n            <p class=\"gp-form-subtitle\">Select your package and share your event details below.</p>\n\n            \n            <form class=\"gp-catering-form\" action=\"https://thegrandpavilion.com.au/wp-admin/admin-post.php\" method=\"post\">\n                <input type=\"hidden\" name=\"action\" value=\"gp_catering_enquiry\">\n                <input type=\"hidden\" name=\"redirect_to\" value=\"https://thegrandpavilion.com.au/catering/\">\n                <input type=\"hidden\" id=\"gp_catering_nonce\" name=\"gp_catering_nonce\" value=\"c58773da28\"><input type=\"hidden\" name=\"_wp_http_referer\" value=\"/catering/\">\n                <div class=\"gp-form-field\">\n                    <label for=\"gp-name\">Your Name</label>\n                    <input type=\"text\" id=\"gp-name\" name=\"your_name\" required=\"\">\n                </div>\n\n                <div class=\"gp-form-field\">\n                    <label for=\"gp-email\">Your E-mail</label>\n                    <input type=\"email\" id=\"gp-email\" name=\"your_email\" required=\"\">\n                </div>\n\n                <div class=\"gp-form-field\">\n                    <label for=\"gp-phone\">Phone Number</label>\n                    <input type=\"tel\" id=\"gp-phone\" name=\"phone_number\" required=\"\">\n                </div>\n\n                <div class=\"gp-form-field\">\n                    <label for=\"gp-package\">Catering Package</label>\n                    <select id=\"gp-package\" name=\"catering_package\" required=\"\">\n                        <option value=\"Classic ($24.99 / person)\">Classic — $24.99 per person</option>\n                        <option value=\"Celebration ($26.99 / person)\">Celebration — $26.99 per person</option>\n                        <option value=\"Grand ($29.99 / person)\">Grand — $29.99 per person</option>\n                        <option value=\"Royal ($34.99 / person)\">Royal — $34.99 per person</option>\n                    </select>\n                </div>\n\n                <div class=\"gp-form-field gp-form-field--full\">\n                    <label for=\"gp-message\">Your Message</label>\n                    <textarea id=\"gp-message\" name=\"your_message\" required=\"\"></textarea>\n                </div>\n\n                <div class=\"gp-form-submit-wrap\">\n                    <button type=\"submit\" class=\"gp-submit-btn\">Submit</button>\n                </div>\n            </form>\n        </div>\n\n        <footer class=\"gp-catering-footer\">\n            <div class=\"gp-footer-address\">\n                452 The Esplanade,<br>\n                Warners Bay NSW 2282\n            </div>\n\n            <div class=\"gp-footer-phones\">\n                <a href=\"tel:0469791526\">0469 791 526</a>\n                <span>Restaurant: (02) 4948 0092 · 0093</span>\n            </div>\n\n            <div class=\"gp-enquiry-box\">\n                <strong>Catering Enquiries</strong>\n                <span>Call Venkat Direct</span>\n            </div>\n        </footer>\n    </div>"
+}

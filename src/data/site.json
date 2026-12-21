@@ -1,0 +1,140 @@
+{
+  "name": "The Grand Pavilion",
+  "tagline": "Indian Restaurant in Warners Bay, NSW",
+  "url": "https://thegrandpavilion.com.au",
+  "logo": "/wp-content/uploads/2021/05/logo.png",
+  "favicon": "/wp-content/uploads/2021/05/favicon.jpg",
+  "internalBanner": "/wp-content/uploads/2021/05/internal-banner.jpg",
+  "orderOnlineUrl": "https://thegrandpavilion-warnerbay.twirll.com/menu",
+  "googleSiteVerification": "cx97dnyLV8m9dR4wG8Tx5iZodxguJQz-MGyxjhyo9pc",
+  "branch": {
+    "name": "Warners Bay",
+    "address": "452 The Esplanade, Warners Bay, NSW – 2282, AU",
+    "phones": [
+      "+61249480092",
+      "+61249480093"
+    ],
+    "email": "contact@tgpwb.com.au",
+    "altEmail": "contact@tgpeb.com.au",
+    "hours": "Open Daily: 10:00 AM – 10:00 PM"
+  },
+  "socials": [
+    {
+      "name": "Facebook",
+      "url": "https://www.facebook.com/thegrandpavilion.com.au/"
+    },
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/thegrandpavilionaus/"
+    },
+    {
+      "name": "YouTube",
+      "url": "https://www.youtube.com/@thegrandpavilion5636/featured"
+    }
+  ],
+  "navigation": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "About Us",
+      "href": "/about-us/"
+    },
+    {
+      "label": "Menu",
+      "href": "/warners-bay-menu/",
+      "children": [
+        {
+          "label": "Warners Bay Menu",
+          "href": "/warners-bay-menu/"
+        },
+        {
+          "label": "Best Chicken in Warners Bay",
+          "href": "/best-chicken-in-warners-bay/"
+        },
+        {
+          "label": "Best Lamb in Warners Bay",
+          "href": "/best-lamb-in-warners-bay/"
+        },
+        {
+          "label": "Best Paneer Dish in Warners Bay",
+          "href": "/best-paneer-dish-in-warners-bay/"
+        },
+        {
+          "label": "Best Vegetable in Warners Bay",
+          "href": "/best-vegetable-in-warners-bay/"
+        },
+        {
+          "label": "Best Prawn in Warners Bay",
+          "href": "/best-prawn-in-warners-bay/"
+        },
+        {
+          "label": "Chicken Tikka Masala in Warners Bay",
+          "href": "/chicken-tikka-masala-in-warners-bay/"
+        }
+      ]
+    },
+    {
+      "label": "Our Menu",
+      "href": "/our-menu/"
+    },
+    {
+      "label": "Catering",
+      "href": "/catering/"
+    },
+    {
+      "label": "Offers",
+      "href": "/offers/"
+    },
+    {
+      "label": "Blog",
+      "href": "/blog/"
+    },
+    {
+      "label": "Contact Us",
+      "href": "/contact-us/"
+    }
+  ],
+  "restaurantSchema": {
+    "@context": "http://schema.org",
+    "@type": "Restaurant",
+    "image": "/wp-content/uploads/2021/05/gallery-image-5-1.jpg",
+    "telephone": "0249480092",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Warners Bay",
+      "addressRegion": "NSW",
+      "postalCode": "2282",
+      "streetAddress": "452 The Esplanade"
+    },
+    "name": "The Grand Pavilion Indian Restaurant",
+    "url": "https://thegrandpavilion.com.au/",
+    "email": "contact@tgpeb.com.au",
+    "openingHours": [
+      "SU-SA 10:00-22:00 ",
+      "SU-SA 10:00-22:00 ",
+      "SU-SA 10:00-22:00 ",
+      "SU-SA 10:00-22:00 ",
+      "SU-SA 10:00-22:00 ",
+      "SU-SA 10:00-22:00 ",
+      "SU-SA 10:00-22:00 "
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "5",
+      "reviewCount": "256"
+    },
+    "priceRange": "20",
+    "servesCuisine": [
+      "Indian Restaurant"
+    ],
+    "acceptsReservations": "true",
+    "menu": "https://thegrandpavilion.com.au/menu",
+    "paymentAccepted": "Visa, Master Card, Discover, ApplePay, AndroidPay"
+  },
+  "footerText": [
+    "Timings Sunday- 11:30AM–2:00PM & 5:00PM–10:00PM Monday to Wednesday – 5:00PM – 10:00PM Thursday 11:30AM – 2:00PM & 5:00PM – 10:00PM Friday to Saturday- 11:30AM – 2:00PM & 5:00PM – 10:30PM Locations Best Chicken in Warners Bay Best Lamb in Warners Bay Best Paneer Dish in Warners Bay Best Vegetable in Warners Bay Best Prawn in Warners Bay Chicken Tikka Masala in Warners Bay Warners Bay Address 452 The Esplanade, Warners Bay, NSW – 2282, AU +61249480092 / +61249480093 Connect With Us",
+    "2021 © All rights reserved by The Grand Pavilion Designed and Developed By Flymedia Technology To the top ↑ Up ↑"
+  ]
+}
