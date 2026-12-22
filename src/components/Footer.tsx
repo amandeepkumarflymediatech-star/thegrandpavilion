@@ -153,19 +153,6 @@ export function Footer({ site = siteData }: { site?: typeof siteData }) {
             </div>
           </div>
         </div>
-
-        {/* Helpful Site Navigation Strip */}
-        <div className="mx-auto mt-10 flex max-w-7xl flex-wrap items-center justify-center gap-x-5 gap-y-2 border-t border-white/10 pt-6 text-xs text-neutral-300">
-          <Link href="/" className="hover:text-[#c79a39]">Home</Link>
-          <Link href="/about-us/" className="hover:text-[#c79a39]">About Us</Link>
-          <Link href="/our-menu/" className="hover:text-[#c79a39]">Our Menu</Link>
-          <Link href="/warners-bay-menu/" className="hover:text-[#c79a39]">Warners Bay Menu</Link>
-          <Link href="/catering/" className="hover:text-[#c79a39]">Catering</Link>
-          <Link href="/offers/" className="hover:text-[#c79a39]">Offers</Link>
-          <Link href="/blog/" className="hover:text-[#c79a39]">Blog</Link>
-          <Link href="/book-a-table/" className="hover:text-[#c79a39]">Book A Table</Link>
-          <Link href="/contact-us/" className="hover:text-[#c79a39]">Contact Us</Link>
-        </div>
       </div>
 
       {/* Bottom Copyright */}
