@@ -1,11 +1,26 @@
 'use client';
 
 import { useState, useMemo } from 'react';
-import Link from 'next/link';
 import { Search, Sparkles } from 'lucide-react';
-import { ourMenuData, siteData } from '@/lib/data';
+import { ourMenuData } from '@/lib/data';
 
 type FilterType = 'all' | 'gf' | 'mild' | 'med' | 'hot';
+
+const NAV_SHORT_LABELS: Record<string, string> = {
+  'chefs-special-banquet': 'Banquet',
+  'todays-special': "Today's Special",
+  entree: 'Entrée',
+  'chef-entree': "Chef's Entrée",
+  'chef-mains': "Chef's Mains",
+  seafood: 'Seafood',
+  chicken: 'Chicken',
+  'classic-curries': 'Classic Curries',
+  'kids-meal': 'Kids Meal',
+  vegetarian: 'Vegetarian',
+  rice: 'Rice',
+  'tandoori-breads': 'Tandoori Breads',
+  'side-dishes': 'Side Dishes',
+};
 
 export interface MenuDish {
   dbId?: number;
@@ -74,7 +89,7 @@ export function OurMenuClient({
 
   const filterButtons: Array<{ id: FilterType; label: string }> = [
     { id: 'all', label: 'All' },
-    { id: 'gf', label: '*GF (Gluten Free)' },
+    { id: 'gf', label: '*GF' },
     { id: 'mild', label: 'Mild' },
     { id: 'med', label: 'Medium' },
     { id: 'hot', label: 'Hot' },
@@ -85,23 +100,24 @@ export function OurMenuClient({
       {/* Sticky Top Category Jump Nav (.vs-nav-bar) */}
       <nav
         aria-label="Menu Categories"
-        className="sticky top-[74px] z-30 border-b border-[#e5dccb] bg-white/95 backdrop-blur-md"
+        className="sticky top-0 z-40 border-b border-[#e5dccb] bg-white/95 backdrop-blur-md"
       >
-        <div className="mx-auto flex max-w-[1300px] flex-wrap items-center justify-center gap-x-2 gap-y-1 px-4 py-1 sm:px-6">
+        <div className="no-scrollbar mx-auto flex max-w-[1300px] items-center justify-start gap-1 overflow-x-auto px-4 lg:justify-center sm:px-6">
           {categories.map((cat) => {
             const isActive = activeNavId === cat.id;
+            const navLabel = NAV_SHORT_LABELS[cat.id] || cat.title;
             return (
               <a
                 key={cat.id}
                 href={`#${cat.id}`}
                 onClick={() => setActiveNavId(cat.id)}
-                className={`relative px-3 py-3 text-[13px] transition-colors ${
+                className={`relative shrink-0 whitespace-nowrap px-2.5 py-3.5 text-[13px] transition-colors ${
                   isActive
                     ? 'font-semibold text-[#211d18] after:scale-x-100'
                     : 'font-medium text-[#595248] hover:text-[#211d18] after:scale-x-0'
-                } after:absolute after:bottom-0 after:left-3 after:right-3 after:h-[2px] after:bg-[#f4a01b] after:transition-transform`}
+                } after:absolute after:bottom-0 after:left-2.5 after:right-2.5 after:h-[2px] after:bg-[#f4a01b] after:transition-transform`}
               >
-                {cat.title}
+                {navLabel}
               </a>
             );
           })}
@@ -117,7 +133,7 @@ export function OurMenuClient({
               type="text"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Search dishes, ingredients, or curries..."
+              placeholder="Search menu items..."
               aria-label="Search menu items"
               className="h-10 w-full rounded-[5px] border border-[#e5dccb] bg-[#f8f5ef] pl-3.5 pr-9 text-[13.5px] text-[#211d18] placeholder-[#887f72] outline-none transition focus:border-[#f4a01b] focus:bg-white"
             />
@@ -171,7 +187,7 @@ export function OurMenuClient({
               <section
                 key={cat.id}
                 id={cat.id}
-                className={`scroll-mt-36 rounded-[6px] border p-6 sm:px-9 sm:py-8 ${
+                className={`scroll-mt-[72px] rounded-[6px] border p-6 sm:px-9 sm:py-8 ${
                   cat.isBanquet
                     ? 'border-[rgba(244,160,27,0.45)] border-t-[3px] border-t-[#f4a01b] bg-[#191613] text-white'
                     : isChef
@@ -271,30 +287,16 @@ export function OurMenuClient({
                     ))}
                   </div>
                 )}
+
+                {isChef && (
+                  <div className="mt-5 rounded-[4px] border-l-[3px] border-l-[#f4a01b] bg-[#f8f5ef] px-4 py-3 text-[13px] leading-relaxed text-[#595248]">
+                    <strong className="text-[#211d18]">NOTE:</strong> Any dietary requirements,
+                    please ask one of our friendly staff.
+                  </div>
+                )}
               </section>
             );
           })}
-        </div>
-
-        {/* Bottom CTAs */}
-        <div className="mt-10 flex flex-wrap items-center justify-center gap-4 rounded-[6px] bg-[#191613] p-8 text-center text-white">
-          <p className="w-full text-base font-medium">
-            Ready to dine with us or order takeaway?
-          </p>
-          <Link
-            href="/book-a-table/"
-            className="rounded-[5px] bg-[#af872f] px-6 py-2.5 text-xs font-bold uppercase tracking-wider text-white transition hover:bg-[#c79a39]"
-          >
-            Book A Table
-          </Link>
-          <a
-            href={siteData.orderOnlineUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="rounded-[5px] bg-[#f4a01b] px-6 py-2.5 text-xs font-bold uppercase tracking-wider text-white transition hover:bg-amber-500"
-          >
-            Order Online
-          </a>
         </div>
       </div>
     </div>

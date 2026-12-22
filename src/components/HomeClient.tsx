@@ -56,7 +56,7 @@ export function HomeClient({
         ))}
         <div className="absolute inset-0 bg-black/45" />
 
-        <div className="relative z-10 mx-auto max-w-4xl px-6 py-20 text-center sm:px-12">
+        <div className="relative z-10 mx-auto max-w-4xl px-6 pb-20 pt-32 text-center sm:px-12">
           <h1 className="font-display mx-auto max-w-[760px] text-[40px] font-bold leading-[1.2] text-white drop-shadow sm:text-[60px] lg:text-[70px] lg:leading-[1.15]">
             {activeSlide?.title ||
               'Experience the True Taste of India at The Grand Pavilion'}

@@ -132,3 +132,323 @@ body {
   background: #fbf8f1;
   font-weight: 600;
 }
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Live site Book A Table & Order Online floating buttons (orange <-> dark blue glow) */
+.bookatablebtn {
+  position: fixed;
+  bottom: 25px;
+  left: 20px;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.online_menu1 {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  background-color: #f4a01b;
+  color: #ffffff;
+  padding: 10px 20px;
+  border-radius: 10px;
+  text-decoration: none;
+  animation: glowing1 1500ms infinite;
+}
+
+@keyframes glowing1 {
+  0% {
+    background-color: #f4a01b;
+    box-shadow: 0 0 3px #f4a01b;
+  }
+  50% {
+    background-color: #00008b;
+    box-shadow: 0 0 40px #00008b;
+  }
+  100% {
+    background-color: #f4a01b;
+    box-shadow: 0 0 3px #f4a01b;
+  }
+}
+
+/* ==========================================
+   CHRISTMAS THEME (Top Lights + Garland + Snow + Santa)
+========================================== */
+#xmas-lights {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 34px;
+  z-index: 300;
+  pointer-events: none;
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  overflow: hidden;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.22), transparent);
+}
+
+.xmas-bulb {
+  position: relative;
+  width: 11px;
+  height: 16px;
+  border-radius: 50% 50% 50% 50% / 35% 35% 65% 65%;
+  margin-top: 5px;
+  animation: xmas-twinkle 1.6s infinite ease-in-out alternate;
+}
+
+.xmas-bulb::before {
+  content: '';
+  position: absolute;
+  top: -5px;
+  left: 3px;
+  width: 5px;
+  height: 5px;
+  background: #222;
+  border-radius: 2px 2px 0 0;
+}
+
+.xmas-bulb:nth-child(4n + 1) {
+  background: #ff3b3b;
+  box-shadow: 0 0 12px #ff3b3b;
+  animation-delay: 0s;
+}
+.xmas-bulb:nth-child(4n + 2) {
+  background: #2ecc71;
+  box-shadow: 0 0 12px #2ecc71;
+  animation-delay: 0.4s;
+}
+.xmas-bulb:nth-child(4n + 3) {
+  background: #ffd166;
+  box-shadow: 0 0 12px #ffd166;
+  animation-delay: 0.8s;
+}
+.xmas-bulb:nth-child(4n + 4) {
+  background: #4cc9f0;
+  box-shadow: 0 0 12px #4cc9f0;
+  animation-delay: 1.2s;
+}
+
+@keyframes xmas-twinkle {
+  0% {
+    opacity: 0.55;
+    transform: scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+}
+
+#xmas3-snowfall {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 290;
+  pointer-events: none;
+}
+
+#xmas-snow-toggle {
+  position: fixed;
+  bottom: 132px;
+  left: 20px;
+  z-index: 9999;
+  background: rgba(25, 25, 28, 0.86);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  backdrop-filter: blur(8px);
+  padding: 7px 13px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+#xmas-snow-toggle:hover {
+  transform: translateY(-2px);
+  background: rgba(155, 28, 28, 0.92);
+}
+
+.xmas3-header-lights {
+  position: absolute;
+  left: 0;
+  bottom: -10px;
+  width: 100%;
+  height: 19px;
+  z-index: 260;
+  pointer-events: none;
+  overflow: visible;
+}
+
+.xmas3-header-wire {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 15px;
+}
+
+.xmas3-header-wire path {
+  fill: none;
+  stroke: #c3a66b;
+  stroke-width: 1.5;
+}
+
+.xmas3-bulb {
+  position: absolute;
+  top: 3px;
+  width: 9px;
+  height: 12px;
+  border-radius: 45% 45% 50% 50%;
+  background: var(--xmas3-color);
+  box-shadow:
+    0 0 5px var(--xmas3-color),
+    0 0 11px var(--xmas3-color),
+    0 0 17px var(--xmas3-color);
+  animation: xmas3LightGlow 1.8s infinite alternate;
+}
+
+.xmas3-bulb::before {
+  content: '';
+  position: absolute;
+  top: -3px;
+  left: 3px;
+  width: 3px;
+  height: 4px;
+  background: #c2a66d;
+  border-radius: 2px;
+}
+
+.xmas3-bulb:nth-child(4n + 1) {
+  --xmas3-color: #ff4545;
+}
+.xmas3-bulb:nth-child(4n + 2) {
+  --xmas3-color: #fff0c1;
+  animation-delay: 0.5s;
+}
+.xmas3-bulb:nth-child(4n + 3) {
+  --xmas3-color: #e8b849;
+  animation-delay: 0.9s;
+}
+.xmas3-bulb:nth-child(4n + 4) {
+  --xmas3-color: #54d8a0;
+  animation-delay: 1.2s;
+}
+
+@keyframes xmas3LightGlow {
+  0% {
+    opacity: 0.55;
+    filter: brightness(0.8);
+  }
+  100% {
+    opacity: 1;
+    filter: brightness(1.5);
+  }
+}
+
+#xmas3-floating-santa {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  width: 125px;
+  height: 155px;
+  z-index: 9998;
+  pointer-events: none;
+  animation: xmas3SantaFloat 3.5s ease-in-out infinite;
+  filter: drop-shadow(0 7px 12px rgba(0, 0, 0, 0.2));
+}
+
+#xmas3-floating-santa svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+@keyframes xmas3SantaFloat {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-2deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(2deg);
+  }
+}
+
+.xmas3-sparkle {
+  position: absolute;
+  color: #eac66f;
+  font-size: 17px;
+  animation: xmas3Sparkle 2s infinite ease-in-out;
+  text-shadow: 0 0 8px #f5d98b;
+}
+
+.xmas3-sparkle-one {
+  top: 10px;
+  left: 0;
+}
+
+.xmas3-sparkle-two {
+  top: 42px;
+  right: 0;
+  animation-delay: 0.8s;
+}
+
+.xmas3-sparkle-three {
+  bottom: 30px;
+  left: 5px;
+  animation-delay: 1.3s;
+}
+
+@keyframes xmas3Sparkle {
+  0%,
+  100% {
+    opacity: 0.2;
+    transform: scale(0.7) rotate(0);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.2) rotate(45deg);
+  }
+}
+
+@media (max-width: 767px) {
+  .xmas3-bulb {
+    width: 7px;
+    height: 9px;
+  }
+
+  #xmas3-floating-santa {
+    width: 88px;
+    height: 110px;
+    right: 10px;
+    bottom: 20px;
+  }
+
+  .xmas3-header-lights {
+    height: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .xmas-bulb,
+  .xmas3-bulb,
+  #xmas3-floating-santa,
+  .xmas3-sparkle {
+    animation: none !important;
+  }
+}

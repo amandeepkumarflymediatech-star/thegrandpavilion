@@ -10,6 +10,7 @@ import {
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
 import { FloatingActions } from '@/components/FloatingActions';
+import { ChristmasEffects } from '@/components/ChristmasEffects';
 import { JsonLd } from '@/components/JsonLd';
 import { GlobalScripts } from '@/components/GlobalScripts';
 
@@ -64,6 +65,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
             <main className="flex-1">{children}</main>
             <Footer site={site} />
             <FloatingActions orderOnlineUrl={site.orderOnlineUrl} />
+            <ChristmasEffects />
             <GlobalScripts html={scripts.footerScripts} position="footer" />
           </>
         )}

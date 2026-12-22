@@ -227,32 +227,12 @@ export default async function DynamicSlugPage({
 
             {/* Sticky Sidebar */}
             <aside className="lg:col-span-4">
-              <div className="sticky top-28 space-y-6">
-                <div className="rounded-2xl bg-[#191919] p-6 text-center text-white">
-                  <h3 className="font-display text-3xl text-[#e0b85c]">Craving Indian Food?</h3>
-                  <p className="mt-2 text-sm text-neutral-300">
-                    Dine in at Warners Bay or order fresh Indian dishes online.
-                  </p>
-                  <div className="mt-4 flex flex-col gap-2.5">
-                    <Link
-                      href="/book-a-table/"
-                      className="rounded-md bg-[#af872f] px-4 py-2.5 text-sm font-bold uppercase text-white hover:bg-[#c79a39]"
-                    >
-                      Book A Table
-                    </Link>
-                    <Link
-                      href="/our-menu/"
-                      className="rounded-md border border-white/25 px-4 py-2.5 text-sm font-semibold text-white hover:border-[#e0b85c]"
-                    >
-                      View Our Menu
-                    </Link>
-                  </div>
-                </div>
-
-                <div>
-                  <h3 className="font-display mb-3 text-3xl text-neutral-900">Get in Touch</h3>
-                  <ContactForm defaultSubject={post.title} />
-                </div>
+              <div className="sticky top-6 space-y-6">
+                <ContactForm
+                  variant="blogSidebar"
+                  heading="Contact Us"
+                  defaultSubject={post.title}
+                />
               </div>
             </aside>
           </div>

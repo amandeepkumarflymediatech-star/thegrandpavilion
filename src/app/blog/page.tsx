@@ -14,12 +14,35 @@ export async function generateMetadata(): Promise<Metadata> {
   });
 }
 
-export default async function BlogPage() {
-  const posts = await getAllPostsDynamic();
+export default async function BlogPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ q?: string }>;
+}) {
+  const [{ q }, allPosts] = await Promise.all([
+    searchParams,
+    getAllPostsDynamic(),
+  ]);
+
+  const query = (q || '').trim();
+  const filteredPosts = query
+    ? allPosts.filter(
+        (p) =>
+          p.title.toLowerCase().includes(query.toLowerCase()) ||
+          p.excerpt.toLowerCase().includes(query.toLowerCase())
+      )
+    : allPosts;
+
   return (
     <>
       <PageBanner title="Blog" breadcrumbs={[{ label: 'Blog' }]} />
-      <BlogListView posts={posts} currentPage={1} basePath="/blog" />
+      <BlogListView
+        posts={filteredPosts}
+        recentPosts={allPosts}
+        currentPage={1}
+        basePath="/blog"
+        searchQuery={query}
+      />
     </>
   );
 }
