@@ -2,6 +2,7 @@ import type { NextConfig } from 'next';
 import redirectsData from './src/data/redirects.json';
 
 const nextConfig: NextConfig = {
+  serverExternalPackages: ['ssh2-sftp-client', 'ssh2'],
   images: {
     unoptimized: true,
   },

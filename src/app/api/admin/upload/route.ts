@@ -1,8 +1,14 @@
 import { NextResponse } from 'next/server';
-import fs from 'node:fs/promises';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { isAdminAuthenticated } from '@/lib/admin-auth';
+import {
+  ALLOWED_UPLOAD_EXTS,
+  deleteMediaFile,
+  isWhmSftpConfigured,
+  listMediaFiles,
+  saveMediaFile,
+} from '@/lib/media-storage';
 
 const ALLOWED_FOLDERS = new Set(['og', 'blog', 'pages', 'general']);
 const MAX_FILE_SIZE = 5 * 1024 * 1024; // 5 MB
@@ -15,8 +21,6 @@ const MIME_TO_EXT: Record<string, string> = {
   'image/gif': 'gif',
   'image/avif': 'avif',
 };
-
-const ALLOWED_EXTS = new Set(['jpg', 'jpeg', 'png', 'webp', 'gif', 'avif']);
 
 function sanitizeFolder(input?: string | null): string {
   const clean = String(input || 'og').trim().toLowerCase();
@@ -34,10 +38,6 @@ function sanitizeBaseName(filename: string): string {
   return slug || 'og-image';
 }
 
-function getUploadsRoot() {
-  return path.join(process.cwd(), 'public', 'uploads');
-}
-
 export async function GET(req: Request) {
   if (!(await isAdminAuthenticated())) {
     return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
@@ -46,38 +46,12 @@ export async function GET(req: Request) {
   try {
     const url = new URL(req.url);
     const folder = sanitizeFolder(url.searchParams.get('folder'));
-    const dir = path.join(getUploadsRoot(), folder);
+    const files = await listMediaFiles(folder);
 
-    let entries: string[] = [];
-    try {
-      entries = await fs.readdir(dir);
-    } catch {
-      return NextResponse.json({ folder, files: [] });
-    }
-
-    const items = await Promise.all(
-      entries
-        .filter((name) => {
-          const ext = path.extname(name).slice(1).toLowerCase();
-          return ALLOWED_EXTS.has(ext);
-        })
-        .map(async (name) => {
-          const full = path.join(dir, name);
-          const stat = await fs.stat(full);
-          return {
-            name,
-            url: `/uploads/${folder}/${name}`,
-            size: stat.size,
-            updatedAt: stat.mtime.toISOString(),
-            mtimeMs: stat.mtimeMs,
-          };
-        })
-    );
-
-    items.sort((a, b) => b.mtimeMs - a.mtimeMs);
     return NextResponse.json({
       folder,
-      files: items.map(({ mtimeMs: _m, ...rest }) => rest),
+      storage: isWhmSftpConfigured() ? 'whm-sftp' : 'local',
+      files,
     });
   } catch (err) {
     const message = err instanceof Error ? err.message : 'Failed to list uploads';
@@ -114,9 +88,9 @@ export async function POST(req: Request) {
 
     const rawExt = path.extname(file.name || '').slice(1).toLowerCase();
     const mimeExt = MIME_TO_EXT[file.type.toLowerCase()];
-    const ext = mimeExt || (ALLOWED_EXTS.has(rawExt) ? (rawExt === 'jpeg' ? 'jpg' : rawExt) : '');
+    const ext = mimeExt || (ALLOWED_UPLOAD_EXTS.has(rawExt) ? (rawExt === 'jpeg' ? 'jpg' : rawExt) : '');
 
-    if (!ext || !ALLOWED_EXTS.has(ext)) {
+    if (!ext || !ALLOWED_UPLOAD_EXTS.has(ext)) {
       return NextResponse.json(
         { error: 'Unsupported image format. Please upload PNG, JPG, WEBP, GIF, or AVIF.' },
         { status: 400 }
@@ -127,12 +101,8 @@ export async function POST(req: Request) {
     const uniqueSuffix = `${Date.now().toString(36)}-${crypto.randomBytes(3).toString('hex')}`;
     const filename = `${baseName}-${uniqueSuffix}.${ext}`;
 
-    const targetDir = path.join(getUploadsRoot(), folder);
-    await fs.mkdir(targetDir, { recursive: true });
-    const targetPath = path.join(targetDir, filename);
-
     const bytes = Buffer.from(await file.arrayBuffer());
-    await fs.writeFile(targetPath, bytes);
+    await saveMediaFile(folder, filename, bytes);
 
     return NextResponse.json({
       ok: true,
@@ -141,6 +111,7 @@ export async function POST(req: Request) {
       folder,
       size: file.size,
       contentType: file.type || `image/${ext}`,
+      storage: isWhmSftpConfigured() ? 'whm-sftp' : 'local',
     });
   } catch (err) {
     const message = err instanceof Error ? err.message : 'Failed to upload image.';
@@ -161,14 +132,12 @@ export async function DELETE(req: Request) {
     }
 
     const relative = targetUrl.replace(/^\/uploads\//, '');
-    const uploadsRoot = path.resolve(getUploadsRoot());
-    const resolvedTarget = path.resolve(uploadsRoot, relative);
-
-    if (!resolvedTarget.startsWith(uploadsRoot + path.sep)) {
+    const segments = relative.split('/').filter(Boolean);
+    if (segments.length < 2) {
       return NextResponse.json({ error: 'Invalid upload path.' }, { status: 400 });
     }
 
-    await fs.unlink(resolvedTarget);
+    await deleteMediaFile(segments);
     return NextResponse.json({ ok: true });
   } catch (err) {
     const message = err instanceof Error ? err.message : 'Failed to delete uploaded image.';

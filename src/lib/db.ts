@@ -9,6 +9,14 @@ export function isMysqlConfigured(): boolean {
   return Boolean(process.env.DATABASE_URL || process.env.MYSQL_HOST);
 }
 
+function getMysqlSslConfig() {
+  if (process.env.MYSQL_SSL !== 'true') return undefined;
+  const rejectUnauthorized = process.env.MYSQL_SSL_REJECT_UNAUTHORIZED !== 'false';
+  const rawCa = process.env.MYSQL_SSL_CA;
+  const ca = rawCa ? (rawCa.includes('\\n') ? rawCa.replace(/\\n/g, '\n') : rawCa) : undefined;
+  return ca ? { rejectUnauthorized, ca } : { rejectUnauthorized };
+}
+
 export function getPool(): Pool {
   if (!isMysqlConfigured()) {
     throw new Error(
@@ -17,9 +25,11 @@ export function getPool(): Pool {
   }
 
   if (!globalForMysql.__tgpMysqlPool) {
+    const ssl = getMysqlSslConfig();
     if (process.env.DATABASE_URL) {
       globalForMysql.__tgpMysqlPool = mysql.createPool({
         uri: process.env.DATABASE_URL,
+        ...(ssl ? { ssl } : {}),
         waitForConnections: true,
         connectionLimit: 10,
         queueLimit: 0,
@@ -31,6 +41,7 @@ export function getPool(): Pool {
         user: process.env.MYSQL_USER || 'root',
         password: process.env.MYSQL_PASSWORD || '',
         database: process.env.MYSQL_DATABASE || 'thegrandpavilion',
+        ...(ssl ? { ssl } : {}),
         waitForConnections: true,
         connectionLimit: 10,
         queueLimit: 0,

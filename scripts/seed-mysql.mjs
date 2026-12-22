@@ -43,9 +43,19 @@ async function main() {
 
   console.log(`Connecting to MySQL at ${user}@${host}:${port} (db: ${dbName})...`);
 
+  const ssl =
+    process.env.MYSQL_SSL === 'true'
+      ? {
+          rejectUnauthorized: process.env.MYSQL_SSL_REJECT_UNAUTHORIZED !== 'false',
+          ...(process.env.MYSQL_SSL_CA
+            ? { ca: process.env.MYSQL_SSL_CA.replace(/\\n/g, '\n') }
+            : {}),
+        }
+      : undefined;
+
   const conn = process.env.DATABASE_URL
-    ? await mysql.createConnection({ uri: process.env.DATABASE_URL, multipleStatements: true })
-    : await mysql.createConnection({ host, port, user, password, multipleStatements: true });
+    ? await mysql.createConnection({ uri: process.env.DATABASE_URL, ...(ssl ? { ssl } : {}), multipleStatements: true })
+    : await mysql.createConnection({ host, port, user, password, ...(ssl ? { ssl } : {}), multipleStatements: true });
 
   try {
     if (!process.env.DATABASE_URL) {

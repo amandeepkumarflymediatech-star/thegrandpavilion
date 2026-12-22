@@ -1,5 +1,5 @@
-import fs from 'node:fs/promises';
 import path from 'node:path';
+import { readMediaFile } from '@/lib/media-storage';
 
 export const dynamic = 'force-dynamic';
 
@@ -22,19 +22,24 @@ export async function GET(
     return new Response('Not found', { status: 404 });
   }
 
-  const uploadsRoot = path.resolve(process.cwd(), 'public', 'uploads');
-  const filePath = path.resolve(uploadsRoot, ...segments);
-
-  if (!filePath.startsWith(uploadsRoot + path.sep)) {
+  if (
+    segments.some(
+      (seg) => !seg || seg === '.' || seg === '..' || seg.includes('/') || seg.includes('\\')
+    )
+  ) {
     return new Response('Forbidden', { status: 403 });
   }
 
   try {
-    const data = await fs.readFile(filePath);
-    const ext = path.extname(filePath).toLowerCase();
+    const data = await readMediaFile(segments);
+    if (!data) {
+      return new Response('Not found', { status: 404 });
+    }
+
+    const ext = path.extname(segments[segments.length - 1]).toLowerCase();
     const contentType = EXT_TO_MIME[ext] || 'application/octet-stream';
 
-    return new Response(data, {
+    return new Response(new Uint8Array(data), {
       status: 200,
       headers: {
         'Content-Type': contentType,
