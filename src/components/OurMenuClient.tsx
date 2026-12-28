@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useMemo } from 'react';
+import Link from 'next/link';
 import { Search, Sparkles } from 'lucide-react';
 import { ourMenuData } from '@/lib/data';
 
@@ -140,7 +141,7 @@ export function OurMenuClient({
             <Search className="pointer-events-none absolute right-3 top-1/2 h-4 w-4 -translate-y-1/2 text-[#887f72]" />
           </div>
 
-          <div className="flex flex-wrap gap-2">
+          <div className="flex flex-wrap items-center gap-2">
             {filterButtons.map((btn) => (
               <button
                 key={btn.id}
@@ -155,6 +156,12 @@ export function OurMenuClient({
                 {btn.label}
               </button>
             ))}
+            <Link
+              href="/warners-bay-menu/"
+              className="inline-flex h-[34px] items-center rounded-[5px] border border-[#f4a01b] bg-[#fffaf0] px-3.5 text-xs font-semibold text-[#9a6307] transition hover:bg-[#f4a01b] hover:text-white"
+            >
+              Photo Menu →
+            </Link>
           </div>
         </div>
 

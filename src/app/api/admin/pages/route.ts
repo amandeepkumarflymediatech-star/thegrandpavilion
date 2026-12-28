@@ -3,7 +3,7 @@ import { revalidatePath } from 'next/cache';
 import type { RowDataPacket } from 'mysql2/promise';
 import { isAdminAuthenticated } from '@/lib/admin-auth';
 import { ensureTables, getPool, isMysqlConfigured } from '@/lib/db';
-import { getAllPagesDynamic } from '@/lib/content';
+import { getAllPagesDynamic, invalidateContentCache } from '@/lib/content';
 import { readLocalStore, writeLocalStore } from '@/lib/local-store';
 
 function slugify(str: string): string {
@@ -56,7 +56,8 @@ export async function POST(req: Request) {
       };
       store.deletedPageSlugs = store.deletedPageSlugs.filter((s) => s !== slug);
       writeLocalStore(store);
-      revalidatePath('/', 'layout');
+      invalidateContentCache();
+    revalidatePath('/', 'layout');
       return NextResponse.json({ ok: true, slug, path: pagePath });
     }
 
@@ -69,6 +70,7 @@ export async function POST(req: Request) {
       [slug, pagePath, h1, contentHtml, JSON.stringify(seo)]
     );
 
+    invalidateContentCache();
     revalidatePath('/', 'layout');
     return NextResponse.json({ ok: true, slug, path: pagePath });
   } catch (err) {
@@ -107,7 +109,8 @@ export async function PUT(req: Request) {
         updatedAt: new Date().toISOString(),
       };
       writeLocalStore(store);
-      revalidatePath('/', 'layout');
+      invalidateContentCache();
+    revalidatePath('/', 'layout');
       return NextResponse.json({ ok: true, slug });
     }
 
@@ -124,6 +127,7 @@ export async function PUT(req: Request) {
       [slug, pagePath, h1 || slug, contentHtml, JSON.stringify(seo)]
     );
 
+    invalidateContentCache();
     revalidatePath('/', 'layout');
     return NextResponse.json({ ok: true, slug });
   } catch (err) {
@@ -149,7 +153,8 @@ export async function DELETE(req: Request) {
       delete store.pages[slug];
       if (!store.deletedPageSlugs.includes(slug)) store.deletedPageSlugs.push(slug);
       writeLocalStore(store);
-      revalidatePath('/', 'layout');
+      invalidateContentCache();
+    revalidatePath('/', 'layout');
       return NextResponse.json({ ok: true, deletedSlug: slug });
     }
 
@@ -173,6 +178,7 @@ export async function DELETE(req: Request) {
       [JSON.stringify(delList)]
     );
 
+    invalidateContentCache();
     revalidatePath('/', 'layout');
     return NextResponse.json({ ok: true, deletedSlug: slug });
   } catch (err) {

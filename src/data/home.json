@@ -1,56 +1,19 @@
 {
   "seo": {
-    "title": "Indian Restaurant In Warners Bay, Sydney | Dine In Or Order Indian Food Online",
-    "metaDescription": "Find the places for the best Indian restaurant in Sydney where the top rated and popular The Grand Pavilion restaurant in Warners bay is well known for its delicious Indian cuisine and dine in or order Indian food online delivery.",
+    "title": "Indian Restaurant Warners Bay | The Grand Pavilion",
+    "metaDescription": "Dine in or order authentic Indian food online at The Grand Pavilion in Warners Bay, Lake Macquarie. Curries, tandoori, vegan & gluten-free dining.",
     "robots": "index, follow",
     "canonical": "/",
     "keywords": null,
     "googleSiteVerification": "cx97dnyLV8m9dR4wG8Tx5iZodxguJQz-MGyxjhyo9pc",
     "openGraph": {
-      "og:title": "The Grand Pavilion: Indian Restaurant",
-      "og:description": "Dine in or Order Online best Indian traditional Food at The Grand pavillion Indian Restaurant.",
+      "og:title": "Indian Restaurant Warners Bay | The Grand Pavilion",
+      "og:description": "Dine in or order authentic Indian food online at The Grand Pavilion in Warners Bay, Lake Macquarie.",
       "og:image": "/wp-content/uploads/2021/05/gallery-image-5-1.jpg"
     },
     "twitter": {},
     "article": {},
     "jsonLd": [
-      {
-        "@context": "http://schema.org",
-        "@type": "Restaurant",
-        "image": "https://thegrandpavilion.com.au/wp-content/uploads/2021/05/gallery-image-5-1.jpg",
-        "telephone": "0249480092",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Warners Bay",
-          "addressRegion": "NSW",
-          "postalCode": "2282",
-          "streetAddress": "452 The Esplanade"
-        },
-        "name": "The Grand Pavilion Indian Restaurant",
-        "url": "https://thegrandpavilion.com.au/",
-        "email": "contact@tgpeb.com.au",
-        "openingHours": [
-          "SU-SA 10:00-22:00 ",
-          "SU-SA 10:00-22:00 ",
-          "SU-SA 10:00-22:00 ",
-          "SU-SA 10:00-22:00 ",
-          "SU-SA 10:00-22:00 ",
-          "SU-SA 10:00-22:00 ",
-          "SU-SA 10:00-22:00 "
-        ],
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "5",
-          "reviewCount": "256"
-        },
-        "priceRange": "20",
-        "servesCuisine": [
-          "Indian Restaurant"
-        ],
-        "acceptsReservations": "true",
-        "menu": "https://thegrandpavilion.com.au/menu",
-        "paymentAccepted": "Visa, Master Card, Discover, ApplePay, AndroidPay"
-      },
       {
         "@context": "https://schema.org",
         "@type": "FAQPage",
@@ -165,36 +128,36 @@
   },
   "heroSlides": [
     {
-      "backgroundImage": "/wp-content/uploads/2026/07/Gemini_Generated_Image_olyqjxolyqjxolyq-scaled.png",
+      "backgroundImage": "/wp-content/uploads/2026/07/Gemini_Generated_Image_olyqjxolyqjxolyq-scaled.webp",
       "title": "Experience the True Taste of India at The Grand Pavilion",
       "subtitle": "",
       "description": "Step into a world of authentic Indian flavours, warm hospitality, and unforgettable dining experiences at The Grand Pavilion. Our chefs blend traditional recipes with fresh, premium ingredients to create dishes that celebrate India's rich culinary heritage. Whether you're joining us for a family gathering, a romantic dinner, or a casual meal with friends, every visit promises exceptional taste and welcoming service."
     },
     {
-      "backgroundImage": "/wp-content/uploads/2026/06/85871-2.png",
+      "backgroundImage": "/wp-content/uploads/2026/06/85871-2.webp",
       "title": "Experience the True Taste of India at The Grand Pavilion",
       "subtitle": "",
       "description": "Step into a world of authentic Indian flavours, warm hospitality, and unforgettable dining experiences at The Grand Pavilion. Our chefs blend traditional recipes with fresh, premium ingredients to create dishes that celebrate India's rich culinary heritage. Whether you're joining us for a family gathering, a romantic dinner, or a casual meal with friends, every visit promises exceptional taste and welcoming service."
     }
   ],
   "about": {
-    "heading": "Best Indian Restaurant in Ettalong Beach, Warners Bay & Terrigal Sydney: The Grand Pavilion",
-    "intro": "Best Indian Restaurant in Warners Bay, Sydney, The central coast ( Ettalong Beach, Warners Bay & Terrigal) got charmed with the success of the Grand Pavilion Indian Restaurant. The items in the menu are consciously placed based on the individual taste preferences. The revived interiors will keep you gripped with the memories of the food enjoyed in the company of the loved ones.",
+    "heading": "Best Indian Restaurant in Warners Bay, Lake Macquarie: The Grand Pavilion",
+    "intro": "Discover authentic Indian cuisine at The Grand Pavilion in Warners Bay on Lake Macquarie. Every dish is thoughtfully crafted with traditional spices, fresh produce, and warm hospitality for memorable family dinners, celebrations, and casual lakeside dining.",
     "cards": [
       {
-        "image": "/wp-content/uploads/2022/03/The-all-inclusive-menu.jpg",
+        "image": "/wp-content/uploads/2022/03/The-all-inclusive-menu.webp",
         "subheading": "",
         "heading": "The all-inclusive menu",
         "description": "Now your taste buds have a variety of dishes to get satisfied with. The menu is carefully designed to include both vegetarian and non-vegetarian Indian dishes."
       },
       {
-        "image": "/wp-content/uploads/2022/03/Healthy-and-fresh-food-1.jpg",
+        "image": "/wp-content/uploads/2022/03/Healthy-and-fresh-food-1.webp",
         "subheading": "",
         "heading": "Healthy and fresh food",
         "description": "The freshly harvested ingredients are handpicked to ensure that no compromise is being done with health."
       },
       {
-        "image": "/wp-content/uploads/2022/03/Chefs-are-taste-magicians-1.jpg",
+        "image": "/wp-content/uploads/2022/03/Chefs-are-taste-magicians-1.webp",
         "subheading": "",
         "heading": "Chefs are taste-magicians",
         "description": "The unbeatable recipes of the creative chefs are the reason why people love us so much."
@@ -203,7 +166,7 @@
   },
   "specials": {
     "heading": "Check Our Daily Specials",
-    "backgroundImage": "/wp-content/uploads/2021/05/bgfoodicon.png",
+    "backgroundImage": "/wp-content/uploads/2021/05/bgfoodicon.webp",
     "items": [
       {
         "title": "Malai Kofta",
@@ -227,64 +190,64 @@
     "subtitle": "Our chefs work so hard to bring out the ultimate look of the food dishes. You can surely have a glance at the efforts.",
     "images": [
       {
-        "src": "/wp-content/uploads/2022/12/aalo-gobi.jpg",
-        "alt": "Grand pavilion Gallery"
+        "src": "/wp-content/uploads/2022/12/aalo-gobi.webp",
+        "alt": "Aloo Gobi — Spiced Cauliflower and Potato Curry"
       },
       {
-        "src": "/wp-content/uploads/2022/12/butter-chicken.jpg",
-        "alt": "Grand pavilion Gallery"
+        "src": "/wp-content/uploads/2022/12/butter-chicken.webp",
+        "alt": "Butter Chicken in Rich Creamy Tomato Gravy"
       },
       {
-        "src": "/wp-content/uploads/2022/12/chicken-65.jpg",
-        "alt": "Grand pavilion Gallery"
+        "src": "/wp-content/uploads/2022/12/chicken-65.webp",
+        "alt": "Crispy Spiced Chicken 65 Entrée"
       },
       {
-        "src": "/wp-content/uploads/2022/12/header.jpg",
-        "alt": "Grand pavilion Gallery"
+        "src": "/wp-content/uploads/2022/12/header.webp",
+        "alt": "Signature Indian Dining Feast at The Grand Pavilion"
       },
       {
-        "src": "/wp-content/uploads/2022/12/lamb-chops.jpg",
-        "alt": "Grand pavilion Gallery"
+        "src": "/wp-content/uploads/2022/12/lamb-chops.webp",
+        "alt": "Tandoori Marinated Lamb Chops"
       },
       {
-        "src": "/wp-content/uploads/2022/12/lamb-shan-korma.jpg",
-        "alt": "Grand pavilion Gallery"
+        "src": "/wp-content/uploads/2022/12/lamb-shan-korma.webp",
+        "alt": "Slow-Cooked Lamb Shank Korma"
       },
       {
-        "src": "/wp-content/uploads/2022/12/mango-prawn.jpg",
-        "alt": "Grand pavilion Gallery"
+        "src": "/wp-content/uploads/2022/12/mango-prawn.webp",
+        "alt": "Mild Creamy Mango Prawn Curry"
       },
       {
-        "src": "/wp-content/uploads/2022/12/moily-sea-food.jpg",
-        "alt": "Grand pavilion Gallery"
+        "src": "/wp-content/uploads/2022/12/moily-sea-food.webp",
+        "alt": "Coastal Indian Seafood Moily Curry"
       },
       {
-        "src": "/wp-content/uploads/2022/12/mughai-chicken.jpg",
-        "alt": "Grand pavilion Gallery"
+        "src": "/wp-content/uploads/2022/12/mughai-chicken.webp",
+        "alt": "Mughlai Chicken with Aromatic Spices"
       },
       {
-        "src": "/wp-content/uploads/2022/12/naans.jpg",
-        "alt": "Grand pavilion Gallery"
+        "src": "/wp-content/uploads/2022/12/naans.webp",
+        "alt": "Freshly Baked Tandoori Garlic and Cheese Naan"
       },
       {
-        "src": "/wp-content/uploads/2022/12/nilgiri-chicken.jpg",
-        "alt": "Grand pavilion Gallery"
+        "src": "/wp-content/uploads/2022/12/nilgiri-chicken.webp",
+        "alt": "Herb-Infused Nilgiri Chicken Korma"
       },
       {
-        "src": "/wp-content/uploads/2022/12/non-veg-mixed.jpg",
-        "alt": "Grand pavilion Gallery"
+        "src": "/wp-content/uploads/2022/12/non-veg-mixed.webp",
+        "alt": "Mixed Tandoori Entrée Platter for Two"
       },
       {
-        "src": "/wp-content/uploads/2022/12/palak-paneer.jpg",
-        "alt": "Grand pavilion Gallery"
+        "src": "/wp-content/uploads/2022/12/palak-paneer.webp",
+        "alt": "Palak Paneer with Fresh Spinach and Cottage Cheese"
       },
       {
-        "src": "/wp-content/uploads/2022/12/rice.jpg",
-        "alt": "Grand pavilion Gallery"
+        "src": "/wp-content/uploads/2022/12/rice.webp",
+        "alt": "Fragrant Saffron Basmati Rice and Biryani"
       },
       {
-        "src": "/wp-content/uploads/2022/12/stuffed-mushroom.jpg",
-        "alt": "Grand pavilion Gallery"
+        "src": "/wp-content/uploads/2022/12/stuffed-mushroom.webp",
+        "alt": "Crispy Stuffed Tandoori Mushrooms"
       }
     ]
   },

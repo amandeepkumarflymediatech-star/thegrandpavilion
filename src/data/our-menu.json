@@ -1,57 +1,19 @@
 {
   "seo": {
-    "title": "Our Menu - The Grand Pavilion",
-    "metaDescription": "Visit ths page to check out our menu.",
+    "title": "Our Menu | The Grand Pavilion Warners Bay",
+    "metaDescription": "Explore authentic Indian entrees, curries, tandoori breads, vegan & gluten-free dishes with prices at The Grand Pavilion Warners Bay.",
     "robots": "index, follow",
     "canonical": "/our-menu/",
     "keywords": null,
     "googleSiteVerification": "cx97dnyLV8m9dR4wG8Tx5iZodxguJQz-MGyxjhyo9pc",
     "openGraph": {
-      "og:title": "Our Menu - The Grand Pavilion",
-      "og:description": "Visit ths page to check out our menu.",
-      "og:image": ""
+      "og:title": "Our Menu | The Grand Pavilion Warners Bay",
+      "og:description": "Explore authentic Indian entrees, curries, tandoori breads, vegan & gluten-free dishes at The Grand Pavilion Warners Bay.",
+      "og:image": "/wp-content/uploads/2022/03/The-all-inclusive-menu.jpg"
     },
     "twitter": {},
     "article": {},
-    "jsonLd": [
-      {
-        "@context": "http://schema.org",
-        "@type": "Restaurant",
-        "image": "https://thegrandpavilion.com.au/wp-content/uploads/2021/05/gallery-image-5-1.jpg",
-        "telephone": "0249480092",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Warners Bay",
-          "addressRegion": "NSW",
-          "postalCode": "2282",
-          "streetAddress": "452 The Esplanade"
-        },
-        "name": "The Grand Pavilion Indian Restaurant",
-        "url": "https://thegrandpavilion.com.au/",
-        "email": "contact@tgpeb.com.au",
-        "openingHours": [
-          "SU-SA 10:00-22:00 ",
-          "SU-SA 10:00-22:00 ",
-          "SU-SA 10:00-22:00 ",
-          "SU-SA 10:00-22:00 ",
-          "SU-SA 10:00-22:00 ",
-          "SU-SA 10:00-22:00 ",
-          "SU-SA 10:00-22:00 "
-        ],
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "5",
-          "reviewCount": "256"
-        },
-        "priceRange": "20",
-        "servesCuisine": [
-          "Indian Restaurant"
-        ],
-        "acceptsReservations": "true",
-        "menu": "https://thegrandpavilion.com.au/menu",
-        "paymentAccepted": "Visa, Master Card, Discover, ApplePay, AndroidPay"
-      }
-    ]
+    "jsonLd": []
   },
   "breadcrumbs": [
     {
@@ -144,7 +106,7 @@
       "items": [
         {
           "name": "ONION BHAJI (3 PCS)",
-          "price": null,
+          "price": ".90",
           "tags": [
             "*GF"
           ],
@@ -154,7 +116,7 @@
         },
         {
           "name": "VEGETABLE SAMOSA (2PCS)",
-          "price": null,
+          "price": "$9.90",
           "tags": [],
           "description": "Mashed potatoes, peas and spices filled in a pyramid pastry and crisp fried.",
           "isGf": false,
@@ -162,7 +124,7 @@
         },
         {
           "name": "CURRY PUFFS (8PCS)",
-          "price": null,
+          "price": "$9.90",
           "tags": [],
           "description": "A savoury mixture of curry wrapped in delicate pastry and deep fried.",
           "isGf": false,
@@ -170,7 +132,7 @@
         },
         {
           "name": "VEGETABLE SPRING ROLLS (8PCS)",
-          "price": null,
+          "price": "$9.90",
           "tags": [],
           "description": "Mixed Asian vegetables wrapped in pastry and deep fried.",
           "isGf": false,
@@ -178,7 +140,7 @@
         },
         {
           "name": "TANDOORI PANEER TIKKA (6PCS)",
-          "price": null,
+          "price": "$20.90",
           "tags": [
             "*GF"
           ],
@@ -188,7 +150,7 @@
         },
         {
           "name": "CRISPY STUFFED MUSHROOM (4PCS)",
-          "price": null,
+          "price": "$18.90",
           "tags": [
             "*GF"
           ],
@@ -198,7 +160,7 @@
         },
         {
           "name": "VEGETABLE PLATTER (FOR 2)",
-          "price": null,
+          "price": "$27.90",
           "tags": [
             "*GF"
           ],
@@ -208,7 +170,7 @@
         },
         {
           "name": "TANDOORI CHICKEN TIKKA (4 PCS)",
-          "price": null,
+          "price": ".90",
           "tags": [
             "*GF"
           ],
@@ -218,7 +180,7 @@
         },
         {
           "name": "SHEEK KEBAB (4PCS)",
-          "price": null,
+          "price": "$18.90",
           "tags": [
             "*GF"
           ],
@@ -228,7 +190,7 @@
         },
         {
           "name": "LAMB CHOPS (3PCS)",
-          "price": null,
+          "price": "$22.00",
           "tags": [
             "*GF"
           ],
@@ -238,7 +200,7 @@
         },
         {
           "name": "TANDOORI FISH TIKKA (4PCS)",
-          "price": null,
+          "price": "$20.90",
           "tags": [],
           "description": "Morsels of ling fish marinated in garlic, yoghurt, ground and fresh spices, black salt, mustard and grilled in tandoor.",
           "isGf": false,
@@ -246,7 +208,7 @@
         },
         {
           "name": "TANDOORI PRAWNS (3PCS)",
-          "price": null,
+          "price": "$23.00",
           "tags": [
             "*GF"
           ],
@@ -256,7 +218,7 @@
         },
         {
           "name": "MIX TANDOORI PLATTER (FOR 2)",
-          "price": null,
+          "price": "$32.00",
           "tags": [
             "*GF"
           ],
@@ -266,7 +228,7 @@
         },
         {
           "name": "TANDOORI CHICKEN",
-          "price": null,
+          "price": "Half $15.90 / Full $24.90",
           "tags": [
             "*GF"
           ],
@@ -286,7 +248,7 @@
       "items": [
         {
           "name": "CAULIFLOWER BAZULE",
-          "price": null,
+          "price": "$16.90",
           "tags": [],
           "description": "Cauliflower florets tossed in southern spices and deep fried. South Indian favourite.",
           "isGf": false,
@@ -294,7 +256,7 @@
         },
         {
           "name": "POTATO CAKES",
-          "price": null,
+          "price": "$13.90",
           "tags": [],
           "description": "Potato patties infused with light spices and deep fried, served with mint and tamarind sauce.",
           "isGf": false,
@@ -302,7 +264,7 @@
         },
         {
           "name": "CHICKEN 65",
-          "price": null,
+          "price": "$17.90",
           "tags": [],
           "description": "Chicken strips infused with five spices, herbs, curry leaves and deep fried. South Indian favourite.",
           "isGf": false,
@@ -310,7 +272,7 @@
         },
         {
           "name": "MURG MALAI TIKKA",
-          "price": null,
+          "price": "$19.90",
           "tags": [],
           "description": "Succulent chicken fillets marinated in light spices, cream, cheese and yoghurt. Cooked in tandoor.",
           "isGf": false,
@@ -328,7 +290,7 @@
       "items": [
         {
           "name": "LAMB SHANK Masala / Korma",
-          "price": null,
+          "price": "$27.90",
           "tags": [
             "*GF"
           ],
@@ -338,7 +300,7 @@
         },
         {
           "name": "HANDI GOAT MASALA (HOT)",
-          "price": null,
+          "price": ".90",
           "tags": [],
           "description": "Goat legs on the bone slow cooked in rich tomato, capsicum and onion gravy. Punjabi favourite!!!",
           "isGf": false,
@@ -346,7 +308,7 @@
         },
         {
           "name": "NILGIRI KORMA (MED) Lamb / Chicken",
-          "price": null,
+          "price": "$27.90",
           "tags": [],
           "description": "Boneless chicken or lamb cooked using southern spices and mint, finished with a touch of coconut cream.",
           "isGf": false,
@@ -354,7 +316,7 @@
         },
         {
           "name": "MUGLHAI CHICKEN (MILD)",
-          "price": null,
+          "price": "$27.90",
           "tags": [],
           "description": "Special recipe from the mughlai dynasty. Cooked with ground almond and light spices with rich gravy.",
           "isGf": false,
@@ -372,7 +334,7 @@
       "items": [
         {
           "name": "GOANese FISH CURRY (MILD-MED)",
-          "price": null,
+          "price": ".90",
           "tags": [
             "*GF"
           ],
@@ -382,7 +344,7 @@
         },
         {
           "name": "CHILLI PRAWN / FISH (HOT)",
-          "price": null,
+          "price": "$27.90",
           "tags": [],
           "description": "Your choice of prawn or fish cooked in chefs homemade chilli sauce, capsicum and onion.",
           "isGf": false,
@@ -390,7 +352,7 @@
         },
         {
           "name": "PRAWN MALABAR (MILD-MED)",
-          "price": null,
+          "price": "$27.90",
           "tags": [
             "*GF"
           ],
@@ -400,7 +362,7 @@
         },
         {
           "name": "ANDHRA FISH CURRY (HOT)",
-          "price": null,
+          "price": "$27.90",
           "tags": [
             "*GF"
           ],
@@ -410,7 +372,7 @@
         },
         {
           "name": "SEAFOOD MOILY (MILD-MED)",
-          "price": null,
+          "price": "$27.90",
           "tags": [
             "*GF"
           ],
@@ -420,7 +382,7 @@
         },
         {
           "name": "MANGO PRAWN (MILD)",
-          "price": null,
+          "price": "$27.90",
           "tags": [],
           "description": "Shelled prawns cooked in mango puree with a touch of spice. Yum!!!",
           "isGf": false,
@@ -438,7 +400,7 @@
       "items": [
         {
           "name": "PEPPER CHICKEN (MED)",
-          "price": null,
+          "price": "$24.90",
           "tags": [
             "GF"
           ],
@@ -448,7 +410,7 @@
         },
         {
           "name": "MANGO CHICKEN (MILD)",
-          "price": null,
+          "price": "$24.90",
           "tags": [
             "*GF"
           ],
@@ -458,7 +420,7 @@
         },
         {
           "name": "CHETTINAD CHICKEN",
-          "price": null,
+          "price": "$24.90",
           "tags": [
             "*GF"
           ],
@@ -468,7 +430,7 @@
         },
         {
           "name": "BUTTER CHICKEN (MILD)",
-          "price": null,
+          "price": "$24.90",
           "tags": [
             "*GF"
           ],
@@ -478,7 +440,7 @@
         },
         {
           "name": "CHICKEN TIKKA MASALA (MILD-MED)",
-          "price": null,
+          "price": "$24.90",
           "tags": [
             "*GF"
           ],
@@ -488,7 +450,7 @@
         },
         {
           "name": "SPICY PAVILION CHICKEN (HOT)",
-          "price": null,
+          "price": "$24.90",
           "tags": [],
           "description": "Home style chicken curry cooked with chef's own recipe with touch of fenugreek leaves, garam masala and fresh coriander.",
           "isGf": false,
@@ -506,7 +468,7 @@
       "items": [
         {
           "name": "ALMOND PUMPKIN LAMB (MILD)",
-          "price": null,
+          "price": "$26.90",
           "tags": [
             "*GF"
           ],
@@ -516,7 +478,7 @@
         },
         {
           "name": "JALFREZI Lamb / Chicken (MED)",
-          "price": null,
+          "price": "$26.90",
           "tags": [
             "*GF"
           ],
@@ -526,7 +488,7 @@
         },
         {
           "name": "VINDALOO Lamb / Beef / Chicken (HOT)",
-          "price": null,
+          "price": "$26.90",
           "tags": [
             "*GF"
           ],
@@ -536,7 +498,7 @@
         },
         {
           "name": "LAMB ROGAN JOSH (MILD - MED)",
-          "price": null,
+          "price": "$26.90",
           "tags": [
             "*GF"
           ],
@@ -546,7 +508,7 @@
         },
         {
           "name": "KORMA Lamb / Beef / Chicken (MILD)",
-          "price": null,
+          "price": "$26.90",
           "tags": [
             "*GF"
           ],
@@ -556,7 +518,7 @@
         },
         {
           "name": "MADRAS Lamb / Beef / Chicken (MED-HOT)",
-          "price": null,
+          "price": "$26.90",
           "tags": [
             "*GF"
           ],
@@ -566,7 +528,7 @@
         },
         {
           "name": "SAAGWALA Lamb / Beef / Chicken (MILD - MED)",
-          "price": null,
+          "price": "$26.90",
           "tags": [
             "*GF"
           ],
@@ -576,7 +538,7 @@
         },
         {
           "name": "BOMBAY BEEF (MILD - MED)",
-          "price": null,
+          "price": "$26.90",
           "tags": [
             "*GF"
           ],
@@ -586,7 +548,7 @@
         },
         {
           "name": "RAILWAY GOAT CURRY (MED)",
-          "price": null,
+          "price": "$26.90",
           "tags": [
             "*GF"
           ],
@@ -640,7 +602,7 @@
       "items": [
         {
           "name": "BAIGAN PATIALA (MILD - MED)",
-          "price": null,
+          "price": ".90",
           "tags": [
             "*GF"
           ],
@@ -650,7 +612,7 @@
         },
         {
           "name": "BAIGAN CHOLAY (MILD - MED)",
-          "price": null,
+          "price": ".90",
           "tags": [],
           "description": "Boiled chickpeas and eggplant cooked in gravy of tomatoes, brown onion, garam masala. North Indian delight!!!!",
           "isGf": false,
@@ -658,7 +620,7 @@
         },
         {
           "name": "ALOO GOBI (MILD - MED)",
-          "price": null,
+          "price": ".90",
           "tags": [
             "*GF"
           ],
@@ -668,7 +630,7 @@
         },
         {
           "name": "PANEER BUTTER MASALA (MILD)",
-          "price": null,
+          "price": "$22.90",
           "tags": [],
           "description": "North Indian delight cooked in rich flavours of cream, ground cashews and hint of spices.",
           "isGf": false,
@@ -676,7 +638,7 @@
         },
         {
           "name": "KADAI PANEER (MED)",
-          "price": null,
+          "price": "$22.90",
           "tags": [
             "*GF"
           ],
@@ -686,7 +648,7 @@
         },
         {
           "name": "VEGETABLE KORMA (MILD)",
-          "price": null,
+          "price": "$22.90",
           "tags": [
             "*GF"
           ],
@@ -696,7 +658,7 @@
         },
         {
           "name": "VEGETABLE JALFREZI (MED)",
-          "price": null,
+          "price": "$22.90",
           "tags": [
             "*GF"
           ],
@@ -706,7 +668,7 @@
         },
         {
           "name": "PALAK PANEER (MILD - MED)",
-          "price": null,
+          "price": ".90",
           "tags": [
             "*GF"
           ],
@@ -716,7 +678,7 @@
         },
         {
           "name": "MALAI KOFTA (MILD - MED)",
-          "price": null,
+          "price": "$22.90",
           "tags": [
             "*GF"
           ],
@@ -726,7 +688,7 @@
         },
         {
           "name": "DAHI MAKHNI (MILD)",
-          "price": null,
+          "price": "$19.90",
           "tags": [
             "*GF"
           ],
@@ -736,7 +698,7 @@
         },
         {
           "name": "DAHL TADKA (MILD - MED)",
-          "price": null,
+          "price": ".90",
           "tags": [
             "*GF"
           ],
@@ -746,7 +708,7 @@
         },
         {
           "name": "YELLOW DHAL AND SPINACH (MILD - MED)",
-          "price": null,
+          "price": "$18.90",
           "tags": [
             "*GF"
           ],
@@ -756,7 +718,7 @@
         },
         {
           "name": "BOMBAY POTATOES (MILD - MED)",
-          "price": null,
+          "price": "$19.90",
           "tags": [
             "*GF"
           ],
@@ -776,7 +738,7 @@
       "items": [
         {
           "name": "BASMATI SAFFRON RICE",
-          "price": null,
+          "price": "S $4.00 / L $5.00",
           "tags": [],
           "description": "Rice dish",
           "isGf": false,
@@ -784,7 +746,7 @@
         },
         {
           "name": "LEMON RICE",
-          "price": null,
+          "price": "$8.90",
           "tags": [],
           "description": "Rice dish",
           "isGf": false,
@@ -792,7 +754,7 @@
         },
         {
           "name": "JEERA RICE WITH PEAS",
-          "price": null,
+          "price": "$10.90",
           "tags": [],
           "description": "Rice dish",
           "isGf": false,
@@ -800,7 +762,7 @@
         },
         {
           "name": "VEGETABLE BIRYANI",
-          "price": null,
+          "price": ".90",
           "tags": [
             "*GF"
           ],
@@ -810,7 +772,7 @@
         },
         {
           "name": "BIRIYANI CHICKEN OR LAMB",
-          "price": null,
+          "price": ".90",
           "tags": [
             "*GF"
           ],
@@ -820,7 +782,7 @@
         },
         {
           "name": "BIRYANI PRAWN",
-          "price": null,
+          "price": ".90",
           "tags": [
             "*GF"
           ],
@@ -840,7 +802,7 @@
       "items": [
         {
           "name": "ROTI",
-          "price": null,
+          "price": "$3.50",
           "tags": [],
           "description": "Flattened bread made with whole meal flour.",
           "isGf": false,
@@ -848,7 +810,7 @@
         },
         {
           "name": "NAAN",
-          "price": null,
+          "price": "$4.20",
           "tags": [],
           "description": "Fluffy Plain flour bread baked in tandoor.",
           "isGf": false,
@@ -856,7 +818,7 @@
         },
         {
           "name": "BUTTER NAAN",
-          "price": null,
+          "price": "$4.90",
           "tags": [],
           "description": "Special flaky and layered plain flour bread.",
           "isGf": false,
@@ -864,7 +826,7 @@
         },
         {
           "name": "GARLIC NAAN",
-          "price": null,
+          "price": "$4.90",
           "tags": [],
           "description": "Plain flour bread with touch of garlic and freshly chopped coriander.",
           "isGf": false,
@@ -872,7 +834,7 @@
         },
         {
           "name": "ALOO PARATHA",
-          "price": null,
+          "price": "$6.50",
           "tags": [],
           "description": "Bread stuffed with potato and spices.",
           "isGf": false,
@@ -880,7 +842,7 @@
         },
         {
           "name": "CHEESE NAAN",
-          "price": null,
+          "price": "$5.90",
           "tags": [],
           "description": "Naan stuffed with tasty cheese.",
           "isGf": false,
@@ -888,7 +850,7 @@
         },
         {
           "name": "CHEESE AND GARLIC NAAN",
-          "price": null,
+          "price": "$6.50",
           "tags": [],
           "description": "Naan stuffed with tasty cheese and topped with garlic.",
           "isGf": false,
@@ -896,7 +858,7 @@
         },
         {
           "name": "CHEESE AND SPINACH NAAN",
-          "price": null,
+          "price": "$6.50",
           "tags": [],
           "description": "Stuffed with tasty cheese and fresh spinach.",
           "isGf": false,
@@ -904,7 +866,7 @@
         },
         {
           "name": "PISHAWARI NAAN",
-          "price": null,
+          "price": "$6.50",
           "tags": [],
           "description": "Naan stuffed with dry fruits and nuts.",
           "isGf": false,
@@ -922,7 +884,7 @@
       "items": [
         {
           "name": "PAPPADUMS",
-          "price": null,
+          "price": ".00",
           "tags": [],
           "description": "Side dish",
           "isGf": false,
@@ -930,7 +892,7 @@
         },
         {
           "name": "CUCUMBER YOGURT",
-          "price": null,
+          "price": "$3.00",
           "tags": [],
           "description": "Side dish",
           "isGf": false,
@@ -938,7 +900,7 @@
         },
         {
           "name": "SWEET MANGO CHUTNEY",
-          "price": null,
+          "price": "$3.00",
           "tags": [],
           "description": "Side dish",
           "isGf": false,
@@ -946,7 +908,7 @@
         },
         {
           "name": "MIX PICKLE",
-          "price": null,
+          "price": "$3.00",
           "tags": [],
           "description": "Side dish",
           "isGf": false,
@@ -954,7 +916,7 @@
         },
         {
           "name": "TOMATO ONION CUCUMBER RAITA",
-          "price": null,
+          "price": ".00",
           "tags": [],
           "description": "Side dish",
           "isGf": false,
@@ -962,7 +924,7 @@
         },
         {
           "name": "CORIANDER SALSA",
-          "price": null,
+          "price": ".00",
           "tags": [],
           "description": "Side dish",
           "isGf": false,
@@ -970,7 +932,7 @@
         },
         {
           "name": "LACHA PYAZ (Spiced Masala Onions)",
-          "price": null,
+          "price": ".90",
           "tags": [],
           "description": "Side dish",
           "isGf": false,

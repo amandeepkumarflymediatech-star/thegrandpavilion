@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import Link from 'next/link';
 import { X } from 'lucide-react';
 
 interface OfferBanner {
@@ -29,6 +30,32 @@ export function OffersClient({ banners }: { banners: OfferBanner[] }) {
               />
             </button>
           ))}
+        </div>
+
+        {/* Accessible Offer Summary & Terms in Text */}
+        <div className="mt-10 rounded-[10px] border border-amber-200/80 bg-[#fcfaf5] p-6 sm:p-8">
+          <h2 className="text-xl font-bold text-neutral-900">
+            Warners Bay Dine-In &amp; Takeaway Specials — Terms &amp; Availability
+          </h2>
+          <p className="mt-2 text-sm leading-relaxed text-neutral-700">
+            Explore seasonal dishes including Veg Manchurian, Hariyali Chicken Tikka, Aloo Tikki Chaat, and selected evening takeaway bundles at The Grand Pavilion, 452 The Esplanade, Warners Bay NSW 2282.
+          </p>
+          <ul className="mt-4 grid gap-2 text-xs text-neutral-600 sm:grid-cols-2">
+            <li>• Valid at The Grand Pavilion Warners Bay unless noted otherwise on the offer graphic.</li>
+            <li>• Offers cannot be combined with other discounts, banquet packages, or third-party vouchers.</li>
+            <li>• Subject to daily kitchen availability; please call (02) 4948 0092 to confirm current specials before ordering.</li>
+            <li>
+              •{' '}
+              <Link href="/our-menu/" className="font-semibold text-[#af872f] underline">
+                Browse Full Priced Menu
+              </Link>{' '}
+              or{' '}
+              <Link href="/book-a-table/" className="font-semibold text-[#af872f] underline">
+                Book a Table Online
+              </Link>
+              .
+            </li>
+          </ul>
         </div>
       </div>
 

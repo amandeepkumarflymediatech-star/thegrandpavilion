@@ -6,6 +6,7 @@ import {
   getAllFaqSectionsDynamic,
   getHomeDynamic,
   getSettingRaw,
+  invalidateContentCache,
   type FaqItem,
   type FaqSectionConfig,
 } from '@/lib/content';
@@ -72,6 +73,7 @@ async function saveFaqSectionsMap(
     }
   }
 
+  invalidateContentCache();
   revalidatePath(nextSection.path, 'page');
   revalidatePath('/', 'page');
   return nextSection;

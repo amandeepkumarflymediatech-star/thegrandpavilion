@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
+import { Phone } from 'lucide-react';
 import { siteData } from '@/lib/data';
 
 const LIVE_NAV_LINKS = [
@@ -12,6 +13,7 @@ const LIVE_NAV_LINKS = [
   { label: 'Blog', href: '/blog/', external: false },
   { label: 'Catering', href: '/catering/', external: false },
   { label: 'Offers', href: '/offers/', external: false },
+  { label: 'Contact Us', href: '/contact-us/', external: false },
 ];
 
 export function Header({ site = siteData }: { site?: typeof siteData }) {
@@ -56,13 +58,16 @@ export function Header({ site = siteData }: { site?: typeof siteData }) {
             <img
               src={site.logo}
               alt="The Grand Pavilion Indian Restaurant"
+              width={169}
+              height={57}
+              decoding="sync"
               className="h-[46px] w-auto object-contain sm:h-[54px] lg:h-[57px]"
             />
           </Link>
 
           {/* Desktop Nav — matches live TwentyTwenty primary-menu */}
           <nav className="hidden items-center lg:flex" aria-label="Horizontal">
-            <ul className="flex flex-wrap items-center justify-end gap-x-7 xl:gap-x-11">
+            <ul className="flex flex-wrap items-center justify-end gap-x-6 xl:gap-x-9">
               {LIVE_NAV_LINKS.map((item) => {
                 const isActive =
                   item.href === '/'
@@ -74,7 +79,7 @@ export function Header({ site = siteData }: { site?: typeof siteData }) {
                     <Link
                       href={item.href}
                       aria-current={isActive ? 'page' : undefined}
-                      className={`text-[16px] font-medium leading-tight tracking-normal text-white transition-colors hover:text-[#f4a01b] hover:underline ${
+                      className={`text-[15px] font-medium leading-tight tracking-normal text-white transition-colors hover:text-[#f4a01b] hover:underline xl:text-[16px] ${
                         isActive ? 'underline' : 'no-underline'
                       }`}
                     >
@@ -89,34 +94,56 @@ export function Header({ site = siteData }: { site?: typeof siteData }) {
                   href={site.orderOnlineUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-[16px] font-medium leading-tight tracking-normal text-white no-underline transition-colors hover:text-[#f4a01b] hover:underline"
+                  className="text-[15px] font-medium leading-tight tracking-normal text-white no-underline transition-colors hover:text-[#f4a01b] hover:underline xl:text-[16px]"
                 >
                   Order Online
+                </a>
+              </li>
+
+              <li>
+                <a
+                  href={`tel:${site.branch.phones[0]}`}
+                  className="inline-flex items-center gap-1.5 rounded-full border border-[#f4a01b]/55 bg-[#f4a01b]/15 px-3.5 py-1.5 text-[14px] font-semibold text-[#f6c670] transition hover:bg-[#f4a01b] hover:text-white"
+                  aria-label="Call Warners Bay restaurant"
+                >
+                  <Phone className="h-3.5 w-3.5" />
+                  <span>02 4948 0092</span>
                 </a>
               </li>
             </ul>
           </nav>
 
-          {/* Mobile menu toggle — matches live TwentyTwenty .mobile-nav-toggle */}
-          <button
-            type="button"
-            onClick={() => setMobileOpen(true)}
-            aria-expanded={mobileOpen}
-            aria-controls="mobile-menu-modal"
-            aria-label="Toggle Menu"
-            className="toggle nav-toggle mobile-nav-toggle inline-flex items-center justify-center p-2 text-white transition-colors hover:text-[#f4a01b] lg:hidden"
-          >
-            <svg
-              aria-hidden="true"
-              className="h-6 w-6"
-              viewBox="0 0 24 24"
-              fill="currentColor"
+          {/* Mobile call shortcut + menu toggle */}
+          <div className="flex items-center gap-2 lg:hidden">
+            <a
+              href={`tel:${site.branch.phones[0]}`}
+              className="inline-flex items-center gap-1 rounded-full border border-[#f4a01b]/60 bg-[#f4a01b]/20 px-2.5 py-1.5 text-xs font-semibold text-[#f6c670] transition hover:bg-[#f4a01b] hover:text-white"
+              aria-label="Call Warners Bay restaurant"
             >
-              <rect x="2" y="4" width="20" height="2.6" rx="1" />
-              <rect x="2" y="10.7" width="20" height="2.6" rx="1" />
-              <rect x="2" y="17.4" width="20" height="2.6" rx="1" />
-            </svg>
-          </button>
+              <Phone className="h-3.5 w-3.5" />
+              <span>02 4948 0092</span>
+            </a>
+
+            <button
+              type="button"
+              onClick={() => setMobileOpen(true)}
+              aria-expanded={mobileOpen}
+              aria-controls="mobile-menu-modal"
+              aria-label="Toggle Menu"
+              className="toggle nav-toggle mobile-nav-toggle inline-flex items-center justify-center p-2 text-white transition-colors hover:text-[#f4a01b]"
+            >
+              <svg
+                aria-hidden="true"
+                className="h-6 w-6"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+              >
+                <rect x="2" y="4" width="20" height="2.6" rx="1" />
+                <rect x="2" y="10.7" width="20" height="2.6" rx="1" />
+                <rect x="2" y="17.4" width="20" height="2.6" rx="1" />
+              </svg>
+            </button>
+          </div>
         </div>
 
         {/* Christmas Header Garland Lights (matches live xmas3-header-lights) */}

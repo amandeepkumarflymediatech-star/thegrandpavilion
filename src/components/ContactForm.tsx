@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import Link from 'next/link';
 import { CheckCircle2 } from 'lucide-react';
 import { TurnstileWidget } from './TurnstileWidget';
 
@@ -174,6 +175,13 @@ export function ContactForm({
           >
             {status === 'submitting' ? 'Sending...' : 'Submit'}
           </button>
+          <p className="pt-1 text-[11px] text-neutral-600">
+            Protected under our{' '}
+            <Link href="/privacy-policy/" className="font-medium text-[#8f6b1e] underline">
+              Privacy Policy
+            </Link>
+            .
+          </p>
         </form>
       </div>
     );
@@ -258,7 +266,7 @@ export function ContactForm({
         <p className="rounded bg-red-50 p-3 text-sm font-medium text-red-700">{errorMsg}</p>
       )}
 
-      <div>
+      <div className="flex flex-wrap items-center justify-between gap-4">
         <button
           type="submit"
           disabled={status === 'submitting'}
@@ -266,6 +274,13 @@ export function ContactForm({
         >
           {status === 'submitting' ? 'Sending...' : 'Submit'}
         </button>
+        <p className="text-xs text-neutral-500">
+          By submitting, you agree to our{' '}
+          <Link href="/privacy-policy/" className="font-medium text-[#af872f] underline hover:text-black">
+            Privacy Policy
+          </Link>
+          .
+        </p>
       </div>
     </form>
   );

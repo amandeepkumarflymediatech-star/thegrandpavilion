@@ -3,7 +3,7 @@ import { revalidatePath } from 'next/cache';
 import type { RowDataPacket } from 'mysql2/promise';
 import { isAdminAuthenticated } from '@/lib/admin-auth';
 import { ensureTables, getPool, isMysqlConfigured } from '@/lib/db';
-import { getAllPostsDynamic, getCategoriesDynamic } from '@/lib/content';
+import { getAllPostsDynamic, getCategoriesDynamic, invalidateContentCache } from '@/lib/content';
 import { readLocalStore, writeLocalStore } from '@/lib/local-store';
 import { postsData, taxonomiesData, type PostItem } from '@/lib/data';
 
@@ -129,7 +129,8 @@ export async function POST(req: Request) {
 
       store.posts = [newPost, ...store.posts];
       writeLocalStore(store);
-      revalidatePath('/', 'layout');
+      invalidateContentCache();
+    revalidatePath('/', 'layout');
       return NextResponse.json({ ok: true, id: nextId, slug });
     }
 
@@ -197,6 +198,7 @@ export async function POST(req: Request) {
       await pool.execute(`INSERT IGNORE INTO post_tags (post_id, tag_id) VALUES (?, ?)`, [nextId, tagId]);
     }
 
+    invalidateContentCache();
     revalidatePath('/', 'layout');
     return NextResponse.json({ ok: true, id: nextId, slug });
   } catch (err) {

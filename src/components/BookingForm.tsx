@@ -1,18 +1,34 @@
 'use client';
 
 import { useState } from 'react';
+import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { Phone } from 'lucide-react';
 import { siteData } from '@/lib/data';
 import { TurnstileWidget } from './TurnstileWidget';
 
-const TIME_SLOTS = [
+const LUNCH_TIME_SLOTS = [
+  '11:30am', '11:45am',
+  '12:00pm', '12:15pm', '12:30pm', '12:45pm',
+  '01:00pm', '01:15pm', '01:30pm', '01:45pm',
+];
+
+const DINNER_TIME_SLOTS = [
   '05:00pm', '05:15pm', '05:30pm', '05:45pm',
   '06:00pm', '06:15pm', '06:30pm', '06:45pm',
   '07:00pm', '07:15pm', '07:30pm', '07:45pm',
   '08:00pm', '08:15pm', '08:30pm', '08:45pm',
   '09:00pm', '09:15pm', '09:30pm',
 ];
+
+function isMonTueWed(dateStr: string): boolean {
+  if (!dateStr) return false;
+  const parts = dateStr.split('-').map(Number);
+  if (parts.length !== 3) return false;
+  const d = new Date(parts[0], parts[1] - 1, parts[2]);
+  const day = d.getDay(); // 0=Sun, 1=Mon, 2=Tue, 3=Wed, 4=Thu, 5=Fri, 6=Sat
+  return day >= 1 && day <= 3;
+}
 
 export function BookingForm() {
   const router = useRouter();
@@ -28,9 +44,15 @@ export function BookingForm() {
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState('');
 
+  const lunchUnavailable = isMonTueWed(date);
+
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
     setError('');
+    if (lunchUnavailable && LUNCH_TIME_SLOTS.includes(time)) {
+      setError('Lunch bookings are available Thursday to Sunday (11:30 AM – 2:00 PM). Please pick a dinner time or choose Thu–Sun.');
+      return;
+    }
     setSubmitting(true);
     try {
       const res = await fetch('/api/book-table/', {
@@ -145,12 +167,24 @@ export function BookingForm() {
             onChange={(e) => setTime(e.target.value)}
             className="w-full rounded border border-neutral-300 bg-white px-3.5 py-2.5 text-sm outline-none focus:border-[#c79a39]"
           >
-            {TIME_SLOTS.map((slot) => (
-              <option key={slot} value={slot}>
-                {slot}
-              </option>
-            ))}
+            <optgroup label="Lunch (Thu – Sun: 11:30 AM – 2:00 PM)">
+              {LUNCH_TIME_SLOTS.map((slot) => (
+                <option key={slot} value={slot} disabled={lunchUnavailable}>
+                  {slot} {lunchUnavailable ? '(Thu–Sun Only)' : ''}
+                </option>
+              ))}
+            </optgroup>
+            <optgroup label="Dinner (Daily: 5:00 PM – 10:00 PM)">
+              {DINNER_TIME_SLOTS.map((slot) => (
+                <option key={slot} value={slot}>
+                  {slot}
+                </option>
+              ))}
+            </optgroup>
           </select>
+          <p className="mt-1 text-[11px] text-neutral-500">
+            Lunch: Thu–Sun 11:30am–2:00pm · Dinner: Daily 5:00pm–10:00pm (Fri–Sat till 10:30pm)
+          </p>
         </div>
 
         <div>
@@ -188,7 +222,7 @@ export function BookingForm() {
 
       {error && <p className="rounded bg-red-50 p-3 text-sm font-medium text-red-700">{error}</p>}
 
-      <div>
+      <div className="flex flex-wrap items-center justify-between gap-4">
         <button
           type="submit"
           disabled={submitting}
@@ -196,6 +230,13 @@ export function BookingForm() {
         >
           {submitting ? 'Confirming Reservation...' : 'Confirm Booking'}
         </button>
+        <p className="text-xs text-neutral-500">
+          By booking, you agree to our{' '}
+          <Link href="/privacy-policy/" className="font-medium text-[#af872f] underline hover:text-black">
+            Privacy Policy
+          </Link>
+          .
+        </p>
       </div>
     </form>
   );

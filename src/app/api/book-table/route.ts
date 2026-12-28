@@ -32,6 +32,21 @@ export async function POST(req: Request) {
       );
     }
 
+    const lunchSlots = new Set([
+      '11:30am', '11:45am', '12:00pm', '12:15pm', '12:30pm',
+      '12:45pm', '01:00pm', '01:15pm', '01:30pm', '01:45pm',
+    ]);
+    const dateParts = date.split('-').map(Number);
+    if (dateParts.length === 3 && lunchSlots.has(time.toLowerCase())) {
+      const bookingDay = new Date(dateParts[0], dateParts[1] - 1, dateParts[2]).getDay();
+      if (bookingDay >= 1 && bookingDay <= 3) {
+        return NextResponse.json(
+          { error: 'Lunch service runs Thursday to Sunday (11:30 AM – 2:00 PM). Please pick a dinner time or choose Thu–Sun.' },
+          { status: 400 }
+        );
+      }
+    }
+
     // 1. Verify Cloudflare Turnstile CAPTCHA if configured
     const forwardedFor = req.headers.get('x-forwarded-for')?.split(',')[0]?.trim() || null;
     const captchaCheck = await verifyTurnstileToken(turnstileToken, forwardedFor);

@@ -4,6 +4,7 @@ import type { RowDataPacket } from 'mysql2/promise';
 import { isAdminAuthenticated } from '@/lib/admin-auth';
 import { ensureTables, getPool, isMysqlConfigured } from '@/lib/db';
 import { readLocalStore, writeLocalStore } from '@/lib/local-store';
+import { invalidateContentCache } from '@/lib/content';
 import { postsData, taxonomiesData, type PostItem } from '@/lib/data';
 
 function slugify(str: string): string {
@@ -104,7 +105,8 @@ export async function PUT(
       else store.posts.unshift(updatedPost);
       store.deletedPostIds = store.deletedPostIds.filter((d) => d !== postId);
       writeLocalStore(store);
-      revalidatePath('/', 'layout');
+      invalidateContentCache();
+    revalidatePath('/', 'layout');
       return NextResponse.json({ ok: true, id: postId, slug });
     }
 
@@ -181,6 +183,7 @@ export async function PUT(
       await pool.execute(`INSERT IGNORE INTO post_tags (post_id, tag_id) VALUES (?, ?)`, [postId, tagId]);
     }
 
+    invalidateContentCache();
     revalidatePath('/', 'layout');
     return NextResponse.json({ ok: true, id: postId, slug });
   } catch (err) {
@@ -209,7 +212,8 @@ export async function DELETE(
       store.posts = store.posts.filter((p) => p.id !== postId);
       if (!store.deletedPostIds.includes(postId)) store.deletedPostIds.push(postId);
       writeLocalStore(store);
-      revalidatePath('/', 'layout');
+      invalidateContentCache();
+    revalidatePath('/', 'layout');
       return NextResponse.json({ ok: true, deletedId: postId });
     }
 
@@ -236,6 +240,7 @@ export async function DELETE(
       [JSON.stringify(delList)]
     );
 
+    invalidateContentCache();
     revalidatePath('/', 'layout');
     return NextResponse.json({ ok: true, deletedId: postId });
   } catch (err) {

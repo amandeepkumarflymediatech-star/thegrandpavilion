@@ -54,7 +54,7 @@ export function ChristmasEffects() {
       canvas.height = height * dpr;
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-      const total = width < 768 ? 32 : 75;
+      const total = width < 768 ? 18 : 42;
       particles = Array.from({ length: total }, () => ({
         x: Math.random() * width,
         y: Math.random() * height,
@@ -82,11 +82,8 @@ export function ChristmasEffects() {
         if (p.x > width + 5) p.x = -5;
         if (p.x < -5) p.x = width + 5;
 
-        ctx.save();
         ctx.globalAlpha = p.opacity;
         ctx.fillStyle = '#ffffff';
-        ctx.shadowBlur = 7;
-        ctx.shadowColor = '#ffffff';
 
         if (p.type === 'circle') {
           ctx.beginPath();
@@ -96,9 +93,8 @@ export function ChristmasEffects() {
           ctx.font = `${p.radius * 4}px Arial`;
           ctx.fillText('❄', p.x, p.y);
         }
-
-        ctx.restore();
       }
+      ctx.globalAlpha = 1;
     }
 
     function animate() {
@@ -120,10 +116,15 @@ export function ChristmasEffects() {
 
     resizeSnow();
 
+    let deferTimer: ReturnType<typeof setTimeout> | undefined;
+
     if (reducedMotion || !snowing) {
       drawSnow();
     } else {
-      start();
+      // Defer continuous animation until after initial LCP/paint window
+      deferTimer = setTimeout(() => {
+        start();
+      }, 2400);
     }
 
     function handleVisibility() {
@@ -135,6 +136,7 @@ export function ChristmasEffects() {
     document.addEventListener('visibilitychange', handleVisibility);
 
     return () => {
+      if (deferTimer) clearTimeout(deferTimer);
       stop();
       window.removeEventListener('resize', resizeSnow);
       document.removeEventListener('visibilitychange', handleVisibility);

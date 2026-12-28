@@ -9,6 +9,7 @@ import {
   getOffersDynamic,
   getSettingRaw,
   getSiteConfigDynamic,
+  invalidateContentCache,
 } from '@/lib/content';
 
 const ALLOWED_KEYS = new Set([
@@ -67,7 +68,8 @@ export async function PUT(req: Request) {
       const store = readLocalStore();
       store.settings[key] = JSON.stringify(value);
       writeLocalStore(store);
-      revalidatePath('/', 'layout');
+      invalidateContentCache();
+    revalidatePath('/', 'layout');
       return NextResponse.json({ ok: true, key });
     }
 
@@ -80,6 +82,7 @@ export async function PUT(req: Request) {
       [key, JSON.stringify(value)]
     );
 
+    invalidateContentCache();
     revalidatePath('/', 'layout');
     return NextResponse.json({ ok: true, key });
   } catch (err) {

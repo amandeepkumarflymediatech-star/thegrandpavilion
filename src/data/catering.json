@@ -1,57 +1,19 @@
 {
   "seo": {
-    "title": null,
-    "metaDescription": null,
+    "title": "Indian Catering Warners Bay | The Grand Pavilion",
+    "metaDescription": "Authentic Indian buffet and event catering packages in Warners Bay & Lake Macquarie from $24.99 per person for parties and corporate events.",
     "robots": "index, follow",
     "canonical": "/catering/",
     "keywords": null,
     "googleSiteVerification": "cx97dnyLV8m9dR4wG8Tx5iZodxguJQz-MGyxjhyo9pc",
     "openGraph": {
-      "og:title": "",
-      "og:description": "",
-      "og:image": ""
+      "og:title": "Indian Catering Warners Bay | The Grand Pavilion",
+      "og:description": "Authentic Indian buffet and event catering packages in Warners Bay & Lake Macquarie from $24.99 per person.",
+      "og:image": "/wp-content/uploads/2021/05/gallery-image-5-1.jpg"
     },
     "twitter": {},
     "article": {},
-    "jsonLd": [
-      {
-        "@context": "http://schema.org",
-        "@type": "Restaurant",
-        "image": "https://thegrandpavilion.com.au/wp-content/uploads/2021/05/gallery-image-5-1.jpg",
-        "telephone": "0249480092",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Warners Bay",
-          "addressRegion": "NSW",
-          "postalCode": "2282",
-          "streetAddress": "452 The Esplanade"
-        },
-        "name": "The Grand Pavilion Indian Restaurant",
-        "url": "https://thegrandpavilion.com.au/",
-        "email": "contact@tgpeb.com.au",
-        "openingHours": [
-          "SU-SA 10:00-22:00 ",
-          "SU-SA 10:00-22:00 ",
-          "SU-SA 10:00-22:00 ",
-          "SU-SA 10:00-22:00 ",
-          "SU-SA 10:00-22:00 ",
-          "SU-SA 10:00-22:00 ",
-          "SU-SA 10:00-22:00 "
-        ],
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "5",
-          "reviewCount": "256"
-        },
-        "priceRange": "20",
-        "servesCuisine": [
-          "Indian Restaurant"
-        ],
-        "acceptsReservations": "true",
-        "menu": "https://thegrandpavilion.com.au/menu",
-        "paymentAccepted": "Visa, Master Card, Discover, ApplePay, AndroidPay"
-      }
-    ]
+    "jsonLd": []
   },
   "eyebrow": "The Grand Pavilion",
   "title": "Pavilion",

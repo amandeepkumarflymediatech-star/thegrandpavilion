@@ -13,18 +13,18 @@ html {
 }
 
 body {
-  font-family: 'Poppins', system-ui, -apple-system, sans-serif;
+  font-family: var(--font-poppins), system-ui, -apple-system, sans-serif;
   color: #262626;
   background-color: #ffffff;
   overflow-x: hidden;
 }
 
 .font-display {
-  font-family: 'Great Vibes', Georgia, cursive;
+  font-family: var(--font-display), Georgia, cursive;
 }
 
 .font-serif-accent {
-  font-family: 'Roboto Slab', Georgia, serif;
+  font-family: var(--font-serif-accent), Georgia, serif;
 }
 
 /* Clean styling for migrated WordPress / Elementor rich HTML */
@@ -427,16 +427,25 @@ body {
 }
 
 @media (max-width: 767px) {
+  .bookatablebtn {
+    display: none !important;
+  }
+
   .xmas3-bulb {
     width: 7px;
     height: 9px;
   }
 
   #xmas3-floating-santa {
-    width: 88px;
-    height: 110px;
+    display: none;
+  }
+
+  #xmas-snow-toggle {
+    bottom: 58px;
+    left: auto;
     right: 10px;
-    bottom: 20px;
+    padding: 4px 10px;
+    font-size: 11px;
   }
 
   .xmas3-header-lights {

@@ -4,7 +4,7 @@
   "url": "https://thegrandpavilion.com.au",
   "logo": "/wp-content/uploads/2021/05/logo.png",
   "favicon": "/wp-content/uploads/2021/05/favicon.jpg",
-  "internalBanner": "/wp-content/uploads/2021/05/internal-banner.jpg",
+  "internalBanner": "/wp-content/uploads/2021/05/internal-banner.webp",
   "orderOnlineUrl": "https://thegrandpavilion-warnerbay.twirll.com/menu",
   "googleSiteVerification": "cx97dnyLV8m9dR4wG8Tx5iZodxguJQz-MGyxjhyo9pc",
   "branch": {
@@ -15,8 +15,7 @@
       "+61249480093"
     ],
     "email": "contact@tgpwb.com.au",
-    "altEmail": "contact@tgpeb.com.au",
-    "hours": "Open Daily: 10:00 AM – 10:00 PM"
+    "hours": "Dinner Daily: 5:00 PM – 10:00 PM (Fri–Sat till 10:30 PM); Lunch Thu–Sun: 11:30 AM – 2:00 PM"
   },
   "socials": [
     {
@@ -97,41 +96,64 @@
     }
   ],
   "restaurantSchema": {
-    "@context": "http://schema.org",
+    "@context": "https://schema.org",
     "@type": "Restaurant",
-    "image": "/wp-content/uploads/2021/05/gallery-image-5-1.jpg",
-    "telephone": "0249480092",
+    "@id": "https://thegrandpavilion.com.au/#restaurant",
+    "name": "The Grand Pavilion Indian Restaurant",
+    "url": "https://thegrandpavilion.com.au/",
+    "image": "https://thegrandpavilion.com.au/wp-content/uploads/2021/05/gallery-image-5-1.jpg",
+    "telephone": "+61249480092",
+    "email": "contact@tgpwb.com.au",
     "address": {
       "@type": "PostalAddress",
+      "streetAddress": "452 The Esplanade",
       "addressLocality": "Warners Bay",
       "addressRegion": "NSW",
       "postalCode": "2282",
-      "streetAddress": "452 The Esplanade"
+      "addressCountry": "AU"
     },
-    "name": "The Grand Pavilion Indian Restaurant",
-    "url": "https://thegrandpavilion.com.au/",
-    "email": "contact@tgpeb.com.au",
-    "openingHours": [
-      "SU-SA 10:00-22:00 ",
-      "SU-SA 10:00-22:00 ",
-      "SU-SA 10:00-22:00 ",
-      "SU-SA 10:00-22:00 ",
-      "SU-SA 10:00-22:00 ",
-      "SU-SA 10:00-22:00 ",
-      "SU-SA 10:00-22:00 "
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "11:30",
+        "closes": "14:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Sunday",
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday"
+        ],
+        "opens": "17:00",
+        "closes": "22:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Friday",
+          "Saturday"
+        ],
+        "opens": "17:00",
+        "closes": "22:30"
+      }
     ],
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "5",
-      "reviewCount": "256"
-    },
-    "priceRange": "20",
+    "priceRange": "$$",
     "servesCuisine": [
-      "Indian Restaurant"
+      "Indian"
     ],
-    "acceptsReservations": "true",
-    "menu": "https://thegrandpavilion.com.au/menu",
-    "paymentAccepted": "Visa, Master Card, Discover, ApplePay, AndroidPay"
+    "acceptsReservations": "True",
+    "hasMenu": "https://thegrandpavilion.com.au/our-menu/",
+    "menu": "https://thegrandpavilion.com.au/our-menu/",
+    "paymentAccepted": "Visa, MasterCard, Discover, Apple Pay, Android Pay"
   },
   "footerText": [
     "Timings Sunday- 11:30AM–2:00PM & 5:00PM–10:00PM Monday to Wednesday – 5:00PM – 10:00PM Thursday 11:30AM – 2:00PM & 5:00PM – 10:00PM Friday to Saturday- 11:30AM – 2:00PM & 5:00PM – 10:30PM Locations Best Chicken in Warners Bay Best Lamb in Warners Bay Best Paneer Dish in Warners Bay Best Vegetable in Warners Bay Best Prawn in Warners Bay Chicken Tikka Masala in Warners Bay Warners Bay Address 452 The Esplanade, Warners Bay, NSW – 2282, AU +61249480092 / +61249480093 Connect With Us",

@@ -2,7 +2,7 @@ import { NextResponse } from 'next/server';
 import { revalidatePath } from 'next/cache';
 import { isAdminAuthenticated } from '@/lib/admin-auth';
 import { ensureTables, getPool, isMysqlConfigured } from '@/lib/db';
-import { getGlobalScripts } from '@/lib/content';
+import { getGlobalScripts, invalidateContentCache } from '@/lib/content';
 import { readLocalStore, writeLocalStore } from '@/lib/local-store';
 
 export async function GET() {
@@ -28,7 +28,8 @@ export async function PUT(req: Request) {
       store.settings.global_header_scripts = headerScripts;
       store.settings.global_footer_scripts = footerScripts;
       writeLocalStore(store);
-      revalidatePath('/', 'layout');
+      invalidateContentCache();
+    revalidatePath('/', 'layout');
       return NextResponse.json({ ok: true, headerScripts, footerScripts });
     }
 
@@ -42,6 +43,7 @@ export async function PUT(req: Request) {
       [headerScripts, footerScripts]
     );
 
+    invalidateContentCache();
     revalidatePath('/', 'layout');
     return NextResponse.json({ ok: true, headerScripts, footerScripts });
   } catch (err) {

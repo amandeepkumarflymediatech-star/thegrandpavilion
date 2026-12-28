@@ -1,16 +1,39 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import { Save, CheckCircle2, AlertTriangle, ShieldCheck } from 'lucide-react';
+import { Save, CheckCircle2, AlertTriangle, ShieldCheck, Users, Trash2, KeyRound } from 'lucide-react';
 import type { siteData } from '@/lib/data';
 
+interface AccountSummary {
+  id: string;
+  username: string;
+  displayName: string;
+  role: 'owner' | 'editor';
+  totpEnabled: boolean;
+  createdAt: string;
+}
+
 export default function AdminSettingsPage() {
-  const [tab, setTab] = useState<'general' | 'contact' | 'turnstile'>('general');
+  const [tab, setTab] = useState<'general' | 'contact' | 'turnstile' | 'security'>('general');
   const [site, setSite] = useState<typeof siteData | null>(null);
   const [turnstile, setTurnstile] = useState({ siteKey: '', secretKey: '' });
+  const [accounts, setAccounts] = useState<AccountSummary[]>([]);
+  const [currentUser, setCurrentUser] = useState<string>('');
+  const [newUser, setNewUser] = useState({ username: '', displayName: '', password: '', role: 'editor' as 'owner' | 'editor' });
+  const [totpSetup, setTotpSetup] = useState<{ username: string; secret: string; uri: string; code: string } | null>(null);
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState(false);
   const [toast, setToast] = useState<{ type: 'ok' | 'err'; text: string } | null>(null);
+
+  const loadSecurity = () => {
+    fetch('/api/admin/security/')
+      .then((r) => r.json())
+      .then((d) => {
+        if (Array.isArray(d.accounts)) setAccounts(d.accounts);
+        if (d.currentUser) setCurrentUser(d.currentUser);
+      })
+      .catch(() => {});
+  };
 
   useEffect(() => {
     fetch('/api/admin/sections/')
@@ -21,6 +44,7 @@ export default function AdminSettingsPage() {
         setLoading(false);
       })
       .catch(() => setLoading(false));
+    loadSecurity();
   }, []);
 
   const notify = (type: 'ok' | 'err', text: string) => {
@@ -50,6 +74,74 @@ export default function AdminSettingsPage() {
       notify('err', 'Network error saving settings.');
     }
     setSaving(false);
+  }
+
+  async function handleCreateAccount() {
+    const res = await fetch('/api/admin/security/', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ action: 'create', ...newUser }),
+    });
+    const d = await res.json();
+    if (!res.ok) notify('err', d.error || 'Could not create account.');
+    else {
+      notify('ok', `Created admin user "${newUser.username}".`);
+      setNewUser({ username: '', displayName: '', password: '', role: 'editor' });
+      loadSecurity();
+    }
+  }
+
+  async function handleDeleteAccount(id: string) {
+    const res = await fetch(`/api/admin/security/?id=${encodeURIComponent(id)}`, { method: 'DELETE' });
+    const d = await res.json();
+    if (!res.ok) notify('err', d.error || 'Failed to delete user.');
+    else {
+      notify('ok', 'Account removed.');
+      loadSecurity();
+    }
+  }
+
+  async function handleStartTotp(username: string) {
+    const res = await fetch('/api/admin/security/', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ action: 'generate_totp', username }),
+    });
+    const d = await res.json();
+    if (d.secret) setTotpSetup({ username, secret: d.secret, uri: d.uri, code: '' });
+  }
+
+  async function handleConfirmTotp() {
+    if (!totpSetup) return;
+    const res = await fetch('/api/admin/security/', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        action: 'enable_totp',
+        username: totpSetup.username,
+        secret: totpSetup.secret,
+        code: totpSetup.code,
+      }),
+    });
+    const d = await res.json();
+    if (!res.ok) notify('err', d.error || 'Invalid 2FA code.');
+    else {
+      notify('ok', `2-Step Authentication enabled for ${totpSetup.username}!`);
+      setTotpSetup(null);
+      loadSecurity();
+    }
+  }
+
+  async function handleDisableTotp(username: string) {
+    const res = await fetch('/api/admin/security/', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ action: 'disable_totp', username }),
+    });
+    if (res.ok) {
+      notify('ok', `2-Step Authentication disabled for ${username}.`);
+      loadSecurity();
+    }
   }
 
   if (loading || !site) {
@@ -107,6 +199,15 @@ export default function AdminSettingsPage() {
               }`}
             >
               <ShieldCheck className="h-3.5 w-3.5" /> Turnstile CAPTCHA
+            </button>
+            <button
+              type="button"
+              onClick={() => setTab('security')}
+              className={`inline-flex items-center gap-1 rounded-lg px-3 py-1.5 text-xs font-bold uppercase ${
+                tab === 'security' ? 'bg-[#af872f] text-white' : 'bg-neutral-100 text-neutral-700'
+              }`}
+            >
+              <Users className="h-3.5 w-3.5" /> Accounts &amp; 2FA
             </button>
           </div>
         </div>
@@ -244,14 +345,147 @@ export default function AdminSettingsPage() {
           </div>
         )}
 
-        <button
-          type="submit"
-          disabled={saving}
-          className="inline-flex items-center gap-2 rounded-xl bg-[#af872f] px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-white hover:bg-[#c79a39]"
-        >
-          <Save className="h-4 w-4" />
-          {saving ? 'Saving...' : tab === 'turnstile' ? 'Save Turnstile Keys' : 'Save Site Settings'}
-        </button>
+        {tab === 'security' && (
+          <div className="space-y-5">
+            <div className="rounded-xl border border-amber-200 bg-[#fcfaf5] p-4 text-xs text-neutral-700">
+              Signed in as <strong>{currentUser || 'admin'}</strong>. Add individual staff accounts below and enable 6-digit TOTP 2-step authentication (Google Authenticator, 1Password, Authy). Failed logins lock automatically for 15 minutes after 5 attempts.
+            </div>
+
+            <div className="grid gap-3 rounded-xl border border-neutral-200 p-4 sm:grid-cols-4">
+              <input
+                type="text"
+                placeholder="Username (e.g. anuj)"
+                value={newUser.username}
+                onChange={(e) => setNewUser({ ...newUser, username: e.target.value })}
+                className="rounded-lg border border-neutral-300 px-3 py-2 text-xs"
+              />
+              <input
+                type="text"
+                placeholder="Display Name"
+                value={newUser.displayName}
+                onChange={(e) => setNewUser({ ...newUser, displayName: e.target.value })}
+                className="rounded-lg border border-neutral-300 px-3 py-2 text-xs"
+              />
+              <input
+                type="password"
+                placeholder="Password (min 8 chars)"
+                value={newUser.password}
+                onChange={(e) => setNewUser({ ...newUser, password: e.target.value })}
+                className="rounded-lg border border-neutral-300 px-3 py-2 text-xs"
+              />
+              <div className="flex gap-2">
+                <select
+                  value={newUser.role}
+                  onChange={(e) => setNewUser({ ...newUser, role: e.target.value === 'owner' ? 'owner' : 'editor' })}
+                  className="rounded-lg border border-neutral-300 bg-white px-2 py-2 text-xs"
+                >
+                  <option value="editor">Editor</option>
+                  <option value="owner">Owner</option>
+                </select>
+                <button
+                  type="button"
+                  onClick={handleCreateAccount}
+                  className="flex-1 rounded-lg bg-[#191919] px-3 py-2 text-xs font-bold text-white hover:bg-[#af872f]"
+                >
+                  Add User
+                </button>
+              </div>
+            </div>
+
+            {accounts.length > 0 && (
+              <div className="divide-y divide-neutral-200 rounded-xl border border-neutral-200">
+                {accounts.map((acc) => (
+                  <div key={acc.id} className="flex flex-wrap items-center justify-between gap-3 p-3.5 text-sm">
+                    <div>
+                      <span className="font-bold text-neutral-900">{acc.displayName}</span>{' '}
+                      <span className="text-xs text-neutral-500">@{acc.username} · {acc.role}</span>
+                      {acc.totpEnabled && (
+                        <span className="ml-2 rounded bg-emerald-100 px-2 py-0.5 text-[10px] font-bold uppercase text-emerald-800">
+                          2FA On
+                        </span>
+                      )}
+                    </div>
+                    <div className="flex items-center gap-2">
+                      {acc.totpEnabled ? (
+                        <button
+                          type="button"
+                          onClick={() => handleDisableTotp(acc.username)}
+                          className="rounded-lg border border-neutral-300 px-2.5 py-1 text-xs font-semibold text-neutral-700 hover:bg-neutral-100"
+                        >
+                          Disable 2FA
+                        </button>
+                      ) : (
+                        <button
+                          type="button"
+                          onClick={() => handleStartTotp(acc.username)}
+                          className="inline-flex items-center gap-1 rounded-lg bg-[#af872f]/15 px-2.5 py-1 text-xs font-semibold text-[#8f6b1e] hover:bg-[#af872f] hover:text-white"
+                        >
+                          <KeyRound className="h-3 w-3" /> Enable 2FA
+                        </button>
+                      )}
+                      {acc.username !== currentUser && (
+                        <button
+                          type="button"
+                          onClick={() => handleDeleteAccount(acc.id)}
+                          aria-label={`Remove ${acc.username}`}
+                          className="rounded-lg p-1.5 text-red-600 hover:bg-red-50"
+                        >
+                          <Trash2 className="h-4 w-4" />
+                        </button>
+                      )}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            )}
+
+            {totpSetup && (
+              <div className="space-y-3 rounded-xl border border-amber-300 bg-amber-50/70 p-4 text-xs">
+                <p className="font-bold text-neutral-900">
+                  Set up 2FA for @{totpSetup.username}
+                </p>
+                <p className="text-neutral-700">
+                  Add this secret key in your authenticator app: <code className="rounded bg-white px-2 py-0.5 font-mono font-bold text-neutral-900">{totpSetup.secret}</code>
+                </p>
+                <p className="break-all font-mono text-[11px] text-neutral-500">{totpSetup.uri}</p>
+                <div className="flex flex-wrap gap-2">
+                  <input
+                    type="text"
+                    placeholder="Enter 6-digit code to verify"
+                    value={totpSetup.code}
+                    onChange={(e) => setTotpSetup({ ...totpSetup, code: e.target.value.replace(/\D/g, '').slice(0, 6) })}
+                    className="rounded-lg border border-neutral-300 bg-white px-3 py-1.5 font-mono text-sm"
+                  />
+                  <button
+                    type="button"
+                    onClick={handleConfirmTotp}
+                    className="rounded-lg bg-emerald-700 px-4 py-1.5 font-bold text-white hover:bg-emerald-800"
+                  >
+                    Verify &amp; Activate
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setTotpSetup(null)}
+                    className="rounded-lg border border-neutral-300 bg-white px-3 py-1.5 text-neutral-700"
+                  >
+                    Cancel
+                  </button>
+                </div>
+              </div>
+            )}
+          </div>
+        )}
+
+        {tab !== 'security' && (
+          <button
+            type="submit"
+            disabled={saving}
+            className="inline-flex items-center gap-2 rounded-xl bg-[#af872f] px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-white hover:bg-[#c79a39]"
+          >
+            <Save className="h-4 w-4" />
+            {saving ? 'Saving...' : tab === 'turnstile' ? 'Save Turnstile Keys' : 'Save Site Settings'}
+          </button>
+        )}
       </form>
     </div>
   );

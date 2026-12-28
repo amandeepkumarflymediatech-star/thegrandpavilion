@@ -26,7 +26,7 @@ export async function generateMetadata({
   const { slug, page } = await params;
   const tag = taxonomiesData.tags.find((t) => t.slug === slug);
   if (!tag) return {};
-  return buildMetadata(null, {
+  return buildMetadata({ robots: 'noindex, follow' }, {
     title: `#${tag.name} - Page ${page} | The Grand Pavilion`,
     path: `/tag/${slug}/page/${page}/`,
   });

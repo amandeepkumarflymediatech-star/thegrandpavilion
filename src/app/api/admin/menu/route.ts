@@ -3,7 +3,7 @@ import { revalidatePath } from 'next/cache';
 import type { ResultSetHeader, RowDataPacket } from 'mysql2/promise';
 import { isAdminAuthenticated } from '@/lib/admin-auth';
 import { ensureTables, getPool, isMysqlConfigured } from '@/lib/db';
-import { getOurMenuDynamic } from '@/lib/content';
+import { getOurMenuDynamic, invalidateContentCache } from '@/lib/content';
 import { ourMenuData } from '@/lib/data';
 
 async function ensureMenuSeededInMysql() {
@@ -87,7 +87,8 @@ export async function POST(req: Request) {
          VALUES (?, ?, ?, ?, 0, ?)`,
         [slug, body.eyebrow || '', title, body.meta || '', Number(maxRow[0]?.mx || 0) + 1]
       );
-      revalidatePath('/our-menu/', 'page');
+      invalidateContentCache();
+    revalidatePath('/our-menu/', 'page');
       return NextResponse.json({ ok: true, id: res.insertId });
     }
 
@@ -110,6 +111,7 @@ export async function POST(req: Request) {
       [categoryId, name, price, description, JSON.stringify(tags), isGf ? 1 : 0, spice, Number(maxRow[0]?.mx || 0) + 1]
     );
 
+    invalidateContentCache();
     revalidatePath('/our-menu/', 'page');
     return NextResponse.json({ ok: true, id: res.insertId });
   } catch (err) {
@@ -147,6 +149,7 @@ export async function PUT(req: Request) {
       [name, price, description, JSON.stringify(isGf ? ['*GF'] : []), isGf ? 1 : 0, spice, id]
     );
 
+    invalidateContentCache();
     revalidatePath('/our-menu/', 'page');
     return NextResponse.json({ ok: true, id });
   } catch (err) {
@@ -180,6 +183,7 @@ export async function DELETE(req: Request) {
       await pool.execute(`DELETE FROM menu_items WHERE id = ?`, [id]);
     }
 
+    invalidateContentCache();
     revalidatePath('/our-menu/', 'page');
     return NextResponse.json({ ok: true });
   } catch (err) {

@@ -59,16 +59,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     });
   }
 
-  for (const tag of taxonomiesData.tags) {
-    const url = `${base}/tag/${tag.slug}/`;
-    if (seen.has(url)) continue;
-    seen.add(url);
-    entries.push({
-      url,
-      changeFrequency: 'monthly',
-      priority: 0.3,
-    });
-  }
+  // Tag pages intentionally excluded per technical SEO audit (avoid thin duplicate indexation)
+
+  entries.push({
+    url: `${base}/privacy-policy/`,
+    changeFrequency: 'yearly',
+    priority: 0.3,
+  });
 
   entries.push({
     url: `${base}/web-stories/`,

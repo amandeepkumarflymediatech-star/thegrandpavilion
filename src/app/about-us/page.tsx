@@ -9,7 +9,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const page = getPageBySlug('about-us');
   const seo = await getDynamicPageSeo('about-us', page?.seo);
   return buildMetadata(seo, {
-    title: 'Indian food in Sydney | Indian Restaurant Central Coast: The Grand Pavilion',
+    title: 'About Our Warners Bay Restaurant | The Grand Pavilion',
     path: '/about-us/',
   });
 }
@@ -18,22 +18,22 @@ const STORY_PILLARS = [
   {
     eyebrow: 'Enjoy!',
     title: 'Food Lover',
-    desc: 'We offer the perfect place for food lovers to come and enjoy a tasty meal with family, colleagues, friends, or alone.',
+    desc: 'We offer a welcoming waterfront destination in Warners Bay for food lovers to share authentic Indian meals with family, colleagues, and friends.',
   },
   {
     eyebrow: '100%',
     title: 'Best Quality',
-    desc: 'We uphold the highest standards by serving the customer with quality meals. All the ingredients are fresh every time you come to enjoy the meal.',
+    desc: 'We uphold the highest culinary standards by cooking every curry and tandoori dish fresh to order using carefully sourced spices and seasonal produce.',
   },
   {
-    eyebrow: 'Safety',
-    title: 'All the time',
-    desc: 'Amidst the given scenario, we as a team follow all the necessary safety guidelines of COVID-19. We provide a safe and hygienic place to dine in.',
+    eyebrow: 'Heritage',
+    title: 'Expert Chefs',
+    desc: 'Founded by experienced hospitality professionals and skilled North and South Indian chefs, we craft heirloom flavours tailored to Australian diners.',
   },
   {
     eyebrow: 'Excellent',
     title: 'Customer-Service',
-    desc: 'All the meals are served by our well-trained and professional staff. Just tell them what all you need, and they will get it for you.',
+    desc: 'From dietary guidance to mild, medium, or hot spice adjustments, our attentive dining room team ensures every visit is effortless.',
   },
 ];
 
@@ -85,18 +85,21 @@ export default async function AboutUsPage() {
               Welcome to The Grand Pavilion
             </h2>
             <p className="mt-4 text-base leading-relaxed text-[#555]">
-              Indian food in Sydney, The Grand Pavilion is the result of hardworking people who
-              practice keeping the traditional touch alive in the meal with a modern twist.
-              Top-rated restaurants are known for their homestyle taste and welcoming service.
-              This is what our team always strives to achieve every day.
+              Situated at 452 The Esplanade in Warners Bay on Lake Macquarie, The Grand Pavilion
+              blends traditional Indian culinary heritage with contemporary Australian hospitality.
+              Our chefs roast whole spices in-house every day to deliver rich, homestyle curries,
+              smoky tandoori specialities, and warm bedside table service.
             </p>
           </div>
 
           <div className="mt-12 grid items-center gap-10 lg:grid-cols-12">
             <div className="lg:col-span-6">
               <img
-                src="/wp-content/uploads/2022/03/pic.png"
+                src="/wp-content/uploads/2022/03/pic.webp"
                 alt="The Grand Pavilion Restaurant"
+                width={649}
+                height={510}
+                decoding="async"
                 className="mx-auto w-full object-cover"
               />
             </div>

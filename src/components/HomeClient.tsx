@@ -7,10 +7,20 @@ import type { FaqSectionConfig } from '@/lib/content';
 import { FaqSection } from './FaqSection';
 
 const TESTIMONIAL_AVATARS = [
-  '/wp-content/uploads/2021/05/testimonail.jpg',
-  '/wp-content/uploads/2021/05/testimonail-2.jpg',
-  '/wp-content/uploads/2021/05/testimonail-3.jpg',
+  '/wp-content/uploads/2021/05/testimonail.webp',
+  '/wp-content/uploads/2021/05/testimonail-2.webp',
+  '/wp-content/uploads/2021/05/testimonail-3.webp',
 ];
+
+function getMobileHeroVariant(src: string): string | null {
+  if (src.includes('Gemini_Generated_Image_olyqjxolyqjxolyq-scaled.webp')) {
+    return src.replace('scaled.webp', 'scaled-mobile.webp');
+  }
+  if (src.includes('85871-2.webp')) {
+    return src.replace('85871-2.webp', '85871-2-mobile.webp');
+  }
+  return null;
+}
 
 function cleanQuoteText(raw: string, author?: string): string {
   if (!author) return raw;
@@ -27,16 +37,22 @@ export function HomeClient({
   faqSection?: FaqSectionConfig | null;
 }) {
   const [slideIdx, setSlideIdx] = useState(0);
+  const [loadExtraSlides, setLoadExtraSlides] = useState(false);
   const [lightboxImg, setLightboxImg] = useState<{ src: string; alt: string } | null>(null);
 
   const slides = home.heroSlides;
 
   useEffect(() => {
     if (slides.length <= 1) return;
+    const deferTimer = setTimeout(() => setLoadExtraSlides(true), 3500);
     const t = setInterval(() => {
+      setLoadExtraSlides(true);
       setSlideIdx((prev) => (prev + 1) % slides.length);
     }, 6000);
-    return () => clearInterval(t);
+    return () => {
+      clearTimeout(deferTimer);
+      clearInterval(t);
+    };
   }, [slides.length]);
 
   const activeSlide = slides[slideIdx] || slides[0];
@@ -45,15 +61,31 @@ export function HomeClient({
     <div className="bg-white">
       {/* 1. FULL-HEIGHT HERO SLIDER */}
       <section className="relative flex min-h-[78vh] items-center justify-center overflow-hidden bg-[#141414] text-white sm:min-h-[86vh]">
-        {slides.map((s, idx) => (
-          <div
-            key={idx}
-            className={`absolute inset-0 bg-cover bg-center transition-opacity duration-1000 ${
-              idx === slideIdx ? 'opacity-100' : 'opacity-0'
-            }`}
-            style={{ backgroundImage: `url('${s.backgroundImage}')` }}
-          />
-        ))}
+        {slides.map((s, idx) => {
+          if (idx > 0 && !loadExtraSlides && slideIdx !== idx) return null;
+          const mobileSrc = getMobileHeroVariant(s.backgroundImage);
+
+          return (
+            <picture
+              key={idx}
+              className={`absolute inset-0 block h-full w-full transition-opacity duration-1000 ${
+                idx === slideIdx ? 'opacity-100' : 'pointer-events-none opacity-0'
+              }`}
+            >
+              {mobileSrc && <source media="(max-width: 767px)" srcSet={mobileSrc} />}
+              <img
+                src={s.backgroundImage}
+                alt={s.title || 'The Grand Pavilion Warners Bay Indian Restaurant'}
+                width={1600}
+                height={893}
+                fetchPriority={idx === 0 ? 'high' : 'low'}
+                loading="eager"
+                decoding={idx === 0 ? 'sync' : 'async'}
+                className="h-full w-full object-cover object-center"
+              />
+            </picture>
+          );
+        })}
         <div className="absolute inset-0 bg-black/45" />
 
         <div className="relative z-10 mx-auto max-w-4xl px-6 pb-20 pt-32 text-center sm:px-12">
@@ -70,9 +102,10 @@ export function HomeClient({
           <>
             <button
               type="button"
-              onClick={() =>
-                setSlideIdx((prev) => (prev - 1 + slides.length) % slides.length)
-              }
+              onClick={() => {
+                setLoadExtraSlides(true);
+                setSlideIdx((prev) => (prev - 1 + slides.length) % slides.length);
+              }}
               aria-label="Previous slide"
               className="absolute left-3 top-1/2 z-20 -translate-y-1/2 rounded-full bg-black/35 p-2.5 text-white transition hover:bg-[#af872f] sm:left-6"
             >
@@ -80,7 +113,10 @@ export function HomeClient({
             </button>
             <button
               type="button"
-              onClick={() => setSlideIdx((prev) => (prev + 1) % slides.length)}
+              onClick={() => {
+                setLoadExtraSlides(true);
+                setSlideIdx((prev) => (prev + 1) % slides.length);
+              }}
               aria-label="Next slide"
               className="absolute right-3 top-1/2 z-20 -translate-y-1/2 rounded-full bg-black/35 p-2.5 text-white transition hover:bg-[#af872f] sm:right-6"
             >
@@ -123,6 +159,10 @@ export function HomeClient({
                     <img
                       src={card.image}
                       alt={card.heading || 'The Grand Pavilion'}
+                      width={421}
+                      height={250}
+                      loading="lazy"
+                      decoding="async"
                       className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                     />
                   </div>
@@ -146,7 +186,7 @@ export function HomeClient({
       <section
         className="relative py-14 sm:py-20"
         style={{
-          backgroundImage: `url('${home.specials.backgroundImage || '/wp-content/uploads/2021/05/bgfoodicon.png'}')`,
+          backgroundImage: `url('${home.specials.backgroundImage || '/wp-content/uploads/2021/05/bgfoodicon.webp'}')`,
           backgroundSize: '626px',
           backgroundRepeat: 'repeat',
           backgroundPosition: 'center',
@@ -176,6 +216,10 @@ export function HomeClient({
                   <img
                     src="/wp-content/uploads/2021/05/line.png"
                     alt=""
+                    width={149}
+                    height={11}
+                    loading="lazy"
+                    decoding="async"
                     className="mx-auto mt-5 h-[11px] w-[149px] object-contain"
                   />
                 </li>
@@ -209,7 +253,10 @@ export function HomeClient({
               <img
                 src={img.src}
                 alt={img.alt}
+                width={458}
+                height={339}
                 loading="lazy"
+                decoding="async"
                 className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
               />
               <div className="absolute inset-0 flex items-center justify-center bg-[#c79a39]/0 transition-colors duration-300 group-hover:bg-[#c79a39]/60">
@@ -240,7 +287,7 @@ export function HomeClient({
         <section
           className="relative mb-10 py-14 sm:py-20"
           style={{
-            backgroundImage: `url('/wp-content/uploads/2021/05/bgfoodicon.png')`,
+            backgroundImage: `url('/wp-content/uploads/2021/05/bgfoodicon.webp')`,
             backgroundSize: '626px',
             backgroundRepeat: 'repeat',
             backgroundPosition: 'center',
@@ -274,6 +321,10 @@ export function HomeClient({
                       <img
                         src={avatar}
                         alt={t.author || 'Guest'}
+                        width={119}
+                        height={119}
+                        loading="lazy"
+                        decoding="async"
                         className="mx-auto mb-3 h-20 w-20 rounded-full object-cover shadow"
                       />
                       {t.author && (

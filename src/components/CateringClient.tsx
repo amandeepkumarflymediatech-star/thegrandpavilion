@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import Link from 'next/link';
 import { CheckCircle2 } from 'lucide-react';
 import { cateringData } from '@/lib/data';
 import { TurnstileWidget } from './TurnstileWidget';
@@ -372,6 +373,13 @@ export function CateringClient({
                 >
                   {status === 'submitting' ? 'Submitting...' : 'Submit'}
                 </button>
+                <p className="mt-3 text-xs text-[#2c1b06]">
+                  We handle your details securely in line with our{' '}
+                  <Link href="/privacy-policy/" className="font-semibold underline">
+                    Privacy Policy
+                  </Link>
+                  .
+                </p>
               </div>
             </form>
           )}

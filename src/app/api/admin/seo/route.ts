@@ -3,7 +3,7 @@ import { revalidatePath } from 'next/cache';
 import type { RowDataPacket } from 'mysql2/promise';
 import { isAdminAuthenticated } from '@/lib/admin-auth';
 import { ensureTables, getPool, isMysqlConfigured } from '@/lib/db';
-import { getAllPagesDynamic, getAllPostsDynamic, getAllSeoPagesWithOverrides } from '@/lib/content';
+import { getAllPagesDynamic, getAllPostsDynamic, getAllSeoPagesWithOverrides, invalidateContentCache } from '@/lib/content';
 import { readLocalStore, writeLocalStore } from '@/lib/local-store';
 import { postsData } from '@/lib/data';
 
@@ -73,7 +73,8 @@ export async function POST(req: Request) {
       };
       store.deletedPageSlugs = store.deletedPageSlugs.filter((s) => s !== slug);
       writeLocalStore(store);
-      revalidatePath('/', 'layout');
+      invalidateContentCache();
+    revalidatePath('/', 'layout');
       return NextResponse.json({ ok: true, slug, path: pagePath });
     }
 
@@ -85,6 +86,7 @@ export async function POST(req: Request) {
       [slug, pagePath, label, `<h1>${label}</h1><p>Dynamic page created in SEO Manager.</p>`, JSON.stringify(seo)]
     );
 
+    invalidateContentCache();
     revalidatePath('/', 'layout');
     return NextResponse.json({ ok: true, slug, path: pagePath });
   } catch (err) {
@@ -116,7 +118,8 @@ export async function PUT(req: Request) {
         if (idx >= 0) store.posts[idx] = updated;
         else store.posts.unshift(updated);
         writeLocalStore(store);
-        revalidatePath('/', 'layout');
+        invalidateContentCache();
+    revalidatePath('/', 'layout');
         return NextResponse.json({ ok: true, id: postId });
       }
 
@@ -149,7 +152,8 @@ export async function PUT(req: Request) {
         );
       }
 
-      revalidatePath('/', 'layout');
+      invalidateContentCache();
+    revalidatePath('/', 'layout');
       return NextResponse.json({ ok: true, id: postId });
     }
 
@@ -175,7 +179,8 @@ export async function PUT(req: Request) {
         updatedAt: new Date().toISOString(),
       };
       writeLocalStore(store);
-      revalidatePath('/', 'layout');
+      invalidateContentCache();
+    revalidatePath('/', 'layout');
       return NextResponse.json({ ok: true, slug });
     }
 
@@ -190,6 +195,7 @@ export async function PUT(req: Request) {
       [slug, pagePath, label, JSON.stringify(seo)]
     );
 
+    invalidateContentCache();
     revalidatePath('/', 'layout');
     return NextResponse.json({ ok: true, slug });
   } catch (err) {
@@ -220,7 +226,8 @@ export async function DELETE(req: Request) {
           else store.posts[idx] = { ...store.posts[idx], seo: {} };
           writeLocalStore(store);
         }
-        revalidatePath('/', 'layout');
+        invalidateContentCache();
+    revalidatePath('/', 'layout');
         return NextResponse.json({ ok: true, resetPostId: postId });
       }
       await ensureTables();
@@ -229,7 +236,8 @@ export async function DELETE(req: Request) {
         JSON.stringify(orig?.seo || {}),
         postId,
       ]);
-      revalidatePath('/', 'layout');
+      invalidateContentCache();
+    revalidatePath('/', 'layout');
       return NextResponse.json({ ok: true, resetPostId: postId });
     }
 
@@ -245,7 +253,8 @@ export async function DELETE(req: Request) {
         store.deletedPageSlugs.push(slug);
       }
       writeLocalStore(store);
-      revalidatePath('/', 'layout');
+      invalidateContentCache();
+    revalidatePath('/', 'layout');
       return NextResponse.json({ ok: true, deletedSlug: slug, resetOnly });
     }
 
@@ -271,6 +280,7 @@ export async function DELETE(req: Request) {
       );
     }
 
+    invalidateContentCache();
     revalidatePath('/', 'layout');
     return NextResponse.json({ ok: true, deletedSlug: slug, resetOnly });
   } catch (err) {

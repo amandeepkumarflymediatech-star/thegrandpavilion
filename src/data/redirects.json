@@ -1,5 +1,25 @@
 [
   {
+    "source": "/blog/category/uncategorized",
+    "destination": "/blog/",
+    "permanent": true
+  },
+  {
+    "source": "/ettalong-beach-menu",
+    "destination": "/our-menu/",
+    "permanent": true
+  },
+  {
+    "source": "/terrigal",
+    "destination": "/warners-bay/",
+    "permanent": true
+  },
+  {
+    "source": "/menu",
+    "destination": "/our-menu/",
+    "permanent": true
+  },
+  {
     "source": "/ettalong-beach",
     "destination": "https://tgpuminabeach.com.au/",
     "permanent": true

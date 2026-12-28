@@ -1,57 +1,19 @@
 {
   "seo": {
-    "title": "Offers on Indian Food In Warners Bay, Sydney | Dine In Or Order Indian Food Online",
-    "metaDescription": "Find the places for the best Indian restaurant in Sydney who provides the offers on Indian food on dine in or online orders.",
+    "title": "Indian Food Offers in Warners Bay | The Grand Pavilion",
+    "metaDescription": "Explore current dine-in and takeaway Indian food specials at The Grand Pavilion in Warners Bay, Lake Macquarie. Terms & conditions apply.",
     "robots": "index, follow",
     "canonical": "/offers/",
     "keywords": null,
     "googleSiteVerification": "cx97dnyLV8m9dR4wG8Tx5iZodxguJQz-MGyxjhyo9pc",
     "openGraph": {
-      "og:title": "Offers on Indian Food In Warners Bay, Sydney | Dine In Or Order Indian Food Online",
-      "og:description": "Find the places for the best Indian restaurant in Sydney who provides the offers on Indian food on dine in or online orders.",
+      "og:title": "Indian Food Offers in Warners Bay | The Grand Pavilion",
+      "og:description": "Explore current dine-in and takeaway Indian food specials at The Grand Pavilion in Warners Bay, Lake Macquarie.",
       "og:image": "/wp-content/uploads/2021/05/gallery-image-5-1.jpg"
     },
     "twitter": {},
     "article": {},
-    "jsonLd": [
-      {
-        "@context": "http://schema.org",
-        "@type": "Restaurant",
-        "image": "https://thegrandpavilion.com.au/wp-content/uploads/2021/05/gallery-image-5-1.jpg",
-        "telephone": "0249480092",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Warners Bay",
-          "addressRegion": "NSW",
-          "postalCode": "2282",
-          "streetAddress": "452 The Esplanade"
-        },
-        "name": "The Grand Pavilion Indian Restaurant",
-        "url": "https://thegrandpavilion.com.au/",
-        "email": "contact@tgpeb.com.au",
-        "openingHours": [
-          "SU-SA 10:00-22:00 ",
-          "SU-SA 10:00-22:00 ",
-          "SU-SA 10:00-22:00 ",
-          "SU-SA 10:00-22:00 ",
-          "SU-SA 10:00-22:00 ",
-          "SU-SA 10:00-22:00 ",
-          "SU-SA 10:00-22:00 "
-        ],
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "5",
-          "reviewCount": "256"
-        },
-        "priceRange": "20",
-        "servesCuisine": [
-          "Indian Restaurant"
-        ],
-        "acceptsReservations": "true",
-        "menu": "https://thegrandpavilion.com.au/menu",
-        "paymentAccepted": "Visa, Master Card, Discover, ApplePay, AndroidPay"
-      }
-    ]
+    "jsonLd": []
   },
   "h1": "Offers",
   "banners": [

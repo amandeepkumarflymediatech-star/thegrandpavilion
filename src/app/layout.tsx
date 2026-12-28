@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { headers } from 'next/headers';
+import { Great_Vibes, Poppins, Roboto_Slab } from 'next/font/google';
 import './globals.css';
 import { siteData } from '@/lib/data';
 import {
@@ -15,6 +16,27 @@ import { JsonLd } from '@/components/JsonLd';
 import { GlobalScripts } from '@/components/GlobalScripts';
 
 export const dynamic = 'force-dynamic';
+
+const poppins = Poppins({
+  subsets: ['latin'],
+  weight: ['400', '500', '600', '700'],
+  variable: '--font-poppins',
+  display: 'swap',
+});
+
+const greatVibes = Great_Vibes({
+  subsets: ['latin'],
+  weight: ['400'],
+  variable: '--font-display',
+  display: 'swap',
+});
+
+const robotoSlab = Roboto_Slab({
+  subsets: ['latin'],
+  weight: ['400', '600', '700'],
+  variable: '--font-serif-accent',
+  display: 'swap',
+});
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteData.url),
@@ -44,14 +66,29 @@ export default async function RootLayout({ children }: { children: React.ReactNo
   ]);
 
   return (
-    <html lang="en-AU">
+    <html
+      lang="en-AU"
+      className={`${poppins.variable} ${greatVibes.variable} ${robotoSlab.variable}`}
+    >
       <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700;800&family=Roboto+Slab:wght@400;600;700&display=swap"
-          rel="stylesheet"
-        />
+        {pathname === '/' && (
+          <>
+            <link
+              rel="preload"
+              as="image"
+              href="/wp-content/uploads/2026/07/Gemini_Generated_Image_olyqjxolyqjxolyq-scaled-mobile.webp"
+              media="(max-width: 767px)"
+              fetchPriority="high"
+            />
+            <link
+              rel="preload"
+              as="image"
+              href="/wp-content/uploads/2026/07/Gemini_Generated_Image_olyqjxolyqjxolyq-scaled.webp"
+              media="(min-width: 768px)"
+              fetchPriority="high"
+            />
+          </>
+        )}
         {!isAdminRoute && <JsonLd data={site.restaurantSchema} />}
         {!isAdminRoute && <JsonLd data={headSchemas} />}
         {!isAdminRoute && <GlobalScripts html={scripts.headerScripts} position="head" />}
@@ -62,9 +99,9 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         ) : (
           <>
             <Header site={site} />
-            <main className="flex-1">{children}</main>
+            <main className="flex-1 pb-12 md:pb-0">{children}</main>
             <Footer site={site} />
-            <FloatingActions orderOnlineUrl={site.orderOnlineUrl} />
+            <FloatingActions orderOnlineUrl={site.orderOnlineUrl} phone={site.branch.phones[0]} />
             <ChristmasEffects />
             <GlobalScripts html={scripts.footerScripts} position="footer" />
           </>

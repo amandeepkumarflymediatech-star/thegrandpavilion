@@ -22,7 +22,7 @@ export function Footer({ site = siteData }: { site?: typeof siteData }) {
     <footer
       id="new_footer"
       className="relative bg-[#191919] bg-cover bg-center text-white"
-      style={{ backgroundImage: `url('/wp-content/uploads/2021/05/footerbg.jpg')` }}
+      style={{ backgroundImage: `url('/wp-content/uploads/2021/05/footerbg.webp')` }}
     >
       <div className="bg-black/45 px-4 py-14 sm:px-8">
         <div className="mx-auto grid max-w-7xl gap-10 text-center md:grid-cols-3">
@@ -49,6 +49,10 @@ export function Footer({ site = siteData }: { site?: typeof siteData }) {
               <img
                 src={site.logo}
                 alt="The Grand Pavilion Logo"
+                width={169}
+                height={57}
+                loading="lazy"
+                decoding="async"
                 className="mx-auto h-16 w-auto object-contain"
               />
             </Link>
