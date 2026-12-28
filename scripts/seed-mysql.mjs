@@ -59,8 +59,12 @@ async function main() {
 
   try {
     if (!process.env.DATABASE_URL) {
-      await conn.query(`CREATE DATABASE IF NOT EXISTS \`${dbName}\` CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;`);
-      await conn.query(`USE \`${dbName}\`;`);
+      try {
+        await conn.query(`USE \`${dbName}\`;`);
+      } catch {
+        await conn.query(`CREATE DATABASE IF NOT EXISTS \`${dbName}\` CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;`);
+        await conn.query(`USE \`${dbName}\`;`);
+      }
     }
 
     const schemaSql = fs.readFileSync(path.join(ROOT, 'db', 'schema.sql'), 'utf8');
